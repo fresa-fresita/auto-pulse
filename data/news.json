@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-27T21:27:39Z",
+ "updated": "2026-11-28T20:19:23Z",
  "sources": [
   {
    "name": "CBT News",
@@ -23,6 +23,63 @@
   }
  ],
  "items": [
+  {
+   "title": "Hurricane-hit Georgia driver reminds us: EVERY prepper should own an EV",
+   "link": "https://electrek.co/2026/11/28/hurricane-hit-georgia-driver-reminds-us-every-prepper-should-own-an-ev/",
+   "source": "Electrek",
+   "published": "2026-11-28T15:41:29Z",
+   "tags": [
+    "ev"
+   ]
+  },
+  {
+   "title": "Not sold on Tesla Powerwall? There are great battery alternatives out there [update]",
+   "link": "https://electrek.co/2026/11/28/not-sold-on-tesla-powerwall-there-are-some-great-home-battery-alternatives-out-there/",
+   "source": "Electrek",
+   "published": "2026-11-28T14:00:13Z",
+   "tags": [
+    "ev"
+   ]
+  },
+  {
+   "title": "Harbinger scores $340M in latest funding rounds [update]",
+   "link": "https://electrek.co/2026/11/28/harbinger-scores-another-240m-in-latest-investment-round/",
+   "source": "Electrek",
+   "published": "2026-11-28T13:40:00Z",
+   "tags": []
+  },
+  {
+   "title": "Volvo celebrates a half century of electric cars as Elbil turns 50",
+   "link": "https://electrek.co/2026/11/28/volvo-celebrates-a-half-century-of-electric-cars-as-elbil-turns-50/",
+   "source": "Electrek",
+   "published": "2026-11-28T12:58:18Z",
+   "tags": []
+  },
+  {
+   "title": "Weekly roundup: China faces new tariffs, November SAAR dips, Amazon Autos expands",
+   "link": "https://www.cbtnews.com/weekly-roundup-china-faces-new-tariffs-november-saar-dips-amazon-autos-expands/",
+   "source": "CBT News",
+   "published": "2026-11-28T10:00:21Z",
+   "tags": []
+  },
+  {
+   "title": "IONNA’s got a 50% discount off EV charging over Thanksgiving weekend",
+   "link": "https://electrek.co/2026/11/27/ionnas-got-a-50-discount-off-ev-charging-over-thanksgiving-weekend/",
+   "source": "Electrek",
+   "published": "2026-11-28T00:20:41Z",
+   "tags": [
+    "ev"
+   ]
+  },
+  {
+   "title": "China sets first standard for heavy truck battery swapping",
+   "link": "https://www.automotiveworld.com/news/china-sets-first-standard-for-heavy-truck-battery-swapping/",
+   "source": "Automotive World",
+   "published": "2026-11-27T21:29:36Z",
+   "tags": [
+    "ev"
+   ]
+  },
   {
    "title": "Podcast: Tesla FSD v15, Volvo XC60/90 PHEVs, Porsche Boxster EV, and more",
    "link": "https://electrek.co/2026/11/27/podcast-tesla-fsd-v15-volvo-xc60-90-phevs-porsche-boxster-ev-and-more/",
@@ -252,6 +309,13 @@
    ]
   },
   {
+   "title": "MG to end ICE-only car production for China in 2027",
+   "link": "https://www.automotiveworld.com/intelligence/mg-to-end-ice-only-car-production-for-china-in-2027/",
+   "source": "Automotive World",
+   "published": "2026-11-27T09:52:45Z",
+   "tags": []
+  },
+  {
    "title": "New York restricts subscription fees for built-in vehicle features",
    "link": "https://www.cbtnews.com/new-york-restricts-subscription-fees/",
    "source": "CBT News",
@@ -261,12 +325,28 @@
    ]
   },
   {
+   "title": "Volkswagen targets top ten NEV ranking in China by 2027",
+   "link": "https://www.automotiveworld.com/intelligence/volkswagen-targets-top-ten-nev-ranking-in-china-by-2027/",
+   "source": "Automotive World",
+   "published": "2026-11-27T09:45:30Z",
+   "tags": []
+  },
+  {
    "title": "Chevrolet Bolt returns as the cheapest new EV, with 10 more under $40,000",
    "link": "https://www.cbtnews.com/bolt-returns-under-40000/",
    "source": "CBT News",
    "published": "2026-11-27T09:35:35Z",
    "tags": [
     "ev"
+   ]
+  },
+  {
+   "title": "Huawei launches Xingchi brand for mass-market L2 driving",
+   "link": "https://www.automotiveworld.com/news/huawei-launches-xingchi-brand-for-mass-market-l2-driving/",
+   "source": "Automotive World",
+   "published": "2026-11-27T09:30:49Z",
+   "tags": [
+    "launch"
    ]
   },
   {
@@ -1098,78 +1178,6 @@
    "source": "CBT News",
    "published": "2026-11-24T11:44:42Z",
    "tags": []
-  },
-  {
-   "title": "Volkswagen faces deeper union conflict as wage talks begin",
-   "link": "https://www.cbtnews.com/volkswagen-union-talks-deepen/",
-   "source": "CBT News",
-   "published": "2026-11-24T11:07:00Z",
-   "tags": []
-  },
-  {
-   "title": "Slate’s sub-$25k pickup is almost here, and reviews are mixed",
-   "link": "https://www.cbtnews.com/slates-is-almost-here/",
-   "source": "CBT News",
-   "published": "2026-11-24T11:01:57Z",
-   "tags": []
-  },
-  {
-   "title": "Carvana expands same-day delivery in Rhode Island, New Hampshire",
-   "link": "https://www.cbtnews.com/carvana-same-day-delivery-rh-nh/",
-   "source": "CBT News",
-   "published": "2026-11-24T10:45:48Z",
-   "tags": []
-  },
-  {
-   "title": "Hyundai CEO José Muñoz shares exclusive look at the automaker’s future",
-   "link": "https://www.cbtnews.com/hyundai-ceo-jose-munoz/",
-   "source": "CBT News",
-   "published": "2026-11-24T10:03:53Z",
-   "tags": []
-  },
-  {
-   "title": "Building a service-first dealership powered by AI",
-   "link": "https://www.cbtnews.com/building-a-service-first-dealership/",
-   "source": "CBT News",
-   "published": "2026-11-24T10:03:33Z",
-   "tags": []
-  },
-  {
-   "title": "Your car may be the target of a deliberate scam",
-   "link": "https://www.cbtnews.com/your-car-may-be-the-target-of-a-deliberate-scam/",
-   "source": "CBT News",
-   "published": "2026-11-24T09:59:27Z",
-   "tags": []
-  },
-  {
-   "title": "How AI in automotive validation is accelerating vehicle development",
-   "link": "https://www.automotiveworld.com/partner-content/how-ai-in-automotive-validation-is-accelerating-vehicle-development/",
-   "source": "Automotive World",
-   "published": "2026-11-24T09:00:16Z",
-   "tags": []
-  },
-  {
-   "title": "The e-bike industry has a horsepower problem",
-   "link": "https://electrek.co/2026/11/23/the-e-bike-industry-has-a-horsepower-problem/",
-   "source": "Electrek",
-   "published": "2026-11-24T06:38:11Z",
-   "tags": []
-  },
-  {
-   "title": "Nuro, Lucid and Uber begin driverless robotaxi testing",
-   "link": "https://www.automotiveworld.com/news/nuro-lucid-and-uber-begin-driverless-robotaxi-testing/",
-   "source": "Automotive World",
-   "published": "2026-11-24T06:35:58Z",
-   "tags": []
-  },
-  {
-   "title": "BYD moves to acquire Hambach plant from Ineos Automotive",
-   "link": "https://www.automotiveworld.com/news/byd-moves-to-acquire-hambach-plant-from-ineos-automotive/",
-   "source": "Automotive World",
-   "published": "2026-11-24T06:30:50Z",
-   "tags": [
-    "deal"
-   ]
   }
  ]
 }
