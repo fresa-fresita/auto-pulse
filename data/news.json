@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T20:19:23Z",
+ "updated": "2026-11-29T20:42:29Z",
  "sources": [
   {
    "name": "CBT News",
@@ -8,8 +8,9 @@
   },
   {
    "name": "Automotive World",
-   "ok": true,
-   "count": 20
+   "ok": false,
+   "count": 0,
+   "error": "HTTP Error 403: Forbidden"
   },
   {
    "name": "Auto Rental News",
@@ -23,6 +24,34 @@
   }
  ],
  "items": [
+  {
+   "title": "Survey Sunday: the long-awaited blue wave is finally here – now what?",
+   "link": "https://electrek.co/2026/11/29/survey-sunday-the-long-awaited-blue-wave-is-finally-here-now-what/",
+   "source": "Electrek",
+   "published": "2026-11-29T18:25:14Z",
+   "tags": []
+  },
+  {
+   "title": "Moon mission: SANY the latest equipment brand to announce lunar ambitions",
+   "link": "https://electrek.co/2026/11/29/moon-mission-sany-the-latest-equipment-brand-to-announce-lunar-ambitions/",
+   "source": "Electrek",
+   "published": "2026-11-29T16:57:03Z",
+   "tags": []
+  },
+  {
+   "title": "I thought these rearview mirror sunglasses were a gimmick. Now I can’t ride my e-bikes without them",
+   "link": "https://electrek.co/2026/11/29/i-thought-these-rearview-mirror-sunglasses-were-a-gimmick-now-i-cant-ride-my-e-bikes-without-them/",
+   "source": "Electrek",
+   "published": "2026-11-29T15:28:49Z",
+   "tags": []
+  },
+  {
+   "title": "Schwinn Hurricane: A fun little moto-style e-bike that won’t break the bank",
+   "link": "https://electrek.co/2026/11/28/schwinn-hurricane-a-fun-little-moto-style-e-bike-that-wont-break-the-bank/",
+   "source": "Electrek",
+   "published": "2026-11-29T07:00:16Z",
+   "tags": []
+  },
   {
    "title": "Hurricane-hit Georgia driver reminds us: EVERY prepper should own an EV",
    "link": "https://electrek.co/2026/11/28/hurricane-hit-georgia-driver-reminds-us-every-prepper-should-own-an-ev/",
@@ -1148,36 +1177,6 @@
    "tags": [
     "deal"
    ]
-  },
-  {
-   "title": "BEVs near 30% of EU sales as Chinese brands take the gains",
-   "link": "https://www.automotiveworld.com/news/bevs-near-30-of-eu-sales-as-chinese-brands-take-the-gains/",
-   "source": "Automotive World",
-   "published": "2026-11-24T14:04:33Z",
-   "tags": []
-  },
-  {
-   "title": "Incumbents rule Brazil’s truck market, but China is circling",
-   "link": "https://www.automotiveworld.com/analysis/incumbents-rule-brazils-truck-market-but-china-is-circling/",
-   "source": "Automotive World",
-   "published": "2026-11-24T12:20:13Z",
-   "tags": []
-  },
-  {
-   "title": "EU hybrid cap starts 1 December, expands beyond China",
-   "link": "https://www.automotiveworld.com/news/eu-hybrid-cap-starts-1-december-expands-beyond-china/",
-   "source": "Automotive World",
-   "published": "2026-11-24T12:20:06Z",
-   "tags": [
-    "ev"
-   ]
-  },
-  {
-   "title": "Pentagon looks to GM, Ford and suppliers to scale up drone production",
-   "link": "https://www.cbtnews.com/pentagon-looks-to-gm-ford-drone-production/",
-   "source": "CBT News",
-   "published": "2026-11-24T11:44:42Z",
-   "tags": []
   }
  ]
 }
