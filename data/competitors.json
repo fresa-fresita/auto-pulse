@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T01:00:12Z",
+ "updated": "2026-12-01T02:36:41Z",
  "companies": [
   {
    "id": "turo",
@@ -19,7 +19,26 @@
   {
    "id": "zipcar",
    "name": "Zipcar",
-   "items": []
+   "items": [
+    {
+     "title": "Zipcar Review – Cheaper Than Owning a Car for Occasional Drivers",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE96TUFINklHaGhpaDJOd29MSHd1LTl1UXc5Rjk0SGt1Zm1pa29xMEc3S3V6clBWdWdtcWtBWGlSdHJTX0dKcE91S2o3cFBib1pTOTVvbGFvaw?oc=5",
+     "source": "Money Crashers",
+     "published": "2026-11-23T16:00:00Z",
+     "tags": [
+      "rental"
+     ]
+    },
+    {
+     "title": "Zipcar Closure to Impact Local Car-sharing Network",
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5YS2ZCOXo5Q0FZNGZqN3JCSTU1S3VMLWxkQ1Q1WFBmSjllTmkwY0RpcV80dWdGNTRhQUoyTkhKZDBpRUl0d0hGU2JVUFpHNW9sV3g1aFpGek4yMWZrbVNrOHhVVGxRelc2ZWpEOHpGT2Q1TXFfTV9vRUozbU0?oc=5",
+     "source": "EalingToday.co.uk",
+     "published": "2026-11-10T15:04:23Z",
+     "tags": [
+      "rental"
+     ]
+    }
+   ]
   },
   {
    "id": "hertz",
@@ -35,6 +54,51 @@
      ]
     },
     {
+     "title": "Man Gets Flat In Hertz Rental. Then He Tries To Get It Fixed At Discount Tire: ‘Do Better’",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE90SF9HZTBNeEhwYWJSSWlUdEt4YnJ3Z3ZfelJYVGZkdTB4WlpyUTFjT2V2dEx4dlIwaDBkNXhLNkIxQWNqQWYzRnprN1NtdzlWUkVJdkdnbkNHb0ZyRTJEcnBZUnZQWTVkZjhqMFVOR3Z3Y2pUVXc?oc=5",
+     "source": "Motor1.com",
+     "published": "2026-11-29T07:16:58Z",
+     "tags": [
+      "rental"
+     ]
+    },
+    {
+     "title": "Exclusive | Hertz Bank Lenders Form Group as Financial Risks Mount",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPOTZLS0l6dVJQc1lOMnJGQ3VXNUVSQnBrZWdsWl9HanB3RnhkMHVkd2ZqT3JUUzhqNl9wYkoxNVM0OE9DakxGM0RqRXdQTC1wVTBLSkN1bkl5bzVSaklpQXhIbFh4Zk9nSklvNlBPX1paZERtdzBiRTVTM0FhWkx3aG84ejJ6czBFRERQUHpKdUFVNXhxVTY0MVZDdG5hV2c?oc=5",
+     "source": "WSJ",
+     "published": "2026-11-19T08:00:00Z",
+     "tags": [
+      "rental"
+     ]
+    },
+    {
+     "title": "Hertz Is Shutting Down Its Used-Car Stores, and the Rental Counter Is Now the Showroom",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQXzZsV3hjRWtOYjF4b2VxblFOMlpUZ2gxM2JGT2YxTXVCTk1DVVhleGdJZFcybnhlYUEyYkZxalRYMmwyM19waVoxUlpzWEtPYUgwUWJncTZHQURZRlRtR3FvQmhPYUVDSV9NbWZVR3U0bENUN3QtdXVHRDJ0Q2UtQWFkU1YyajlZaHJURkZYTDA1ay1JYU5rTkdveUFMbGNyN1E?oc=5",
+     "source": "Yahoo Autos",
+     "published": "2026-11-19T08:00:00Z",
+     "tags": [
+      "rental"
+     ]
+    },
+    {
+     "title": "Hertz to Pay $1.55 Million Over Customer Data Privacy Violations",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOemR2MHNHNnpyTERCamc0X2JadEpHN1dDMm54NmtpMFh2dE42RDFVZmdWbm9QWmRPYWhVV2YwZU5URS1QSnd3SXdpSjN4Sndpc19XZXdfUnktVEM2ME1rNEI2dmlma29Pd0wyUldONnUzT05TbGFTeU8taFFFUEsyVzhYVmVrdGluaHdleVNrTjVydlBW?oc=5",
+     "source": "Law Commentary",
+     "published": "2026-11-19T08:00:00Z",
+     "tags": [
+      "rental"
+     ]
+    },
+    {
+     "title": "Hertz Shutting Down Its Used Car Stores a Year After Launching Online Buying Portal",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNOUZ6SWtwX0tnOXY4ZG9vRHZwNTh5V3Y1bmdmRVUzdHFrbk1Jb2FneW9XQ01mMEEwejUyQTUxUzlhOFNMNVFwcGlpcWRRVHBSUm5JZlhVYjZBRWJuZUJ2cDhkUlRhWFh4MlBrVGRiV3JjQkFPTk5tT0tDcnp4MWtIbjNYcmlqSjU1QW5SMmVfWHlQLUNJempnMTVaeTZ2ZXpBVnc?oc=5",
+     "source": "Yahoo Autos",
+     "published": "2026-11-19T08:00:00Z",
+     "tags": [
+      "rental"
+     ]
+    },
+    {
      "title": "Tesla, Hertz, Uber Sued Over $4.2B Hertz Fleet Deal",
      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQS1ctOEo5U0ZRT1V6NlFyaUJJWEZidDVWd3UyeU52cThvWXdQdF9uTUM5Yk5uN1BYSV9STVl4WUtnUEFuczFmUzJoX3ZKSFFNU0tnd254T3F4enBMd3VfSGxUeE5YZTdmTTZibF9Wc1QtWTJaNVJvd0ExVG9qWUxaRHdIVnI4alVWcS1TM2ZZMHQ1eFpm?oc=5",
      "source": "shattered.io",
@@ -45,10 +109,46 @@
      ]
     },
     {
-     "title": "Hertz to close dedicated car sales locations, shift focus to online sales",
-     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9qSTdaaWVCOEZDNVNUdzJXQU9MY0dtck8wa3NVRDk2NUJ3VTIya2hKdXl4U2NsME9SR1NsSUpzWjdFdmtKdXBQTkk1ZkZyWmo1bGI0VEV1TjhxR1RUZFJnd0FWU1V4ME9MOE9CZHlxV3NDeFhmcW1KMg?oc=5",
-     "source": "CBT News",
-     "published": "2026-11-10T08:00:00Z",
+     "title": "Central Wyoming Regional Airport welcomes Hertz Rent-A-Car back to Riverton",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdWQwWV9DbzJLZEJ4M2ZzM0dKUVdNQ0dvWW1ieXQ3dEpEOHd0UzVBb1VHMWlCREFwWTRuUHZZeDhrMUtJZGZicUVMelhuNUxCSllrelRaNmdUWDU5SU93Uy02MFJDNFVtei1UZkVTYy1iYkdWdVB1WUl1dGJIek1mWUkwSlgwR1dCc0t5SlppTXk5WGc5bEtiZ2pRUHlBQQ?oc=5",
+     "source": "County 10",
+     "published": "2026-11-17T08:00:00Z",
+     "tags": [
+      "rental"
+     ]
+    },
+    {
+     "title": "Hertz Is Closing Its Used Car Lots",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1yRHVadUVGX0FsSTZhVzRSeXo3WVBiM2ZBQWswM0FPUzBIMTYwV2JoOURUazBPaGlkcHU1a2lRSDMxbW1DbHlhcTB0dlZSV0RtOUFvS3VkZVlYVUZqRmFibnV1ejc3ajAwSmZ1WENnVdIBf0FVX3lxTE1OU2JaalgyblV0MDI4WFdUcGNteDVBbmM0TWxTZERlVERfd0FxQVRCeWdZRTR0Q0pUSkNMT08xQVlMd2k0WDk3RmJiY0FGZXBEbjB5ck1QeHk0aUxYVjNnLTRhZlNQMXJ2TG5EZ2VKRVY0QWpHUUZaSzZ6NXBWblk?oc=5",
+     "source": "Car Pro Show",
+     "published": "2026-11-17T08:00:00Z",
+     "tags": [
+      "rental"
+     ]
+    },
+    {
+     "title": "California fines Hertz $1.5 million for breaking state data privacy law",
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0taWdaMDVfRmdmT0Q4MzZSYlZ4X1ZINUdxMllwVGpIN3k0UXdWc0xTaU9RMWV6M2Y5T25JMmtnYVdOSWZUME1TZ21GdEdmSjhfazlBbXJydWxCLVoxYVBWb3NuWEk0dU1vWnd5X1kxVDFRR21tVHNHZw?oc=5",
+     "source": "The Record from Recorded Future News",
+     "published": "2026-11-17T08:00:00Z",
+     "tags": [
+      "rental"
+     ]
+    },
+    {
+     "title": "Hertz, Avis: Parsing the Q3 Headwinds and Tailwinds",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTDdEa2tyR0tRWjUxTEJTd1JVdE1iMFBVVEh3V19NYUNYelRXTkZoNkQzRFBQQ2ZnU0Y1RUxjb2VMY3VaV0xPNTJuQ2pZMlo4ZHNyaV9rNUh2MEstWnNSMHprMURjNU1UdjQtWHVCZVV1cGFPS191MFZ1VjFMOURHcGl4YmdIRFVFMk5TQlh3?oc=5",
+     "source": "Auto Rental News",
+     "published": "2026-11-15T08:00:00Z",
+     "tags": [
+      "rental"
+     ]
+    },
+    {
+     "title": "Renewed for 2022: Hertz continues to give elite status benefits to all new loyalty members",
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBTb2kyUmMwOUNHa3Q4M1pZNkI1R1pFbFVVYlpWcFVZc3dqSW9Gckgwb1NoeWotUmJvZ2xwOTNiLWJiMUFOa3JSVk00MXMtbUd5bkdFYlRtUWNvUkd0RUxzTjdB?oc=5",
+     "source": "The Points Guy",
+     "published": "2026-11-15T05:14:21Z",
      "tags": [
       "rental"
      ]
@@ -76,6 +176,73 @@
      "tags": [
       "rental"
      ]
+    },
+    {
+     "title": "Enterprise Rent-A-Car branch in Gowanus slated to be replaced by apartments",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUjh1RHVoSnd1RDdlcDhaWFA2dDEwbGdhdmt6MTIyMXhRdU1kMmlJUW9JNk9uWmtaUWtBU0ZBZ3AySUFDR1RSUFRpVklkelMySjhhT254LWs3QzVXYzhOVDMtNFpISXM1QlNSU0JVdE9mZW9aajJXUlA1S3VaY0hIbWVFWFFJTzZWS2ZaZTFEeC1BMkk1NFpkbmtUQnJQMllaMDNoLVZWZlg?oc=5",
+     "source": "The Business Journals",
+     "published": "2026-11-20T08:00:00Z",
+     "tags": []
+    },
+    {
+     "title": "KDDI Spherience Wins Enterprise Mobility & IoT Gamechanger Award for Performance at The Fast Mode Awards 2026",
+     "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPM3Q5NVlFbGptQzJHNDVEVWNHMjJfSDdxOTBreFRwQmJoU3E5X3lEdEJBaHFWLVFVM3BPc18wQ1JmXzNwWjFpZGlPSDNKaG44WGdOVjRiY245U0dVaGZ0TU5DR0pHRUNmOVR4X1NGUXdDdjVDQ2hJRkF1SGNpNDE4R0EzRDlXeGdUc3hrd1lzd0VkWElfemJKSnZ1aEJYRzRQdDIxc0tiejl3Y0dZdXYzd0xBZGFOT1BFalFQbWQyTzZEQkg4clprODIxNXJRVTZqX3lZdERMcXlYc1BhWDlOcnFhUlVSV2NXNEdOV1dWMXg3dU50?oc=5",
+     "source": "The Fast Mode",
+     "published": "2026-11-19T14:39:11Z",
+     "tags": [
+      "rental"
+     ]
+    },
+    {
+     "title": "Jacky’s Business Solutions to showcase Samsung enterprise mobility and Knox solutions",
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQeDJjTkZTamhDdzVRbjZVOFpoQTlSRFIwU3g1RkdDaGZRc1BYUUhXaWhTdnNLVk03cVhraUtXXzVNOFQyQ2lyN0RXaXZSZkFzTGRPR1YtZ3oyWUlSNHRiQ2ltc2hHVGozVF9yLS14REl2TDlDcFVlY2llR29ISVlhU21rMy1zSW52TS1wdk5DelBFVzFpd0dLUkRuM2IxbmVyTlNBZ01rMlcxU0ZtUTdxbzJsOGswMi1aR1FvdEk2SkdrMjBidjhnY3hR?oc=5",
+     "source": "Intelligent CIO",
+     "published": "2026-11-16T09:21:07Z",
+     "tags": [
+      "rental"
+     ]
+    },
+    {
+     "title": "Jacky’s Business Solutions to showcase Samsung enterprise mobility and Knox at GITEX 2026",
+     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOTEMyaHBzWC05VV9GY1VmS1l2Z0pnc0VQYmprTlc3dkNJemhRWmxjT1pyUnBienJRbzFLQ1lETzV6b05oOFFjQUNnLU1UdHRWWGcxQURqNVRha3loMGV6cHhpMk1YNEJvbXhGTFhsQ0plSEYzM1JaTjQ0NGhSb3BVRjBsbEhXS3ZBcEEzc2t3RWVha0lyVElqajdlMGg2WTJHZmg1cGRjcDdqUTdnVmV2bDlVVWFhNVBkRTloREZDQUZUSzh1eXQyblRYdw?oc=5",
+     "source": "EIN News",
+     "published": "2026-11-16T08:20:00Z",
+     "tags": [
+      "rental"
+     ]
+    },
+    {
+     "title": "Enterprise Mobility grows revenue 7% to $42 billion, fueled by global expansion",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOX19kaVlqamUwcV94TkhzQklnUTJZaEp2bU4wcGJ1TXVuTmI1bTI5cXNGai1pS0x4UGNVUEJlal9fQzhFaXdXSzM2ZWhLdHlrcFk3UFY0cjNLU3l5M3J6NU9Mb0JnNzBha1J5a0c5Ymg5RXRscm96bzZib2ZMcF8xUzdmbjFzMkhHZjFGNGQ0NW9PNXBnaWUwNWE4RQ?oc=5",
+     "source": "The Business Journals",
+     "published": "2026-11-12T08:00:00Z",
+     "tags": [
+      "rental"
+     ]
+    },
+    {
+     "title": "Sanchar Telesystems and Crosscall Partner to Accelerate Next-Generation Enterprise Mobility Solutions in India",
+     "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNaWV1OUhlUi1qUDhQNmNwOEVPVDFERE95ai1RNHlqOE1LamNkaWNjZjZiVGx0Ul9UWEhYQy1CZE00U0NWSnlrYS1oWkhNMndHQ1pCU0ZTcVBoVVdyOG83OGxjOU5GVTI0al96ZXpCVWdUU1lkTEU0VkRDZnE2R0I4LTlqbTZ6MUNDMkVMUTItcWFhdTVSNU9iaVV1b0g0VVRkUHdEMEMzNFlfTk9PZnp5d2YwckQtTEdvMXk5QUtaV192V2JjNzNxZkl2NnJHV2Q0cmJFaEZySGhoSFVJNkxpaFp5eWJpd29qTVVOOEd3WkpvX3BvM2xXUDdzNG1VWXNX?oc=5",
+     "source": "The Critical Communications Review",
+     "published": "2026-11-10T08:00:00Z",
+     "tags": [
+      "launch",
+      "rental"
+     ]
+    },
+    {
+     "title": "Richland County woman charged in alleged Enterprise Rent-A-Car insurance fraud scheme",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcWVrMWlSQ0dDdnc4NG1OM19MbHNTcTk0VzhkaTd1NktXallhcmp1YWJQRWRES1hRaG1ycDY4ZGxGb3lqaVJUMk0yR3NQU09lWXhwdGFTRXhMYnNLLTRoOG1JSjcxSFNSSGZXRjNYbVN4dUNFVFlBV01HNVlVbVlpY0lPNEwyTzNSNHZlaG1xMk05WmFQald6eVJXY29jR1VURVRJMHEyNldQUS1yMkZWci1DNzVabE0?oc=5",
+     "source": "WIS News 10",
+     "published": "2026-11-06T08:00:00Z",
+     "tags": []
+    },
+    {
+     "title": "Second woman charged in $223,000 insurance claim to Enterprise Rent-A-Car, SLED says",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOeGI2UDJKZTV3amdFbHNMSEtlc0phZk91SUdxM0hISHRZM2kzUVpwTGYzYVpOeE9XaWg3N3FpMFhsaUVZUWZWS2dhUl8xdjJxT1VRNnJ0TlhQMnJEcWRtd0N1b1RhcVRkMFdhUVZjcnYteDFURmFESVpQWGZaUEhLdHB2V095N19DT3c?oc=5",
+     "source": "Yahoo",
+     "published": "2026-11-06T08:00:00Z",
+     "tags": []
     }
    ]
   },
@@ -112,6 +279,15 @@
    "id": "autonomy",
    "name": "Autonomy",
    "items": [
+    {
+     "title": "Tesla Cybercab’s ‘Autonomy Subscription’ covers all bases for a self-driving car",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOeXMzelVxRTVNTXFuX2d4cFFTZ1RVdUNKUlQ3TUtYcDktTTNRU3ExbjBXSFFIYTVpUllsXzh1STlWMlJwcGRtZWtOazJrbXMwMmtzTFhQNGY2REJnX3hLTktvdkRxUlF3NVBFSnBDa25NMmw3TGJkbDE0MEhXU1g1aXZhRG40Q3RuNGNUV0dVUmJZbUsxTGtlVER4TWJwQlBVT3BSSXJVdw?oc=5",
+     "source": "Teslarati",
+     "published": "2026-11-20T08:00:00Z",
+     "tags": [
+      "rental"
+     ]
+    },
     {
      "title": "Tesla is inviting select customers to buy a Cybercab for personal use at $29,990 plus a $299-a-month autonomy subscription, with first deliveries listed for Austin and no steering wheel or pedals in…",
      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5VZDlCYk5HZXJSU0N5NDRWam9SR3hpU2pFZC02bGJuekdfcDd2SzN6R0JWaTBKTEVxSDhiWDlUb3V6a3JXM2xHY0FHOVBja0Q5d182S1YwUW1JWXhLVk5Td213cy1CVWlCQ0FfXzgwaWpKQQ?oc=5",
