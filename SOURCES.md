@@ -19,3 +19,8 @@ The site shows headline, source name, date and link only. It does not copy artic
 
 - Google News search RSS for "Flexcar" feeds the Flexcar news section (`data/flexcar.json`, kept 60 days). Only items whose headline names Flexcar are kept.
 - Both feed URLs are unverified until the first workflow run. Links go through Google News and open the publisher's article.
+
+## Competitor watch
+
+- One Google News search RSS per company: Turo, Zipcar, Hertz, Enterprise, Kyte, SIXT+ and Autonomy (`data/competitors.json`, kept 30 days, 12 per company). Only items whose headline names the company are kept. The queries are in `scripts/fetch_competitors.py`.
+- Unverified until the first workflow run. A company with no recent headlines shows an empty-state message.

@@ -128,6 +128,30 @@
     return out;
   }
 
+  /* ---------- Competitor watch ---------- */
+  var competitors = [], compActive = 0, compShown = 3;
+
+  function renderCompetitors() {
+    var chips = document.getElementById("comp-chips");
+    var grid = document.getElementById("comp-grid");
+    var more = document.getElementById("comp-more");
+    chips.textContent = "";
+    grid.textContent = "";
+    competitors.forEach(function (c, idx) {
+      var b = el("button", { "class": "chip", type: "button", "aria-pressed": idx === compActive ? "true" : "false", text: c.name });
+      b.addEventListener("click", function () { compActive = idx; compShown = 3; renderCompetitors(); });
+      chips.appendChild(b);
+    });
+    var cur = competitors[compActive];
+    if (!cur) { grid.appendChild(empty("Competitor news appears after the next daily update.")); more.hidden = true; return; }
+    if (!cur.items.length) {
+      grid.appendChild(empty("No recent news found for " + cur.name + " in the last 30 days."));
+      more.hidden = true; return;
+    }
+    cur.items.slice(0, compShown).forEach(function (i) { grid.appendChild(newsCard(i)); });
+    more.hidden = compShown >= cur.items.length;
+  }
+
   /* ---------- Rental ---------- */
   function renderRental() {
     var grid = document.getElementById("rental-grid");
@@ -237,14 +261,16 @@
   /* ---------- Start ---------- */
   buildFilters();
   document.getElementById("flexcar-more").addEventListener("click", function () { flexShown += 3; renderFlexcar(); });
+  document.getElementById("comp-more").addEventListener("click", function () { compShown += 3; renderCompetitors(); });
   document.getElementById("recall-more").addEventListener("click", function () { recallShown += 3; renderRecalls(); });
 
-  Promise.all([load("news.json"), load("recalls.json"), load("flexcar.json")]).then(function (res) {
-    var n = res[0], r = res[1], f = res[2];
+  Promise.all([load("news.json"), load("recalls.json"), load("flexcar.json"), load("competitors.json")]).then(function (res) {
+    var n = res[0], r = res[1], f = res[2], c = res[3];
+    competitors = (c && c.companies) || [];
     news = (n && n.items) || [];
     recalls = (r && r.recent) || [];
     flexcar = mergeFlexcar((f && f.items) || [], news.filter(function (i) { return (i.tags || []).indexOf("flexcar") !== -1; }));
-    renderHero(); renderFlexcar(); renderNews(); renderRental();
+    renderHero(); renderFlexcar(); renderNews(); renderCompetitors(); renderRental();
     renderRecalls(); renderBars(r);
     renderStocks();
     renderAbout(n, r, f);

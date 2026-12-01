@@ -5,6 +5,7 @@ from datetime import datetime, timezone
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "scripts"))
 
+import fetch_competitors  # noqa: E402
 import fetch_news  # noqa: E402
 import fetch_recalls  # noqa: E402
 
@@ -98,6 +99,21 @@ class RecallTests(unittest.TestCase):
     def test_bad_layout_rejected(self):
         with self.assertRaises(ValueError):
             list(fetch_recalls.parse_rows("\n".join(["a\t" * 30] * 5)))
+
+
+class CompetitorTests(unittest.TestCase):
+    def test_company_filters(self):
+        xml = (b'<rss><channel><item><title>Turo adds airport pickup - Skift</title><link>https://example.com/t</link>'
+               b'<pubDate>Mon, 23 Nov 2026 14:00:00 +0000</pubDate><source>Skift</source></item>'
+               b'<item><title>Maturo family wins local prize - Local</title><link>https://example.com/u</link>'
+               b'<pubDate>Mon, 23 Nov 2026 13:00:00 +0000</pubDate><source>Local</source></item></channel></rss>')
+        pattern = [c for c in fetch_competitors.COMPANIES if c[0] == "turo"][0][3]
+        items = fetch_news.parse_feed(xml, "Google News", item_source=True, must_match=pattern)
+        self.assertEqual([i["title"] for i in items], ["Turo adds airport pickup"])
+        ent = [c for c in fetch_competitors.COMPANIES if c[0] == "enterprise"][0][3]
+        import re
+        self.assertTrue(re.search(ent, "Enterprise Mobility expands", re.I))
+        self.assertFalse(re.search(ent, "Enterprise software firm hires", re.I))
 
 
 if __name__ == "__main__":
