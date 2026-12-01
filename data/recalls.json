@@ -1,7 +1,7 @@
 {
- "updated": "2026-11-29T20:42:35Z",
+ "updated": "2026-12-01T01:00:09Z",
  "window_days": 90,
- "campaigns_in_window": 195,
+ "campaigns_in_window": 184,
  "by_make": [
   {
    "make": "Ford",
@@ -9,18 +9,14 @@
   },
   {
    "make": "Forest River",
-   "count": 11
-  },
-  {
-   "make": "Toyota",
-   "count": 8
+   "count": 10
   },
   {
    "make": "Altec",
    "count": 7
   },
   {
-   "make": "RAM",
+   "make": "Toyota",
    "count": 6
   },
   {
@@ -45,6 +41,10 @@
   },
   {
    "make": "Mack",
+   "count": 5
+  },
+  {
+   "make": "RAM",
    "count": 5
   },
   {
@@ -90,7 +90,7 @@
     2012,
     2013
    ],
-   "component": "Air Bags:Frontal:Passenger Side:Inflator Module",
+   "component": "Air Bags:Frontal:Driver Side:Inflator Module",
    "summary": "Honda (American Honda Motor Co.) is recalling certain 2013 Acura RDX, ILX, 2012-2013 Honda CR-V, Civic, and 2013 Accord vehicles equipped with certain Takata front and passenger air bag inflators. The inflators may rupture due to…",
    "units": 810592,
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V765000"
@@ -194,7 +194,7 @@
     2027,
     2027
    ],
-   "component": "Visibility:Windshield",
+   "component": "Visibility:Rearview Mirrors/Devices:Interior",
    "summary": "BMW of North America, LLC (BMW) is recalling certain 2027 M4 Convertible, and 430i, 430i xDrive, M440i, M440i xDrive convertible vehicles. The rearview mirror may be insufficiently attached. During a crash, the front passenger ai…",
    "units": 83,
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V757000"
@@ -213,7 +213,7 @@
     2022,
     2024
    ],
-   "component": "Service Brakes, Hydraulic:Antilock/Traction Control/Electronic Limited Slip:Control Unit/…",
+   "component": "Exterior Lighting:Brake Lights",
    "summary": "Chrysler (FCA US, LLC) is recalling certain 2022-2024 Ram 1500 Classic pickup trucks. The anti-lock brake (ABS) module software may misread inputs from the brake pedal and pedal sensor, which can result in improper brake light il…",
    "units": 82843,
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V756000"
@@ -417,7 +417,7 @@
     2027,
     2027
    ],
-   "component": "Forward Collision Avoidance: Automatic Emergency Braking",
+   "component": "Forward Collision Avoidance: Sensing System: Radar",
    "summary": "PACCAR Incorporated (PACCAR) is recalling certain 2027 Kenworth T680, T880, W990, Peterbilt 567, 579, and 589 vehicles. The forward-looking radar may falsely detect stationary or slow-moving objects in the left lane as relevant v…",
    "units": 6185,
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V744000"
@@ -647,7 +647,7 @@
     2012,
     2018
    ],
-   "component": "Electrical System:Wiring:Connectors/Plugs/Receptacles",
+   "component": "Engine And Engine Cooling:Cooling System:Pump",
    "summary": "BMW of North America, LLC (BMW) is recalling certain 2012-2016 3 Series, 5 Series, Z4, 2012-2015 X1, 2013-2017 X3, 2015-2016 4 Series Gran Coupe, 2 Series Convertible, 2014-2016 328xi Gran Turismo, 2 Series Coupe, 4 Series Conver…",
    "units": 720796,
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V733000"

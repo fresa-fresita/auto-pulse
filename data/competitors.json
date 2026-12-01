@@ -1,1 +1,163 @@
-{"updated": null, "companies": []}
+{
+ "updated": "2026-12-01T01:00:12Z",
+ "companies": [
+  {
+   "id": "turo",
+   "name": "Turo",
+   "items": [
+    {
+     "title": "Turo lets travelers pick their rental car—but is it a better deal?",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSU1VanFTaHpZRTJKV1RDUGtKMDJNdFFER0hmelMwQ29VN3l4R2dna3NVLWZrQlhxNnozdFJsbUFKQ3U0UDZlTTNNbm1oRzU0b0cwTFdWTjdBQXpVZERzV0w0bWdkeWcyWWhOSWU0X2JGV1k3bXdWQ1lnQ29GX1ExU2dXWlpxMXdObjU1XzZ6cmVUUVZoaXNBbHZDNm5tMmZwWlE1WHRVS3ZVWlZWSGd4V2VtRThidzdF?oc=5",
+     "source": "Click2Houston",
+     "published": "2026-11-12T08:00:00Z",
+     "tags": [
+      "rental"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "zipcar",
+   "name": "Zipcar",
+   "items": []
+  },
+  {
+   "id": "hertz",
+   "name": "Hertz",
+   "items": [
+    {
+     "title": "15% off a 2+ day Hertz booking via Capital One Travel, up to $50 off",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPMWFQNlFEZEZQam9HVkFXZk5ubE1hMmJmQ1FPWk15RGVPOW9JSlRnLTNmVmJ1X2Q0dDZhYUJOWkpCY0UxXzZGaFVtSm14amxHLWdHemFPZHVpN1YwM25tVnVZY0w3RDA1Yll4a0YzMUpNWHBrckJRQ2pCY0ptX1FxWmZPaWRHNmYtZzFHUnRn?oc=5",
+     "source": "Frequent Miler",
+     "published": "2026-12-01T00:45:56Z",
+     "tags": [
+      "rental"
+     ]
+    },
+    {
+     "title": "Tesla, Hertz, Uber Sued Over $4.2B Hertz Fleet Deal",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQS1ctOEo5U0ZRT1V6NlFyaUJJWEZidDVWd3UyeU52cThvWXdQdF9uTUM5Yk5uN1BYSV9STVl4WUtnUEFuczFmUzJoX3ZKSFFNU0tnd254T3F4enBMd3VfSGxUeE5YZTdmTTZibF9Wc1QtWTJaNVJvd0ExVG9qWUxaRHdIVnI4alVWcS1TM2ZZMHQ1eFpm?oc=5",
+     "source": "shattered.io",
+     "published": "2026-11-18T08:00:00Z",
+     "tags": [
+      "legal",
+      "rental"
+     ]
+    },
+    {
+     "title": "Hertz to close dedicated car sales locations, shift focus to online sales",
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9qSTdaaWVCOEZDNVNUdzJXQU9MY0dtck8wa3NVRDk2NUJ3VTIya2hKdXl4U2NsME9SR1NsSUpzWjdFdmtKdXBQTkk1ZkZyWmo1bGI0VEV1TjhxR1RUZFJnd0FWU1V4ME9MOE9CZHlxV3NDeFhmcW1KMg?oc=5",
+     "source": "CBT News",
+     "published": "2026-11-10T08:00:00Z",
+     "tags": [
+      "rental"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "enterprise",
+   "name": "Enterprise",
+   "items": [
+    {
+     "title": "Wireless Logic Celebrates Global IoT Expansion with Enterprise Mobility & IoT Gamechanger Award",
+     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNajJ2c2xwcUc5TWhHUHA5SHI2aTc5U2NJRmVjOE92QS00WHVMRUwxcFAwSGQ0TFo0UnRfakZ6alVZQmFaRjFjbVVxUDlCSllraUF6TjMteU5RY1VLYUx4d2hnRzRCT3NrTXF3TEphRC1jZTRnV2l1LXFmSnhBa3FQSG1CcE9uaEIwdEpvUDN4SXpUVmRESTBDQVNQZ0ozVUVJelcyY2hGbFA3MFlXblBxMVRyMEdHallmbVRFQmNnQmdYM1cwa0MwSExDY1F3c0txMi1EMjNwaDlVNnprd29LVmpR?oc=5",
+     "source": "The Fast Mode",
+     "published": "2026-11-30T04:21:07Z",
+     "tags": [
+      "rental"
+     ]
+    },
+    {
+     "title": "St. Louis CITY SC and Enterprise Mobility Continue Celebrating Individuals Enriching the St. Louis Community",
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOTjcxcjRsUEdrb2xreFhieXVjSy1DXzg5Y0ctQi00NVg1WWgweE1SZG1yY0k1N0RNaFhPa2xHNEYzTzlQUElDVTFCVjV4ODg2ZEEwQlMtam5EWUVLUXdvS2xLY2ZUMXZ5a1dmajIzSHRvNHQ3Yk1QcnI3VzdlUjJwbGtXRVVQR0JyUm83R1hUbU9OaUNhbGp5UjVwM2FraUtIUGpYaVVBUTNvZ0NtQ3pVZXZSZ3NGR1MzZmQ2dGZ1NTY2Q1Zldl8zNS1oN1ZaMmdVNXBz?oc=5",
+     "source": "St. Louis CITY SC",
+     "published": "2026-11-20T08:00:00Z",
+     "tags": [
+      "rental"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kyte",
+   "name": "Kyte",
+   "items": []
+  },
+  {
+   "id": "sixt",
+   "name": "SIXT+",
+   "items": [
+    {
+     "title": "Sixt discount codes for November 2026: save £249 this Black Friday",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQVjhTd3JfRzVVYjVSSk0tQzdfT2JXcVJZd0llSTZqVTE3bzdCdXo1RkZPUWZMczBwVkNmd3MteUN2amVDRDRka0gxVFdHMk9SNlh0YUZzQkg1a2VPLXRtelBGeGdGOGVBbm8zcVplLWRraW4yaVhncm1KSEhTN0diemtn?oc=5",
+     "source": "The Independent",
+     "published": "2026-11-24T11:53:00Z",
+     "tags": [
+      "rental"
+     ]
+    },
+    {
+     "title": "SIXT Offers Black Friday Savings on SIXT+ Car Subscription, Waiving $199 Enrollment Fee",
+     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNVkhZc3h5TzRxa3k0eW5PRXZ3XzFVMC15M2dSSDN3YjdkOVFrczZFWVFaVklDdjZGZ2o5ejUzY0Y1b1JzYlYyQmttUDNpaFB4WjlmRG8yUzAzNVpfQmxDMFprSEgtbDVyWU1XOFdOZXdBZFBTdFgtcGJwYU5sR2tkWWpiN1hjYnVjZUxWUllsdjZlZXkzS3hPTWlwcVFpMlg4RnNzRWhGQ1JONm93N2owOWpVNGVyUE1yR0d5bUF0Z1J2enlUTDFzblcyNA?oc=5",
+     "source": "EIN Presswire",
+     "published": "2026-11-11T14:00:00Z",
+     "tags": [
+      "rental"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "autonomy",
+   "name": "Autonomy",
+   "items": [
+    {
+     "title": "Tesla is inviting select customers to buy a Cybercab for personal use at $29,990 plus a $299-a-month autonomy subscription, with first deliveries listed for Austin and no steering wheel or pedals in…",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5VZDlCYk5HZXJSU0N5NDRWam9SR3hpU2pFZC02bGJuekdfcDd2SzN6R0JWaTBKTEVxSDhiWDlUb3V6a3JXM2xHY0FHOVBja0Q5d182S1YwUW1JWXhLVk5Td213cy1CVWlCQ0FfXzgwaWpKQQ?oc=5",
+     "source": "Make Tech Easier",
+     "published": "2026-11-15T08:00:00Z",
+     "tags": [
+      "deal",
+      "rental"
+     ]
+    },
+    {
+     "title": "Tesla Cybercab’s autonomy agreement is insane: $299/mo or it doesn’t move",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbWFqT1hKOF9zREtBajN5cVUxaEpxLUdDUDRiX1hmV0V1cWV2QmZ4REFVdUdHTTRUZkFFUzdockVsUF9kZ2RPenV4X1U2bnBWdFA5QUJKZW1XZXJlalNRalVVYXNyOXRuQkY1cGFGN25jTG1SalFUbm0xZEY0SjAxaGJGeTVEWWZDekNnQg?oc=5",
+     "source": "Electrek",
+     "published": "2026-11-14T08:00:00Z",
+     "tags": []
+    },
+    {
+     "title": "Tesla Opens Cybercab Pre-Orders for Select Customers With $299 Autonomy Subscription: how 11 outlets framed it",
+     "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxONWVJME5UcXlFUkdtSUFkNHg5MVNmMWdXd3VrQzFTd1laNVd5RUpqXzJZM1dNMF93UmFuVEwyQlJqbzFzRFFjNnNFUjZDUU0tTEdjLUlTaDRidjNRZzBhNWtsS190VHU4Q2oxeFpCUGllTkFRTDA5ZENPSVZkX2QxY0drbU1MS3hsS19SQ0FCSjJLaEhPcW53OVV5ZTZHTzlEdEdvTTFmclp2bmdFMlBHeXlCS0VmUnpYN3phNU92VzZnLXU0YWZaOFQzZ0ZQYlozNmtaSTRrWGVRLVA1dGhUQ1p6UzhIcUZPTkE?oc=5",
+     "source": "NewsCord",
+     "published": "2026-11-14T08:00:00Z",
+     "tags": [
+      "rental"
+     ]
+    },
+    {
+     "title": "Autonomy Adds Volkswagen ID.4 EVs to California Subscription Fleet",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE83Y3ZjcllBQlItbFVTVU1HdHdkSEl1dWNZTTVLS1VfTm9VSDdjT043RDlvamJ6VmJXVnI2dVFkbHFnbE42cWVmTUg0NE9KdUVSNy1YSG94YXVLTkZ2WERpVXJrei1oQmdWSENYZXotZ1hrenBJRGlZ?oc=5",
+     "source": "The Buzz - Electric Vehicle News",
+     "published": "2026-11-05T08:00:00Z",
+     "tags": [
+      "rental",
+      "ev"
+     ]
+    },
+    {
+     "title": "Autonomy Subscription Reservations Jump 109%, Adds Off-Lease Program",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQNHVKTGphWjJFcnhZdUl0eFNhekZZNkpjYXNZRkF6UDJ2R1U1SUlYQ1llMGxkRFRvZVk4R0NfUURhTnBfWmJLMHZlWDdFNFVGRnMwbG50RjAxMmJRR1FObURxUV9mdVJGV2tsZTNsNDhldnJwdjQ3UEtoeG9LakRjdjlB?oc=5",
+     "source": "The EV Report",
+     "published": "2026-11-02T08:00:00Z",
+     "tags": [
+      "rental"
+     ]
+    }
+   ]
+  }
+ ]
+}
