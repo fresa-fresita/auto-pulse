@@ -1,10 +1,19 @@
 {
- "updated": "2026-12-01T02:36:41Z",
+ "updated": "2026-12-02T10:59:28Z",
  "companies": [
   {
    "id": "turo",
    "name": "Turo",
    "items": [
+    {
+     "title": "Turo’s Black Friday Deal: $50 Off Your Holiday Road Trip",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOOG5jRXlQRURkcHhYUjZkLTJnbmVlanAyWnFXaEZpNEVwcC1OcUtPQm14RHZvWlM4aVBFUm5vbFlUR01XNTJVN0o0VzBscXNEUVpDU3BWejFJV0swa09wWWRSV3BpT3RqYUltanlTQ09BQzNmRTJ4ZHkwTTFHYlpyRFVYQTlYRm5fNExN?oc=5",
+     "source": "The Drive",
+     "published": "2026-11-25T17:06:15Z",
+     "tags": [
+      "rental"
+     ]
+    },
     {
      "title": "Turo lets travelers pick their rental car—but is it a better deal?",
      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSU1VanFTaHpZRTJKV1RDUGtKMDJNdFFER0hmelMwQ29VN3l4R2dna3NVLWZrQlhxNnozdFJsbUFKQ3U0UDZlTTNNbm1oRzU0b0cwTFdWTjdBQXpVZERzV0w0bWdkeWcyWWhOSWU0X2JGV1k3bXdWQ1lnQ29GX1ExU2dXWlpxMXdObjU1XzZ6cmVUUVZoaXNBbHZDNm5tMmZwWlE1WHRVS3ZVWlZWSGd4V2VtRThidzdF?oc=5",
@@ -45,6 +54,33 @@
    "name": "Hertz",
    "items": [
     {
+     "title": "Hertz Closes All Hertz Car Sales Lots, Shifts Used-Vehicle Retail Online – Dashboard by NIADA",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMy12ZFNERjYtUnBkbS1vM3B0bmlkMm9selF0UU9uRlRWdkNUUHBnNU5qbkp3UFNYYXRXbzRtbHhaVFJmZjByempKVDFpWWktUnhIWk1yMmRNSXlsMjdaQ1ItY1lhRTBTRmJ2NjRPZWRrc0VJQ1g3VTdFUzFCSmN5Z2l6c3dUbWp4V1NOTGJZa2JIN1pIcVNScXhEekdRdGJuWUE?oc=5",
+     "source": "National Independent Automobile Dealers Association",
+     "published": "2026-12-01T19:51:34Z",
+     "tags": [
+      "rental"
+     ]
+    },
+    {
+     "title": "Hertz Is Said to Make Payment on $200 Million Bond Due Tuesday",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWUNncDdJQnRKbXEweWxlX3QweEd3RmExb01DN3lZWEVBN3oxbWNmYlRKb294S0pXazd5MWt4M2hVMjBfaC1Ea2V3U1J6Y1JCYUxCLXgzM05CemFCVThzQUw4dmRDVTdEMGR2aVJTbll6Sk9HbUpVWVBfYVF6OUxoc0VTeUFRTDRWYm1YSWgtNWk2VmFFT21BTmtlSVdWbUJKNGRfclRlVjJRMzNLaG40eWs1VQ?oc=5",
+     "source": "Bloomberg.com",
+     "published": "2026-12-01T17:46:05Z",
+     "tags": [
+      "rental"
+     ]
+    },
+    {
+     "title": "Capital One Travel Tuesday deals: Free 4th hotel night, 30% off stays, Hertz discounts",
+     "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOeUVOZ1lTaWhkUzBqbFZITktPZkZwNDE3d2FSZm15VFVRQVFOdjJ4Slk1RmtIaEp5WGdQQUpaWWtfTTBKeGNtT2FCb3kwbldXdEhvRV9rSEM2aDRoV3J5QTYxc1FSdlphZDlSMmFaX2lkMG9tSU9xSU5iYUs2UFBydFJfYnlPc2RUc0I1UkdrajBIbUVUcE1KUS1EQldUOFlGbkJDOWEyU18xUGxGSFdVTU5vRHRVbjhmQ2UxMmlOSzZSQ0xtaVZZRjJXek1lRWxDaTRIa0xkc2dXZUVkeVN0NHM4RWJQRnpEN1NNVHVNOTNKRTA?oc=5",
+     "source": "Yahoo Finance",
+     "published": "2026-12-01T16:57:34Z",
+     "tags": [
+      "rental"
+     ]
+    },
+    {
      "title": "15% off a 2+ day Hertz booking via Capital One Travel, up to $50 off",
      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPMWFQNlFEZEZQam9HVkFXZk5ubE1hMmJmQ1FPWk15RGVPOW9JSlRnLTNmVmJ1X2Q0dDZhYUJOWkpCY0UxXzZGaFVtSm14amxHLWdHemFPZHVpN1YwM25tVnVZY0w3RDA1Yll4a0YzMUpNWHBrckJRQ2pCY0ptX1FxWmZPaWRHNmYtZzFHUnRn?oc=5",
      "source": "Frequent Miler",
@@ -72,15 +108,6 @@
      ]
     },
     {
-     "title": "Hertz Is Shutting Down Its Used-Car Stores, and the Rental Counter Is Now the Showroom",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQXzZsV3hjRWtOYjF4b2VxblFOMlpUZ2gxM2JGT2YxTXVCTk1DVVhleGdJZFcybnhlYUEyYkZxalRYMmwyM19waVoxUlpzWEtPYUgwUWJncTZHQURZRlRtR3FvQmhPYUVDSV9NbWZVR3U0bENUN3QtdXVHRDJ0Q2UtQWFkU1YyajlZaHJURkZYTDA1ay1JYU5rTkdveUFMbGNyN1E?oc=5",
-     "source": "Yahoo Autos",
-     "published": "2026-11-19T08:00:00Z",
-     "tags": [
-      "rental"
-     ]
-    },
-    {
      "title": "Hertz to Pay $1.55 Million Over Customer Data Privacy Violations",
      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOemR2MHNHNnpyTERCamc0X2JadEpHN1dDMm54NmtpMFh2dE42RDFVZmdWbm9QWmRPYWhVV2YwZU5URS1QSnd3SXdpSjN4Sndpc19XZXdfUnktVEM2ME1rNEI2dmlma29Pd0wyUldONnUzT05TbGFTeU8taFFFUEsyVzhYVmVrdGluaHdleVNrTjVydlBW?oc=5",
      "source": "Law Commentary",
@@ -90,8 +117,26 @@
      ]
     },
     {
+     "title": "Hertz Is Shutting Down Its Used-Car Stores, and the Rental Counter Is Now the Showroom",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQXzZsV3hjRWtOYjF4b2VxblFOMlpUZ2gxM2JGT2YxTXVCTk1DVVhleGdJZFcybnhlYUEyYkZxalRYMmwyM19waVoxUlpzWEtPYUgwUWJncTZHQURZRlRtR3FvQmhPYUVDSV9NbWZVR3U0bENUN3QtdXVHRDJ0Q2UtQWFkU1YyajlZaHJURkZYTDA1ay1JYU5rTkdveUFMbGNyN1E?oc=5",
+     "source": "Yahoo Autos",
+     "published": "2026-11-19T08:00:00Z",
+     "tags": [
+      "rental"
+     ]
+    },
+    {
      "title": "Hertz Shutting Down Its Used Car Stores a Year After Launching Online Buying Portal",
      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNOUZ6SWtwX0tnOXY4ZG9vRHZwNTh5V3Y1bmdmRVUzdHFrbk1Jb2FneW9XQ01mMEEwejUyQTUxUzlhOFNMNVFwcGlpcWRRVHBSUm5JZlhVYjZBRWJuZUJ2cDhkUlRhWFh4MlBrVGRiV3JjQkFPTk5tT0tDcnp4MWtIbjNYcmlqSjU1QW5SMmVfWHlQLUNJempnMTVaeTZ2ZXpBVnc?oc=5",
+     "source": "Yahoo Autos",
+     "published": "2026-11-19T08:00:00Z",
+     "tags": [
+      "rental"
+     ]
+    },
+    {
+     "title": "Hertz Customer Faces Nearly $2,000 Bill for Tiny Scratch on Rental Car, Questions Repairs",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNOHBjUzNSUjgtaEJlck1DU0VZd1ZBX21QYVNrSDFWY1IyZGRfTVJDWDZXM3RYb2tTTDFud0FQNzZ6LWhlZGJMMHpBODlZRmZWbExnZnFzQ2tmWGppbTdoYTFhX1l5NFFOb2lkYjdIcXlfSE0tT0lNV0plOUVyNEpNYTJSSklxaGhINmxsNTJJd1k?oc=5",
      "source": "Yahoo Autos",
      "published": "2026-11-19T08:00:00Z",
      "tags": [
@@ -116,42 +161,6 @@
      "tags": [
       "rental"
      ]
-    },
-    {
-     "title": "Hertz Is Closing Its Used Car Lots",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1yRHVadUVGX0FsSTZhVzRSeXo3WVBiM2ZBQWswM0FPUzBIMTYwV2JoOURUazBPaGlkcHU1a2lRSDMxbW1DbHlhcTB0dlZSV0RtOUFvS3VkZVlYVUZqRmFibnV1ejc3ajAwSmZ1WENnVdIBf0FVX3lxTE1OU2JaalgyblV0MDI4WFdUcGNteDVBbmM0TWxTZERlVERfd0FxQVRCeWdZRTR0Q0pUSkNMT08xQVlMd2k0WDk3RmJiY0FGZXBEbjB5ck1QeHk0aUxYVjNnLTRhZlNQMXJ2TG5EZ2VKRVY0QWpHUUZaSzZ6NXBWblk?oc=5",
-     "source": "Car Pro Show",
-     "published": "2026-11-17T08:00:00Z",
-     "tags": [
-      "rental"
-     ]
-    },
-    {
-     "title": "California fines Hertz $1.5 million for breaking state data privacy law",
-     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0taWdaMDVfRmdmT0Q4MzZSYlZ4X1ZINUdxMllwVGpIN3k0UXdWc0xTaU9RMWV6M2Y5T25JMmtnYVdOSWZUME1TZ21GdEdmSjhfazlBbXJydWxCLVoxYVBWb3NuWEk0dU1vWnd5X1kxVDFRR21tVHNHZw?oc=5",
-     "source": "The Record from Recorded Future News",
-     "published": "2026-11-17T08:00:00Z",
-     "tags": [
-      "rental"
-     ]
-    },
-    {
-     "title": "Hertz, Avis: Parsing the Q3 Headwinds and Tailwinds",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTDdEa2tyR0tRWjUxTEJTd1JVdE1iMFBVVEh3V19NYUNYelRXTkZoNkQzRFBQQ2ZnU0Y1RUxjb2VMY3VaV0xPNTJuQ2pZMlo4ZHNyaV9rNUh2MEstWnNSMHprMURjNU1UdjQtWHVCZVV1cGFPS191MFZ1VjFMOURHcGl4YmdIRFVFMk5TQlh3?oc=5",
-     "source": "Auto Rental News",
-     "published": "2026-11-15T08:00:00Z",
-     "tags": [
-      "rental"
-     ]
-    },
-    {
-     "title": "Renewed for 2022: Hertz continues to give elite status benefits to all new loyalty members",
-     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBTb2kyUmMwOUNHa3Q4M1pZNkI1R1pFbFVVYlpWcFVZc3dqSW9Gckgwb1NoeWotUmJvZ2xwOTNiLWJiMUFOa3JSVk00MXMtbUd5bkdFYlRtUWNvUkd0RUxzTjdB?oc=5",
-     "source": "The Points Guy",
-     "published": "2026-11-15T05:14:21Z",
-     "tags": [
-      "rental"
-     ]
     }
    ]
   },
@@ -159,6 +168,64 @@
    "id": "enterprise",
    "name": "Enterprise",
    "items": [
+    {
+     "title": "Enterprise Mobility acquires chauffeur services platform",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORkJEQkdaWmJIcHFBT3FIQ0EyR3MyMmlTWnkxREdseWdQRzhfQ29SSHpENGhjUjBxNnd0U09WR012WF92WHltX1VEZzY4YWRuYlpPbzV3NUpDYm5jX3JDM3ozYTdfNkd1Nmg5c2g4LThSaHoxYlR0RTh1Rjh3azQtdlEyV0FTNUltY3RBSkZYQkFiSWs4dnNLZjF6YV94d2dscGZoRkVueFliVXM?oc=5",
+     "source": "The Business Journals",
+     "published": "2026-12-01T20:00:00Z",
+     "tags": [
+      "deal",
+      "rental"
+     ]
+    },
+    {
+     "title": "Enterprise Mobility buys chauffeur platform Savoya, entering executive travel",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORFV5b0hNZld4STNNTmFYeTJPMnFLdUlmZWJMbmFoUW4zS3lpRjJzTERzOVNVTmxtOHd0M1hhWDI4U2toWmNEV3dDR1FvYV9EWkg5bkF6R1RtR0JtT01BX2lELVF1VUtseWJpMXlrd08zSjFqNEJlY2YzeEs1Q1BFZUJmbVRqT3hhb2JJcG5zSjBxNlRzNmk3YzJDY0g2VVRKdDF4TEVWTGEzT2JFYkVF?oc=5",
+     "source": "Dealroom",
+     "published": "2026-12-01T15:55:54Z",
+     "tags": [
+      "deal",
+      "rental"
+     ]
+    },
+    {
+     "title": "Enterprise Mobility Completes Acquisition of Chauffeur Platform Savoya",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbG9FVHpCM0dzSkstZ0pKN0F0bFdpWUxBWmdRbkpOMHdMUmlYUjl6Y1dUNEVhVHI0cXhZa1gtUkUyM09DT2xwMm5YTkFELTNUcU1zTlc4U0FIZHphVVNHa2UwN1RrN0toNFJoQkgyNFA0ZjU5eG1TV0dPQTJWcVJCcnFGQ2tFQXMxSU9VWmNEU3lZN2k0YWoyUTBKMC1mQQ?oc=5",
+     "source": "Securities.io",
+     "published": "2026-12-01T15:55:37Z",
+     "tags": [
+      "deal",
+      "rental"
+     ]
+    },
+    {
+     "title": "Enterprise Mobility Adds Premium Chauffeur Services to Portfolio",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRE1nZEthNzBCQjhieXZnYjMzTkFmU1NrTHVCSzNfSWNZelEtSy1VbzE3SjBQUnljR0lHc2F4Y2hqaHV4WWoxcFNPUGFHUkluUU1JVnRjRjY2eGpYalZsaHk5U1A3NFdLMWRHLWdnMmFRbHN0RVZzUmhobkRDYzliaGYzTFEydVhWd3VpYnJOelBhUXJrOFRqUjUyN1llVjE5Ry1aU2U2d2RrZw?oc=5",
+     "source": "TravelPulse",
+     "published": "2026-12-01T15:49:00Z",
+     "tags": [
+      "rental"
+     ]
+    },
+    {
+     "title": "Enterprise Mobility to Acquire Savoya, Leading Platform in Premium Executive Ground Transportation",
+     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPV0gtS0V3LXpaV3pEa1NTdjI0TjJmLWlwSDI4ZzdONWtBSEljN0wxdkNscFM3RnYxSVNjN3VSTUN3UmIwaTZaczVmRHh0TnRsRGkwbmdSZFRPRWo3U2RFNEw1bVItcXdOUG5Cak9OXzZLQ0RtSWpIcFBfbGZENUJWU25nOHctMjEtUjVNSS1HMkxvYUMxblE2dEc2eFk1dmFJMFdiWlVpYWRtQjRiOGdHb1Q1Q2tOSzZ1dkRMTldqUEk2LUFKdGh1VV9HXzZ4U0V6ekg1cVhiZnppektwNnFMNUFXNkEtMjZZ?oc=5",
+     "source": "PR Newswire",
+     "published": "2026-12-01T15:15:00Z",
+     "tags": [
+      "deal",
+      "rental"
+     ]
+    },
+    {
+     "title": "Jacky’s to showcase Samsung enterprise mobility and Knox at GITEX 2026",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVVJXTDhucEh6V0VFX2lvNUZROVB6aWJJVkVsb3Y0Mm5zbzJFcGhqNlJFb1p2UXFvRF94VHdmc0tadWFuVjMtYVJQUlFCUWNoUldQNlVtZVNVZmpTMk9VbE5ncEwzUFR6akFyY2YxY1Y0YVNxNmlDYjJXTm40OHlUdDhXSjUyaXpOeUZJSHlfTmVXLUtZZERsd2dyb0tBZy1CZ2tfLWpmM2dFbmhScUtDMUx1cWdKTmdwbkE?oc=5",
+     "source": "TradeArabia",
+     "published": "2026-12-01T06:57:25Z",
+     "tags": [
+      "rental"
+     ]
+    },
     {
      "title": "Wireless Logic Celebrates Global IoT Expansion with Enterprise Mobility & IoT Gamechanger Award",
      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNajJ2c2xwcUc5TWhHUHA5SHI2aTc5U2NJRmVjOE92QS00WHVMRUwxcFAwSGQ0TFo0UnRfakZ6alVZQmFaRjFjbVVxUDlCSllraUF6TjMteU5RY1VLYUx4d2hnRzRCT3NrTXF3TEphRC1jZTRnV2l1LXFmSnhBa3FQSG1CcE9uaEIwdEpvUDN4SXpUVmRESTBDQVNQZ0ozVUVJelcyY2hGbFA3MFlXblBxMVRyMEdHallmbVRFQmNnQmdYM1cwa0MwSExDY1F3c0txMi1EMjNwaDlVNnprd29LVmpR?oc=5",
@@ -210,39 +277,6 @@
      "tags": [
       "rental"
      ]
-    },
-    {
-     "title": "Enterprise Mobility grows revenue 7% to $42 billion, fueled by global expansion",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOX19kaVlqamUwcV94TkhzQklnUTJZaEp2bU4wcGJ1TXVuTmI1bTI5cXNGai1pS0x4UGNVUEJlal9fQzhFaXdXSzM2ZWhLdHlrcFk3UFY0cjNLU3l5M3J6NU9Mb0JnNzBha1J5a0c5Ymg5RXRscm96bzZib2ZMcF8xUzdmbjFzMkhHZjFGNGQ0NW9PNXBnaWUwNWE4RQ?oc=5",
-     "source": "The Business Journals",
-     "published": "2026-11-12T08:00:00Z",
-     "tags": [
-      "rental"
-     ]
-    },
-    {
-     "title": "Sanchar Telesystems and Crosscall Partner to Accelerate Next-Generation Enterprise Mobility Solutions in India",
-     "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNaWV1OUhlUi1qUDhQNmNwOEVPVDFERE95ai1RNHlqOE1LamNkaWNjZjZiVGx0Ul9UWEhYQy1CZE00U0NWSnlrYS1oWkhNMndHQ1pCU0ZTcVBoVVdyOG83OGxjOU5GVTI0al96ZXpCVWdUU1lkTEU0VkRDZnE2R0I4LTlqbTZ6MUNDMkVMUTItcWFhdTVSNU9iaVV1b0g0VVRkUHdEMEMzNFlfTk9PZnp5d2YwckQtTEdvMXk5QUtaV192V2JjNzNxZkl2NnJHV2Q0cmJFaEZySGhoSFVJNkxpaFp5eWJpd29qTVVOOEd3WkpvX3BvM2xXUDdzNG1VWXNX?oc=5",
-     "source": "The Critical Communications Review",
-     "published": "2026-11-10T08:00:00Z",
-     "tags": [
-      "launch",
-      "rental"
-     ]
-    },
-    {
-     "title": "Richland County woman charged in alleged Enterprise Rent-A-Car insurance fraud scheme",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcWVrMWlSQ0dDdnc4NG1OM19MbHNTcTk0VzhkaTd1NktXallhcmp1YWJQRWRES1hRaG1ycDY4ZGxGb3lqaVJUMk0yR3NQU09lWXhwdGFTRXhMYnNLLTRoOG1JSjcxSFNSSGZXRjNYbVN4dUNFVFlBV01HNVlVbVlpY0lPNEwyTzNSNHZlaG1xMk05WmFQald6eVJXY29jR1VURVRJMHEyNldQUS1yMkZWci1DNzVabE0?oc=5",
-     "source": "WIS News 10",
-     "published": "2026-11-06T08:00:00Z",
-     "tags": []
-    },
-    {
-     "title": "Second woman charged in $223,000 insurance claim to Enterprise Rent-A-Car, SLED says",
-     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOeGI2UDJKZTV3amdFbHNMSEtlc0phZk91SUdxM0hISHRZM2kzUVpwTGYzYVpOeE9XaWg3N3FpMFhsaUVZUWZWS2dhUl8xdjJxT1VRNnJ0TlhQMnJEcWRtd0N1b1RhcVRkMFdhUVZjcnYteDFURmFESVpQWGZaUEhLdHB2V095N19DT3c?oc=5",
-     "source": "Yahoo",
-     "published": "2026-11-06T08:00:00Z",
-     "tags": []
     }
    ]
   },
@@ -255,6 +289,15 @@
    "id": "sixt",
    "name": "SIXT+",
    "items": [
+    {
+     "title": "The Ultimate Guide to SIXT Rent a Car [SIXT Advantage Circle Loyalty Program]",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9nQmJPYlVJUUw4cHV0RTZWWENlai0xS18tZ3BXbWdna2F5dGI2MzFXUzZmNWhSZS1jSzFTc1pTbllPWVFwclM0TExkRk9jcDcxZVRBaG1hbWZoWEJWQ1VKeG5tWVJLbDh0MXMzbTE4bw?oc=5",
+     "source": "Upgraded Points",
+     "published": "2026-12-01T15:48:04Z",
+     "tags": [
+      "rental"
+     ]
+    },
     {
      "title": "Sixt discount codes for November 2026: save £249 this Black Friday",
      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQVjhTd3JfRzVVYjVSSk0tQzdfT2JXcVJZd0llSTZqVTE3bzdCdXo1RkZPUWZMczBwVkNmd3MteUN2amVDRDRka0gxVFdHMk9SNlh0YUZzQkg1a2VPLXRtelBGeGdGOGVBbm8zcVplLWRraW4yaVhncm1KSEhTN0diemtn?oc=5",
@@ -322,15 +365,6 @@
      "tags": [
       "rental",
       "ev"
-     ]
-    },
-    {
-     "title": "Autonomy Subscription Reservations Jump 109%, Adds Off-Lease Program",
-     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQNHVKTGphWjJFcnhZdUl0eFNhekZZNkpjYXNZRkF6UDJ2R1U1SUlYQ1llMGxkRFRvZVk4R0NfUURhTnBfWmJLMHZlWDdFNFVGRnMwbG50RjAxMmJRR1FObURxUV9mdVJGV2tsZTNsNDhldnJwdjQ3UEtoeG9LakRjdjlB?oc=5",
-     "source": "The EV Report",
-     "published": "2026-11-02T08:00:00Z",
-     "tags": [
-      "rental"
      ]
     }
    ]

@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-01T02:36:37Z",
+ "updated": "2026-12-02T10:59:24Z",
  "window_days": 90,
- "campaigns_in_window": 184,
+ "campaigns_in_window": 197,
  "by_make": [
   {
    "make": "Ford",
-   "count": 17
+   "count": 18
   },
   {
    "make": "Forest River",
@@ -16,12 +16,24 @@
    "count": 7
   },
   {
+   "make": "BMW",
+   "count": 6
+  },
+  {
+   "make": "Grand Design",
+   "count": 6
+  },
+  {
+   "make": "RAM",
+   "count": 6
+  },
+  {
    "make": "Toyota",
    "count": 6
   },
   {
-   "make": "BMW",
-   "count": 5
+   "make": "Volvo",
+   "count": 6
   },
   {
    "make": "Freightliner",
@@ -38,21 +50,211 @@
   {
    "make": "Land Rover",
    "count": 5
-  },
-  {
-   "make": "Mack",
-   "count": 5
-  },
-  {
-   "make": "RAM",
-   "count": 5
-  },
-  {
-   "make": "Volvo",
-   "count": 5
   }
  ],
  "recent": [
+  {
+   "id": "26V788000",
+   "date": "2026-11-25",
+   "makes": [
+    "Grand Design"
+   ],
+   "models": [
+    "Lineage"
+   ],
+   "more_models": 0,
+   "years": [
+    2025,
+    2027
+   ],
+   "component": "Steering:Gear Box:Shaft Pitman",
+   "summary": "Grand Design RV, LLC (Grand Design) is recalling certain 2025-2027 Lineage recreational vehicles. The suspension pitman arm may become loose over time.",
+   "units": 32,
+   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V788000"
+  },
+  {
+   "id": "26V785000",
+   "date": "2026-11-25",
+   "makes": [
+    "Grand Design"
+   ],
+   "models": [
+    "Momentum"
+   ],
+   "more_models": 0,
+   "years": [
+    2027,
+    2027
+   ],
+   "component": "Electrical System:Wiring",
+   "summary": "Grand Design RV, LLC (Grand Design) is recalling certain 2027 Momentum fifth wheel recreational trailers. The light up logo may have insufficient electrical isolation, causing the logo to become energized.",
+   "units": 19,
+   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V785000"
+  },
+  {
+   "id": "26V782000",
+   "date": "2026-11-24",
+   "makes": [
+    "Ford"
+   ],
+   "models": [
+    "Bronco Sport",
+    "Escape"
+   ],
+   "more_models": 0,
+   "years": [
+    2020,
+    2024
+   ],
+   "component": "Engine And Engine Cooling:Exhaust System:Emission Control:Catalytic Converter",
+   "summary": "Ford Motor Company (Ford) is recalling certain 2020â2022 Escape and 2021-2024 Bronco Sport vehicles equipped with 1.5L engines. The catalytic converter may develop cracks and allow carbon monoxide to leak inside the vehicle cab…",
+   "units": 704152,
+   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V782000"
+  },
+  {
+   "id": "26V779000",
+   "date": "2026-11-24",
+   "makes": [
+    "Kme",
+    "Spartan Fire"
+   ],
+   "models": [
+    "Fc-94",
+    "Gladiator",
+    "Metrostar",
+    "Panther"
+   ],
+   "more_models": 1,
+   "years": [
+    2016,
+    2025
+   ],
+   "component": "Equipment:Mechanical:Carrier/Rack",
+   "summary": "Spartan Fire, LLC (Spartan) is recalling certain 2023-2024 FC-94, 2016-2019, 2022 Gladiator, 2017-2020,2022, 2024-2025 Metrostar, 2023 KME Panther, and Predator emergency vehicles. The rear cover may bypass the track latch and ph…",
+   "units": 40,
+   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V779000"
+  },
+  {
+   "id": "26V775000",
+   "date": "2026-11-24",
+   "makes": [
+    "BMW"
+   ],
+   "models": [
+    "M3 Competition",
+    "M4 Competition"
+   ],
+   "more_models": 0,
+   "years": [
+    2027,
+    2027
+   ],
+   "component": "Engine And Engine Cooling:Engine:Gasoline:Turbo/Supercharger",
+   "summary": "BMW of North America, LLC (BMW) is recalling certain 2027 BMW M3 and M4 Competition vehicles. An improperly tightened turbocharger oil line can loosen and leak oil.",
+   "units": 3,
+   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V775000"
+  },
+  {
+   "id": "26V773000",
+   "date": "2026-11-24",
+   "makes": [
+    "RAM"
+   ],
+   "models": [
+    "Promaster"
+   ],
+   "more_models": 0,
+   "years": [
+    2023,
+    2025
+   ],
+   "component": "Engine And Engine Cooling:Cooling System:Radiator Assembly",
+   "summary": "Chrysler (FCA US, LLC) is recalling certain 2023-2025 Ram ProMaster vehicles. The engine cooling fan bearing may fail and overheat.",
+   "units": 88,
+   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V773000"
+  },
+  {
+   "id": "26V772000",
+   "date": "2026-11-24",
+   "makes": [
+    "Jeep"
+   ],
+   "models": [
+    "Compass"
+   ],
+   "more_models": 0,
+   "years": [
+    2023,
+    2027
+   ],
+   "component": "Engine And Engine Cooling:Engine:Engine Control Module (Ecu/Ecm):Software",
+   "summary": "Chrysler (FCA US LLC) is recalling certain 2023-2027 Jeep Compass vehicles. The engine control module software may improperly allow the vehicle speed to exceed the tire speed rating, which can result in unexpected tire failure.",
+   "units": 81541,
+   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V772000"
+  },
+  {
+   "id": "26V771000",
+   "date": "2026-11-24",
+   "makes": [
+    "Tiffin"
+   ],
+   "models": [
+    "Cornerstone",
+    "Zephyr"
+   ],
+   "more_models": 0,
+   "years": [
+    2027,
+    2027
+   ],
+   "component": "Visibility:Rearview Mirrors/Devices:Exterior",
+   "summary": "Tiffin Motorhomes, Inc. (Tiffin) is recalling certain 2027 Cornerstone and Zephyr recreational vehicles. The sideview mirrors may detached from the support arm.",
+   "units": 17,
+   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V771000"
+  },
+  {
+   "id": "26V768000",
+   "date": "2026-11-20",
+   "makes": [
+    "Blue Bird"
+   ],
+   "models": [
+    "All American School Bus",
+    "All American School Bus (Electric)",
+    "Vision School Bus",
+    "Vision School Bus (Electric)"
+   ],
+   "more_models": 0,
+   "years": [
+    2026,
+    2027
+   ],
+   "component": "Suspension:Front:Steer Axle",
+   "summary": "Blue Bird Body Company (Blue Bird) is recalling certain 2026-2027 All American, All American electric, Vision, and Vision electric school buses. The huck collars may not have been properly connected to the mating pins.",
+   "units": 4981,
+   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V768000"
+  },
+  {
+   "id": "26V767000",
+   "date": "2026-11-20",
+   "makes": [
+    "Blue Bird"
+   ],
+   "models": [
+    "All American Transit Bus",
+    "S3Fe",
+    "Vision Transit Bus"
+   ],
+   "more_models": 0,
+   "years": [
+    2026,
+    2027
+   ],
+   "component": "Suspension:Front:Steer Axle",
+   "summary": "Blue Bird Body Company (Blue Bird) is recalling certain 2026-2027 All American, Vision, and 2026 S3FE transit buses. The huck collars may not have been properly connected to the mating pins.",
+   "units": 199,
+   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V767000"
+  },
   {
    "id": "26V766000",
    "date": "2026-11-19",
@@ -90,10 +292,73 @@
     2012,
     2013
    ],
-   "component": "Air Bags:Frontal:Driver Side:Inflator Module",
+   "component": "Air Bags:Frontal:Passenger Side:Inflator Module",
    "summary": "Honda (American Honda Motor Co.) is recalling certain 2013 Acura RDX, ILX, 2012-2013 Honda CR-V, Civic, and 2013 Accord vehicles equipped with certain Takata front and passenger air bag inflators. The inflators may rupture due to…",
    "units": 810592,
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V765000"
+  },
+  {
+   "id": "26V764000",
+   "date": "2026-11-19",
+   "makes": [
+    "Volvo"
+   ],
+   "models": [
+    "Vnl (4)"
+   ],
+   "more_models": 0,
+   "years": [
+    2027,
+    2027
+   ],
+   "component": "Steering:Critical Fasteners",
+   "summary": "Volvo Trucks North America (Volvo Trucks) is recalling certain 2027 VOLVO VNL (4) vehicles. The steering gear may be insufficiently tightened to the rail.",
+   "units": 7,
+   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V764000"
+  },
+  {
+   "id": "26V763000",
+   "date": "2026-11-19",
+   "makes": [
+    "New Flyer"
+   ],
+   "models": [
+    "Xd40",
+    "Xd60",
+    "Xde40",
+    "Xe35"
+   ],
+   "more_models": 4,
+   "years": [
+    2022,
+    2027
+   ],
+   "component": "Electrical System:Software",
+   "summary": "New Flyer of America, Inc. (New Flyer) is recalling certain 2022-2027 XE40, 2025-2026 XE60, 2026 XN35, XE35, 2026-2027 XD40, XHE40, 2027 XDE40, and XD60 transit buses. The brake lights may not illuminate when the rear service bra…",
+   "units": 180,
+   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V763000"
+  },
+  {
+   "id": "26V762000",
+   "date": "2026-11-19",
+   "makes": [
+    "Porsche"
+   ],
+   "models": [
+    "911",
+    "Panamera",
+    "Panamera 4 E-Hybrid",
+    "Panamera 4S E-Hybrid"
+   ],
+   "more_models": 2,
+   "years": [
+    2024,
+    2027
+   ],
+   "component": "Air Bags:Frontal",
+   "summary": "Porsche Cars North America, Inc. (Porsche) is recalling certain 2024-2026 Panamera, 2025-2026 Panamera Turbo S E-Hybrid, Panamera Turbo E-Hybrid, Panamera 4S E-Hybrid, Panamera 4 E-Hybrid, 911, and 2027 Panamera vehicles. A wire…",
+   "units": 14345,
+   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V762000"
   },
   {
    "id": "26V761000",
@@ -194,7 +459,7 @@
     2027,
     2027
    ],
-   "component": "Visibility:Rearview Mirrors/Devices:Interior",
+   "component": "Visibility:Windshield",
    "summary": "BMW of North America, LLC (BMW) is recalling certain 2027 M4 Convertible, and 430i, 430i xDrive, M440i, M440i xDrive convertible vehicles. The rearview mirror may be insufficiently attached. During a crash, the front passenger ai…",
    "units": 83,
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V757000"
@@ -213,7 +478,7 @@
     2022,
     2024
    ],
-   "component": "Exterior Lighting:Brake Lights",
+   "component": "Service Brakes, Hydraulic:Antilock/Traction Control/Electronic Limited Slip:Control Unit/…",
    "summary": "Chrysler (FCA US, LLC) is recalling certain 2022-2024 Ram 1500 Classic pickup trucks. The anti-lock brake (ABS) module software may misread inputs from the brake pedal and pedal sensor, which can result in improper brake light il…",
    "units": 82843,
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V756000"
@@ -236,6 +501,25 @@
    "summary": "Gillig, LLC (Gillig) is recalling certain 2023-2026 Low Floor electric transit buses. The EV resolver cable may lose electrical connectivity, unexpectedly switching from drive to neutral with no warning.",
    "units": 1323,
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V755000"
+  },
+  {
+   "id": "26V754000",
+   "date": "2026-11-17",
+   "makes": [
+    "Arboc Specialty Vehicles"
+   ],
+   "models": [
+    "Spirit Of Mobility"
+   ],
+   "more_models": 0,
+   "years": [
+    2023,
+    2024
+   ],
+   "component": "Seats:Critical Fasteners",
+   "summary": "ARBOC Specialty Vehicles, LLC (ARBOC) is recalling certain 2023-2024 Spirit of Mobility transit buses. Incorrectly tightened fasteners may cause the passenger seat frame to crack.",
+   "units": 10,
+   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V754000"
   },
   {
    "id": "26V753000",
@@ -379,297 +663,6 @@
    "summary": "Volvo Trucks North America (Volvo Trucks) is recalling certain 2027 VNL (4), VNR (4), and VN vehicles. The driveline may be missing a snap ring in the slip yoke assembly, possibly causing the driveline to separate from the vehicl…",
    "units": 1078,
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V746000"
-  },
-  {
-   "id": "26V745000",
-   "date": "2026-11-12",
-   "makes": [
-    "Winnebago"
-   ],
-   "models": [
-    "Thrive"
-   ],
-   "more_models": 0,
-   "years": [
-    2026,
-    2026
-   ],
-   "component": "Equipment:Other:Labels",
-   "summary": "Winnebago Towable (Winnebago) is recalling certain 2026 Thrive travel trailers. The original Gross Vehicle Weight Rating (GVWR) and Gross Axle Weight Rating (GAWR) were not listed the certification label after vehicle alterations…",
-   "units": 18,
-   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V745000"
-  },
-  {
-   "id": "26V744000",
-   "date": "2026-11-11",
-   "makes": [
-    "Kenworth",
-    "Peterbilt"
-   ],
-   "models": [
-    "567",
-    "579",
-    "589",
-    "T680"
-   ],
-   "more_models": 2,
-   "years": [
-    2027,
-    2027
-   ],
-   "component": "Forward Collision Avoidance: Sensing System: Radar",
-   "summary": "PACCAR Incorporated (PACCAR) is recalling certain 2027 Kenworth T680, T880, W990, Peterbilt 567, 579, and 589 vehicles. The forward-looking radar may falsely detect stationary or slow-moving objects in the left lane as relevant v…",
-   "units": 6185,
-   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V744000"
-  },
-  {
-   "id": "26V743000",
-   "date": "2026-11-11",
-   "makes": [
-    "Kenworth"
-   ],
-   "models": [
-    "T280",
-    "T380",
-    "T680",
-    "T880"
-   ],
-   "more_models": 1,
-   "years": [
-    2027,
-    2027
-   ],
-   "component": "Power Train:Driveline",
-   "summary": "PACCAR Incorporated (PACCAR) is recalling certain 2027 Kenworth T280, T380, T680, T880, and W990 vehicles. The drivelines may be missing a snap ring in the slip yoke assembly, causing the bearing cup to separate from the drivelin…",
-   "units": 982,
-   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V743000"
-  },
-  {
-   "id": "26V742000",
-   "date": "2026-11-11",
-   "makes": [
-    "Indian"
-   ],
-   "models": [
-    "Chief",
-    "Chief Bobber"
-   ],
-   "more_models": 0,
-   "years": [
-    2025,
-    2026
-   ],
-   "component": "Service Brakes, Hydraulic:Antilock/Traction Control/Electronic Limited Slip:Abs Warning L…",
-   "summary": "Indian Motorcycle Company (Indian) is recalling certain 2025-2026 Chief and Chief Bobber motorcycles. The ABS warning light on the analog speedometer may fail to illuminate during an ABS fault or ABS event. As such, these vehicle…",
-   "units": 290,
-   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V742000"
-  },
-  {
-   "id": "26V741000",
-   "date": "2026-11-10",
-   "makes": [
-    "New Flyer"
-   ],
-   "models": [
-    "Xd35",
-    "Xd40",
-    "Xd60",
-    "Xde60"
-   ],
-   "more_models": 0,
-   "years": [
-    2021,
-    2026
-   ],
-   "component": "Fuel System, Diesel:Delivery:Hoses, Lines/Piping, And Fittings",
-   "summary": "New Flyer of America, Inc. (New Flyer) is recalling certain 2021-2026-XD40, 2022-2026 XD35, 2023-2024 XDE60, and 2023-2026 XD60 transit buses. The remote fuel filter hoses may separate from the fitting, causing a fuel leak and an…",
-   "units": 1182,
-   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V741000"
-  },
-  {
-   "id": "26V740000",
-   "date": "2026-11-09",
-   "makes": [
-    "Rosenbauer"
-   ],
-   "models": [
-    "Avenger",
-    "Commander",
-    "Warrior"
-   ],
-   "more_models": 0,
-   "years": [
-    2021,
-    2026
-   ],
-   "component": "Electrical System:Wiring:Fuses And Circuit Breakers",
-   "summary": "Rosenbauer America (Rosenbauer) is recalling certain 2021-2026 Commander, Warrior, and 2021, 2024-2025 Avenger emergency vehicles equipped with a Bussmann mini fuse box. The fuse box may not have the correct amperage capacity, ca…",
-   "units": 937,
-   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V740000"
-  },
-  {
-   "id": "26V739000",
-   "date": "2026-11-09",
-   "makes": [
-    "Utilimaster"
-   ],
-   "models": [
-    "Upfit"
-   ],
-   "more_models": 0,
-   "years": [
-    2017,
-    2026
-   ],
-   "component": "Equipment:Other:Labels",
-   "summary": "Shyft Group (Shyft) is recalling certain 2017, 2020-2026 Utilimaster Upfit vehicles. The tire and loading label may not list the combined weight value. As such, these vehicles fail to comply with the requirements of Federal Motor…",
-   "units": 4399,
-   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V739000"
-  },
-  {
-   "id": "26V738000",
-   "date": "2026-11-06",
-   "makes": [
-    "Altec"
-   ],
-   "models": [
-    "Aa Series Aerial Device",
-    "Am Series Aerial Device",
-    "An Series Aerial Device"
-   ],
-   "more_models": 0,
-   "years": [
-    2025,
-    2026
-   ],
-   "component": "Equipment:Mechanical:Boom/Crane/Ladder:Critical Fasteners",
-   "summary": "Altec Industries, Inc. (Altec) is recalling certain 2025-2026 AN Series, AA Series, and AM Series Aerial Device vehicles. The retention hardware for the rear mounting pin on the jib tilt cylinder may be improperly tightened.",
-   "units": 3083,
-   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V738000"
-  },
-  {
-   "id": "26V737000",
-   "date": "2026-11-06",
-   "makes": [
-    "Freightliner",
-    "Western Star"
-   ],
-   "models": [
-    "108Sd",
-    "114Sd",
-    "47X",
-    "49X"
-   ],
-   "more_models": 3,
-   "years": [
-    2027,
-    2027
-   ],
-   "component": "Power Train:Driveline",
-   "summary": "Daimler Trucks North America, LLC (DTNA) is recalling certain 2027 Western Star 49X, Western Star 47X, Freightliner Cascadia Fifth Gen, Freightliner Cascadia, Freightliner 114SD, Freightliner Business Class M2, and Freightliner 1…",
-   "units": 3894,
-   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V737000"
-  },
-  {
-   "id": "26V736000",
-   "date": "2026-11-06",
-   "makes": [
-    "Freightliner",
-    "Western Star"
-   ],
-   "models": [
-    "4900",
-    "49X",
-    "Cascadia"
-   ],
-   "more_models": 0,
-   "years": [
-    2020,
-    2027
-   ],
-   "component": "Equipment:Other:Labels",
-   "summary": "Daimler Trucks North America, LLC (DTNA) is recalling certain 2020 Western Star 4900, 2024 Freightliner Cascadia, and 2027 Western Star 49X vehicles. The Gross Axle Weight Rating (GAWR) listed on the Federal Certification Label i…",
-   "units": 7,
-   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V736000"
-  },
-  {
-   "id": "26V735000",
-   "date": "2026-11-05",
-   "makes": [
-    "Acura"
-   ],
-   "models": [
-    "Zdx"
-   ],
-   "more_models": 0,
-   "years": [
-    2024,
-    2024
-   ],
-   "component": "Electrical System:Software",
-   "summary": "Acura (American Honda Motor Co.) is recalling certain 2024 Acura ZDX vehicles equipped with all-wheel drive. A software error may unexpectedly activate the anti-lock brake system (ABS) and release brake pressure.",
-   "units": 14648,
-   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V735000"
-  },
-  {
-   "id": "26V734000",
-   "date": "2026-11-05",
-   "makes": [
-    "Lamar Trailers"
-   ],
-   "models": [
-    "Gooseneck Trailer"
-   ],
-   "more_models": 0,
-   "years": [
-    2021,
-    2027
-   ],
-   "component": "Equipment:Mechanical:Spare Tire Mount/Rack",
-   "summary": "Lamar Trailers, Inc (Lamar Trailers) is recalling certain 2021-2027 gooseneck trailers. The spare tire may be improperly secured, allowing the spare tire to detach.",
-   "units": 8407,
-   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V734000"
-  },
-  {
-   "id": "26V733000",
-   "date": "2026-11-04",
-   "makes": [
-    "BMW"
-   ],
-   "models": [
-    "228I",
-    "228Xi",
-    "328I",
-    "328Xi"
-   ],
-   "more_models": 9,
-   "years": [
-    2012,
-    2018
-   ],
-   "component": "Engine And Engine Cooling:Cooling System:Pump",
-   "summary": "BMW of North America, LLC (BMW) is recalling certain 2012-2016 3 Series, 5 Series, Z4, 2012-2015 X1, 2013-2017 X3, 2015-2016 4 Series Gran Coupe, 2 Series Convertible, 2014-2016 328xi Gran Turismo, 2 Series Coupe, 4 Series Conver…",
-   "units": 720796,
-   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V733000"
-  },
-  {
-   "id": "26V732000",
-   "date": "2026-11-04",
-   "makes": [
-    "Volkswagen"
-   ],
-   "models": [
-    "Atlas"
-   ],
-   "more_models": 0,
-   "years": [
-    2027,
-    2027
-   ],
-   "component": "Child Seat:Vehicle Latch Anchor",
-   "summary": "Volkswagen Group of America, Inc. (Volkswagen) is recalling certain 2027 Atlas vehicles. The second-row center seat ISOFIX/LATCH child seat anchor openings may be partially obstructed by surrounding stitching, preventing a child…",
-   "units": 3914,
-   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V732000"
   }
  ]
 }
