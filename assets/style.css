@@ -214,7 +214,10 @@ h1, h2, h3, p { margin: 0; }
 .trends-map path { fill: #3a4a8c; stroke: #0d0e12; stroke-width: 1.2; cursor: pointer; transition: fill .15s; }
 .trends-map path:hover { fill: #6f86e0; }
 .trends-map path.on { fill: #ffffff; }
-.trends-map path:focus-visible { outline: none; stroke: #ffffff; stroke-width: 3; }
+.trends-map path:focus { outline: none; }
+.trends-map path:focus-visible { stroke: #ffffff; stroke-width: 3; }
+.trends-map { position: relative; }
+.trends-tip { position: absolute; z-index: 2; pointer-events: none; background: var(--white); color: var(--ink); font-size: 14px; font-weight: 600; padding: 5px 10px; border-radius: 8px; white-space: nowrap; box-shadow: 0 2px 8px rgba(0,0,0,.3); }
 .trends-sel { margin: 12px 0 0; font-size: 18px; font-weight: 600; }
 .trends-map .btn { margin-top: 12px; background: transparent; color: var(--white); border: 1.5px solid rgba(255,255,255,.6); }
 .trends-map .btn:hover { background: rgba(255,255,255,.12); }

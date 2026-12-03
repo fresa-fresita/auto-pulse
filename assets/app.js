@@ -154,7 +154,7 @@
 
   /* ---------- Search trends (Google Trends widgets) ---------- */
   var TREND_TERM = "auto";
-  var LOADER = "https://ssl.gstatic.com/trends_nrtr/1386_RC02/embed_loader.js";
+  var LOADER = "https://ssl.gstatic.com/trends_nrtr/4207_RC01/embed_loader.js";
   var trState = null, trLoader = "idle", trSeq = 0;
 
   function trendsUrl() {
@@ -198,6 +198,10 @@
 
   function buildTrends() {
     var svg = document.getElementById("tr-map");
+    var box = svg.parentNode;
+    var tip = el("div", { "class": "trends-tip", "aria-hidden": "true" });
+    tip.hidden = true;
+    box.appendChild(tip);
     var NS = "http://www.w3.org/2000/svg";
     var paths = {};
     ((window.US_MAP && window.US_MAP.states) || []).forEach(function (st) {
@@ -206,15 +210,21 @@
       p.setAttribute("tabindex", "0");
       p.setAttribute("role", "button");
       p.setAttribute("aria-label", st.name);
-      var title = document.createElementNS(NS, "title");
-      title.textContent = st.name;
-      p.appendChild(title);
       function pick() {
         trState = st;
         Object.keys(paths).forEach(function (k) { paths[k].classList.toggle("on", k === st.id); });
         renderTrends();
       }
       p.addEventListener("click", pick);
+      p.addEventListener("mouseenter", function () { tip.textContent = st.name; tip.hidden = false; });
+      p.addEventListener("mousemove", function (e) {
+        var r = box.getBoundingClientRect();
+        tip.style.left = (e.clientX - r.left + 14) + "px";
+        tip.style.top = (e.clientY - r.top + 14) + "px";
+      });
+      p.addEventListener("mouseleave", function () { tip.hidden = true; });
+      p.addEventListener("focus", function () { document.getElementById("tr-sel").textContent = st.name; });
+      p.addEventListener("blur", function () { document.getElementById("tr-sel").textContent = trState ? trState.name : "United States"; });
       p.addEventListener("keydown", function (e) { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); pick(); } });
       paths[st.id] = p;
       svg.appendChild(p);
