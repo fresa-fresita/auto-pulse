@@ -176,7 +176,6 @@
     var geo = trState ? "US-" + trState.id : "US";
     var q = TREND_TERM;
     document.getElementById("tr-sel").textContent = trState ? trState.name : "United States";
-    document.getElementById("tr-reset").style.visibility = trState ? "visible" : "hidden";
     document.getElementById("tr-title").textContent = "Top auto searches in " + (trState ? trState.name : "the United States");
     var top = document.getElementById("tr-top"), time = document.getElementById("tr-time"), fb = document.getElementById("tr-fallback");
     top.textContent = ""; time.textContent = ""; fb.hidden = true;
@@ -216,6 +215,7 @@
         Object.keys(paths).forEach(function (k) { paths[k].classList.toggle("on", k === st.id); });
         renderTrends();
       }
+      p.addEventListener("mousedown", function (e) { e.preventDefault(); });
       p.addEventListener("click", function (e) { pick(); if (e.detail) p.blur(); });
       p.addEventListener("mouseenter", function () { tip.textContent = st.name; tip.hidden = false; });
       p.addEventListener("mousemove", function (e) {
