@@ -212,8 +212,7 @@
       p.addEventListener("click", function (e) { pick(); if (e.detail) p.blur(); });
       p.addEventListener("keydown", function (e) { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); pick(); } });
       p.addEventListener("mouseenter", function () {
-        var d = brandOf(st.id);
-        tip.textContent = st.name + (d ? ": " + d[0] : "");
+        tip.textContent = st.name;
         tip.hidden = false;
       });
       p.addEventListener("mousemove", function (e) {
@@ -227,7 +226,6 @@
       mapPaths[st.id] = p;
       svg.appendChild(p);
     });
-    document.getElementById("tr-reset").addEventListener("click", function () { trState = null; renderBrands(); });
     load("state-brands.json").then(function (d) {
       brandData = d;
       Object.keys(mapPaths).forEach(function (k) {
