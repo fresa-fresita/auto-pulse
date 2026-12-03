@@ -72,6 +72,26 @@
       <button class="btn btn-dark more" id="comp-more" hidden>Show more</button>
     </section>
 
+    <section class="wrap section" id="trends" aria-labelledby="h-trends">
+      <h2 id="h-trends">Search trends</h2>
+      <p class="lede">What people in the US search for on Google. Pick a topic, then click a state.</p>
+      <div class="chips" id="tr-terms" role="group" aria-label="Choose a search topic"></div>
+      <div class="trends-layout">
+        <div class="trends-map">
+          <svg id="tr-map" viewBox="0 0 975 610" role="group" aria-label="Map of US states. Select a state to see its search trends."></svg>
+          <p class="trends-sel" id="tr-sel" aria-live="polite">United States</p>
+          <button class="btn btn-outline btn-small" id="tr-reset" type="button" hidden>Show whole US</button>
+        </div>
+        <div class="trends-panel">
+          <p class="trends-title" id="tr-title"></p>
+          <div id="tr-top" class="trends-widget"></div>
+          <div id="tr-time" class="trends-widget"></div>
+          <p class="trends-fallback" id="tr-fallback" hidden>Google's charts could not load here. <a id="tr-link" href="#" target="_blank" rel="noopener noreferrer">Open this view in Google Trends</a></p>
+          <p class="small">Data: Google Trends. Values are relative search interest, not search counts.</p>
+        </div>
+      </div>
+    </section>
+
     <section class="wrap section" id="recalls" aria-labelledby="h-recalls">
       <h2 id="h-recalls">Recalls</h2>
       <p class="lede">Vehicle safety recalls reported to NHTSA, the US federal safety regulator.</p>
@@ -147,6 +167,7 @@
     <span class="topbar-text">Nothing on this page is investment advice.</span>
   </footer>
 
+  <script src="assets/us-map.js"></script>
   <script src="assets/app.js"></script>
   <script src="assets/game.js"></script>
 </body>

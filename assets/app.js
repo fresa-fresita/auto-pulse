@@ -152,6 +152,98 @@
     more.hidden = compShown >= cur.items.length;
   }
 
+  /* ---------- Search trends (Google Trends widgets) ---------- */
+  var TREND_TERMS = ["Auto", "Car rental", "Car sharing", "Used cars", "Electric vehicle"];
+  var LOADER = "https://ssl.gstatic.com/trends_nrtr/1386_RC02/embed_loader.js";
+  var trTerm = TREND_TERMS[0], trState = null, trLoader = "idle", trSeq = 0;
+
+  function trendsUrl() {
+    return "https://trends.google.com/trends/explore?date=today%2012-m&geo=" + (trState ? "US-" + trState.id : "US") + "&q=" + encodeURIComponent(trTerm.toLowerCase());
+  }
+
+  function trendsLoader(cb) {
+    if (trLoader === "ready") return cb(true);
+    if (trLoader === "failed") return cb(false);
+    var s = document.createElement("script");
+    s.src = LOADER;
+    s.onload = function () { trLoader = window.trends && window.trends.embed ? "ready" : "failed"; cb(trLoader === "ready"); };
+    s.onerror = function () { trLoader = "failed"; cb(false); };
+    document.head.appendChild(s);
+  }
+
+  function renderTrends() {
+    var seq = ++trSeq;
+    var geo = trState ? "US-" + trState.id : "US";
+    var q = trTerm.toLowerCase();
+    document.getElementById("tr-sel").textContent = trState ? trState.name : "United States";
+    document.getElementById("tr-reset").hidden = !trState;
+    document.getElementById("tr-title").textContent = trTerm + " searches in " + (trState ? trState.name : "the United States");
+    var top = document.getElementById("tr-top"), time = document.getElementById("tr-time"), fb = document.getElementById("tr-fallback");
+    top.textContent = ""; time.textContent = ""; fb.hidden = true;
+    document.getElementById("tr-link").href = trendsUrl();
+    trendsLoader(function (ok) {
+      if (seq !== trSeq) return;
+      if (!ok) { fb.hidden = false; return; }
+      var item = { comparisonItem: [{ keyword: q, geo: geo, time: "today 12-m" }], category: 0, property: "" };
+      var cfg = { exploreQuery: "date=today 12-m&geo=" + geo + "&q=" + encodeURIComponent(q), guestPath: "https://trends.google.com:443/trends/embed/" };
+      try {
+        window.trends.embed.renderExploreWidgetTo(top, "RELATED_QUERIES", item, cfg);
+        window.trends.embed.renderExploreWidgetTo(time, "TIMESERIES", item, cfg);
+      } catch (e) { fb.hidden = false; return; }
+      setTimeout(function () {
+        if (seq === trSeq && !top.querySelector("iframe") && !time.querySelector("iframe")) fb.hidden = false;
+      }, 8000);
+    });
+  }
+
+  function buildTrends() {
+    var chips = document.getElementById("tr-terms");
+    TREND_TERMS.forEach(function (t) {
+      var b = el("button", { "class": "chip", type: "button", "aria-pressed": t === trTerm ? "true" : "false", text: t });
+      b.addEventListener("click", function () {
+        trTerm = t;
+        Array.prototype.forEach.call(chips.children, function (c) { c.setAttribute("aria-pressed", c === b ? "true" : "false"); });
+        renderTrends();
+      });
+      chips.appendChild(b);
+    });
+    var svg = document.getElementById("tr-map");
+    var NS = "http://www.w3.org/2000/svg";
+    var paths = {};
+    ((window.US_MAP && window.US_MAP.states) || []).forEach(function (st) {
+      var p = document.createElementNS(NS, "path");
+      p.setAttribute("d", st.d);
+      p.setAttribute("tabindex", "0");
+      p.setAttribute("role", "button");
+      p.setAttribute("aria-label", st.name);
+      var title = document.createElementNS(NS, "title");
+      title.textContent = st.name;
+      p.appendChild(title);
+      function pick() {
+        trState = st;
+        Object.keys(paths).forEach(function (k) { paths[k].classList.toggle("on", k === st.id); });
+        renderTrends();
+      }
+      p.addEventListener("click", pick);
+      p.addEventListener("keydown", function (e) { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); pick(); } });
+      paths[st.id] = p;
+      svg.appendChild(p);
+    });
+    document.getElementById("tr-reset").addEventListener("click", function () {
+      trState = null;
+      Object.keys(paths).forEach(function (k) { paths[k].classList.remove("on"); });
+      renderTrends();
+    });
+    /* Load Google's scripts only when the section scrolls into view. */
+    var sec = document.getElementById("trends");
+    if ("IntersectionObserver" in window) {
+      var io = new IntersectionObserver(function (entries) {
+        if (entries[0].isIntersecting) { io.disconnect(); renderTrends(); }
+      }, { rootMargin: "200px" });
+      io.observe(sec);
+    } else { renderTrends(); }
+  }
+
   /* ---------- Rental ---------- */
   function renderRental() {
     var grid = document.getElementById("rental-grid");
@@ -260,6 +352,7 @@
 
   /* ---------- Start ---------- */
   buildFilters();
+  buildTrends();
   document.getElementById("flexcar-more").addEventListener("click", function () { flexShown += 3; renderFlexcar(); });
   document.getElementById("comp-more").addEventListener("click", function () { compShown += 3; renderCompetitors(); });
   document.getElementById("recall-more").addEventListener("click", function () { recallShown += 3; renderRecalls(); });
