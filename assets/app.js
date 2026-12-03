@@ -236,15 +236,6 @@
     });
   }
 
-  /* ---------- Rental ---------- */
-  function renderRental() {
-    var grid = document.getElementById("rental-grid");
-    grid.textContent = "";
-    var items = news.filter(function (i) { return (i.tags || []).indexOf("rental") !== -1; }).slice(0, 9);
-    if (!items.length) { grid.appendChild(empty("No rental or leasing headlines in the last two weeks.")); return; }
-    items.forEach(function (i) { grid.appendChild(newsCard(i)); });
-  }
-
   /* ---------- Recalls ---------- */
   var recalls = [], recallShown = 3;
 
@@ -355,7 +346,7 @@
     news = (n && n.items) || [];
     recalls = (r && r.recent) || [];
     flexcar = mergeFlexcar((f && f.items) || [], news.filter(function (i) { return (i.tags || []).indexOf("flexcar") !== -1; }));
-    renderHero(); renderFlexcar(); renderNews(); renderCompetitors(); renderRental();
+    renderHero(); renderFlexcar(); renderNews(); renderCompetitors();
     renderRecalls(); renderBars(r);
     renderStocks();
     renderAbout(n, r, f);
