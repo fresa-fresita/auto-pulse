@@ -213,7 +213,7 @@ h1, h2, h3, p { margin: 0; }
 .trends-map svg { width: 100%; height: auto; display: block; }
 .trends-map path { fill: #3a4a8c; stroke: #0d0e12; stroke-width: 1.2; cursor: pointer; transition: fill .15s; }
 .trends-map path:hover { filter: brightness(1.25); }
-.trends-map path.on { fill: #ffffff !important; }
+.trends-map path.on, .trends-map path.on:hover { filter: brightness(0.6); }
 .trends-map svg, .trends-map path { outline: none !important; -webkit-tap-highlight-color: transparent; -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; }
 .trends-map path:focus { outline: none; }
 .trends-map path:focus-visible { stroke: #ffffff; stroke-width: 3; }
