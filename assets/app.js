@@ -208,6 +208,7 @@
       var p = document.createElementNS(NS, "path");
       p.setAttribute("d", st.d);
       p.setAttribute("tabindex", "0");
+      p.setAttribute("focusable", "true");
       p.setAttribute("role", "button");
       p.setAttribute("aria-label", st.name);
       function pick() {
@@ -215,7 +216,7 @@
         Object.keys(paths).forEach(function (k) { paths[k].classList.toggle("on", k === st.id); });
         renderTrends();
       }
-      p.addEventListener("click", pick);
+      p.addEventListener("click", function (e) { pick(); if (e.detail) p.blur(); });
       p.addEventListener("mouseenter", function () { tip.textContent = st.name; tip.hidden = false; });
       p.addEventListener("mousemove", function (e) {
         var r = box.getBoundingClientRect();

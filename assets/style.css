@@ -214,13 +214,13 @@ h1, h2, h3, p { margin: 0; }
 .trends-map path { fill: #3a4a8c; stroke: #0d0e12; stroke-width: 1.2; cursor: pointer; transition: fill .15s; }
 .trends-map path:hover { fill: #6f86e0; }
 .trends-map path.on { fill: #ffffff; }
+.trends-map svg, .trends-map path { outline: none !important; -webkit-tap-highlight-color: transparent; }
 .trends-map path:focus { outline: none; }
 .trends-map path:focus-visible { stroke: #ffffff; stroke-width: 3; }
 .trends-map { position: relative; }
 .trends-tip { position: absolute; z-index: 2; pointer-events: none; background: var(--white); color: var(--ink); font-size: 14px; font-weight: 600; padding: 5px 10px; border-radius: 8px; white-space: nowrap; box-shadow: 0 2px 8px rgba(0,0,0,.3); }
 .trends-sel { margin: 12px 0 0; font-size: 18px; font-weight: 600; }
-.trends-reset { visibility: hidden; margin-top: 8px; font: inherit; font-size: 13px; font-weight: 500; line-height: 1.2; padding: 4px 12px; border-radius: 999px; background: transparent; color: var(--white); border: 1px solid rgba(255,255,255,.6); cursor: pointer; }
-.trends-reset:hover { background: rgba(255,255,255,.14); }
+.trends-reset { visibility: hidden; margin-top: 8px; padding: 6px 14px; font-size: 14px; }
 .trends-panel { border: 1.5px solid var(--line); border-radius: var(--radius-lg); padding: 24px; background: var(--white); }
 .trends-title { margin: 0 0 12px; font-size: 18px; font-weight: 600; color: var(--navy); }
 .trends-widget:not(:empty) { margin-bottom: 12px; }
