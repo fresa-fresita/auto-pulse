@@ -79,7 +79,7 @@
 
   function buildFilters() {
     var box = document.getElementById("filters");
-    var tags = ["all"].concat(Object.keys(TAG_LABELS));
+    var tags = ["all"].concat(Object.keys(TAG_LABELS).filter(function (t) { return t !== "flexcar"; })); /* Flexcar has its own section */
     tags.forEach(function (t) {
       var b = el("button", { "class": "chip", type: "button", "aria-pressed": t === "all" ? "true" : "false", text: t === "all" ? "All" : TAG_LABELS[t] });
       b.addEventListener("click", function () {
