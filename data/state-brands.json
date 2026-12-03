@@ -1,0 +1,263 @@
+{
+ "source": "Vinitel study of over 22 million DMV registrations, reported by MotorBiscuit",
+ "url": "https://www.motorbiscuit.com/new-dmv-data-reveals-the-most-popular-car-brand-in-every-u-s-state/",
+ "published": "2026-04-06",
+ "note": "Filled in by hand. The share is the top model's share of registered cars. Rounded estimates.",
+ "states": {
+  "AL": [
+   "Ford",
+   "F-150",
+   4.8
+  ],
+  "AK": [
+   "Ford",
+   "F-150",
+   6.2
+  ],
+  "AZ": [
+   "Ford",
+   "F-150",
+   3.5
+  ],
+  "AR": [
+   "Ford",
+   "F-150",
+   5.1
+  ],
+  "CA": [
+   "Toyota",
+   "RAV4",
+   3.8
+  ],
+  "CO": [
+   "Ford",
+   "F-150",
+   3.9
+  ],
+  "CT": [
+   "Toyota",
+   "RAV4",
+   3.2
+  ],
+  "DE": [
+   "Toyota",
+   "RAV4",
+   3.4
+  ],
+  "DC": [
+   "Honda",
+   "CR-V",
+   4.1
+  ],
+  "FL": [
+   "Toyota",
+   "Corolla",
+   3.7
+  ],
+  "GA": [
+   "Toyota",
+   "Camry",
+   3.5
+  ],
+  "HI": [
+   "Toyota",
+   "Tacoma",
+   5.5
+  ],
+  "ID": [
+   "Ford",
+   "F-150",
+   6.1
+  ],
+  "IL": [
+   "Chevrolet",
+   "Silverado 1500",
+   3.2
+  ],
+  "IN": [
+   "Chevrolet",
+   "Silverado 1500",
+   4.3
+  ],
+  "IA": [
+   "Chevrolet",
+   "Silverado 1500",
+   4.6
+  ],
+  "KS": [
+   "Ford",
+   "F-150",
+   4.9
+  ],
+  "KY": [
+   "Chevrolet",
+   "Silverado 1500",
+   4.5
+  ],
+  "LA": [
+   "Ford",
+   "F-150",
+   4.7
+  ],
+  "ME": [
+   "Toyota",
+   "RAV4",
+   4.2
+  ],
+  "MD": [
+   "Toyota",
+   "RAV4",
+   3.5
+  ],
+  "MA": [
+   "Toyota",
+   "RAV4",
+   3.9
+  ],
+  "MI": [
+   "Chevrolet",
+   "Silverado 1500",
+   5.8
+  ],
+  "MN": [
+   "Chevrolet",
+   "Silverado 1500",
+   4.1
+  ],
+  "MS": [
+   "Ford",
+   "F-150",
+   4.6
+  ],
+  "MO": [
+   "Ford",
+   "F-150",
+   4.2
+  ],
+  "MT": [
+   "Ford",
+   "F-150",
+   6.5
+  ],
+  "NE": [
+   "Chevrolet",
+   "Silverado 1500",
+   4.8
+  ],
+  "NV": [
+   "Toyota",
+   "RAV4",
+   3.4
+  ],
+  "NH": [
+   "Toyota",
+   "RAV4",
+   4.1
+  ],
+  "NJ": [
+   "Honda",
+   "CR-V",
+   3.8
+  ],
+  "NM": [
+   "Ford",
+   "F-150",
+   4.5
+  ],
+  "NY": [
+   "Toyota",
+   "RAV4",
+   3.1
+  ],
+  "NC": [
+   "Ford",
+   "F-150",
+   3.8
+  ],
+  "ND": [
+   "Ford",
+   "F-150",
+   6.8
+  ],
+  "OH": [
+   "Chevrolet",
+   "Silverado 1500",
+   3.9
+  ],
+  "OK": [
+   "Ford",
+   "F-150",
+   5.2
+  ],
+  "OR": [
+   "Toyota",
+   "RAV4",
+   4.3
+  ],
+  "PA": [
+   "Chevrolet",
+   "Silverado 1500",
+   3.4
+  ],
+  "RI": [
+   "Honda",
+   "CR-V",
+   3.9
+  ],
+  "SC": [
+   "Ford",
+   "F-150",
+   4.1
+  ],
+  "SD": [
+   "Ford",
+   "F-150",
+   6.2
+  ],
+  "TN": [
+   "Ford",
+   "F-150",
+   4.3
+  ],
+  "TX": [
+   "Ford",
+   "F-150",
+   5.5
+  ],
+  "UT": [
+   "Ford",
+   "F-150",
+   4.6
+  ],
+  "VT": [
+   "Toyota",
+   "RAV4",
+   5.1
+  ],
+  "VA": [
+   "Toyota",
+   "RAV4",
+   3.6
+  ],
+  "WA": [
+   "Toyota",
+   "RAV4",
+   3.9
+  ],
+  "WV": [
+   "Chevrolet",
+   "Silverado 1500",
+   5.4
+  ],
+  "WI": [
+   "Chevrolet",
+   "Silverado 1500",
+   4.2
+  ],
+  "WY": [
+   "Chevrolet",
+   "Silverado 1500",
+   6.4
+  ]
+ }
+}

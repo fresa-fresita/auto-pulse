@@ -152,72 +152,70 @@
     more.hidden = compShown >= cur.items.length;
   }
 
-  /* ---------- Search trends (Google Trends widgets) ---------- */
-  var TREND_TERM = "auto";
-  var LOADER = "https://ssl.gstatic.com/trends_nrtr/4207_RC01/embed_loader.js";
-  var trState = null, trLoader = "idle", trSeq = 0;
+  /* ---------- Top car brand by state ---------- */
+  var BRAND_COLORS = { Ford: "#4b63d6", Toyota: "#d9534f", Chevrolet: "#e3a72f", Honda: "#2fb5a5" };
+  var brandData = null, trState = null, mapPaths = {};
 
-  function trendsUrl() {
-    return "https://trends.google.com/trends/explore?date=today%2012-m&geo=" + (trState ? "US-" + trState.id : "US") + "&q=" + encodeURIComponent(TREND_TERM);
-  }
+  function brandOf(id) { return brandData && brandData.states && brandData.states[id]; }
 
-  function trendsLoader(cb) {
-    if (trLoader === "ready") return cb(true);
-    if (trLoader === "failed") return cb(false);
-    var s = document.createElement("script");
-    s.src = LOADER;
-    s.onload = function () { trLoader = window.trends && window.trends.embed ? "ready" : "failed"; cb(trLoader === "ready"); };
-    s.onerror = function () { trLoader = "failed"; cb(false); };
-    document.head.appendChild(s);
-  }
-
-  function renderTrends() {
-    var seq = ++trSeq;
-    var geo = trState ? "US-" + trState.id : "US";
-    var q = TREND_TERM;
+  function renderBrands() {
+    var title = document.getElementById("tr-title"), big = document.getElementById("tr-brand"), sub = document.getElementById("tr-model"), src = document.getElementById("tr-source");
     document.getElementById("tr-sel").textContent = trState ? trState.name : "United States";
-    document.getElementById("tr-title").textContent = "Top auto searches in " + (trState ? trState.name : "the United States");
-    var top = document.getElementById("tr-top"), time = document.getElementById("tr-time"), fb = document.getElementById("tr-fallback");
-    top.textContent = ""; time.textContent = ""; fb.hidden = true;
-    document.getElementById("tr-link").href = trendsUrl();
-    trendsLoader(function (ok) {
-      if (seq !== trSeq) return;
-      if (!ok) { fb.hidden = false; return; }
-      var item = { comparisonItem: [{ keyword: q, geo: geo, time: "today 12-m" }], category: 0, property: "" };
-      var cfg = { exploreQuery: "date=today 12-m&geo=" + geo + "&q=" + encodeURIComponent(q), guestPath: "https://trends.google.com:443/trends/embed/" };
-      try {
-        window.trends.embed.renderExploreWidgetTo(top, "RELATED_QUERIES", item, cfg);
-        window.trends.embed.renderExploreWidgetTo(time, "TIMESERIES", item, cfg);
-      } catch (e) { fb.hidden = false; return; }
-      setTimeout(function () {
-        if (seq === trSeq && !top.querySelector("iframe") && !time.querySelector("iframe")) fb.hidden = false;
-      }, 8000);
-    });
+    Object.keys(mapPaths).forEach(function (k) { mapPaths[k].classList.toggle("on", !!trState && k === trState.id); });
+    if (!brandData || !brandData.states) {
+      title.textContent = "Top car brand by state";
+      big.textContent = "";
+      sub.textContent = "The data could not be loaded. Try again later.";
+      src.textContent = "";
+      return;
+    }
+    src.textContent = "";
+    src.appendChild(document.createTextNode("Source: "));
+    src.appendChild(extLink(brandData.url, brandData.source));
+    src.appendChild(document.createTextNode(", published " + fmtDate(brandData.published) + ". " + "Rounded estimates, updated by hand."));
+    if (trState) {
+      var d = brandOf(trState.id);
+      title.textContent = "Most common car brand in " + trState.name;
+      big.textContent = d ? d[0] : "No data";
+      sub.textContent = d ? "Top model: " + d[0] + " " + d[1] + ", " + d[2] + "% of registered cars." : "";
+    } else {
+      var counts = {};
+      Object.keys(brandData.states).forEach(function (k) { var b = brandData.states[k][0]; counts[b] = (counts[b] || 0) + 1; });
+      var order = Object.keys(counts).sort(function (a, b) { return counts[b] - counts[a]; });
+      title.textContent = "Most common car brand, across the US";
+      big.textContent = order[0] + " leads in " + counts[order[0]] + " places";
+      sub.textContent = order.slice(1).map(function (b) { return b + " in " + counts[b]; }).join(", ") + ". Counts include the District of Columbia.";
+    }
   }
 
-  function buildTrends() {
+  function buildBrands() {
+    var legend = document.getElementById("tr-legend");
+    Object.keys(BRAND_COLORS).forEach(function (b) {
+      var sw = el("span", { "class": "sw", "aria-hidden": "true" });
+      sw.style.background = BRAND_COLORS[b];
+      legend.appendChild(el("li", {}, [sw, el("span", { text: b })]));
+    });
     var svg = document.getElementById("tr-map");
     var box = svg.parentNode;
+    var NS = "http://www.w3.org/2000/svg";
     var tip = el("div", { "class": "trends-tip", "aria-hidden": "true" });
     tip.hidden = true;
     box.appendChild(tip);
-    var NS = "http://www.w3.org/2000/svg";
-    var paths = {};
     ((window.US_MAP && window.US_MAP.states) || []).forEach(function (st) {
       var p = document.createElementNS(NS, "path");
       p.setAttribute("d", st.d);
       p.setAttribute("tabindex", "0");
-      p.setAttribute("focusable", "true");
       p.setAttribute("role", "button");
       p.setAttribute("aria-label", st.name);
-      function pick() {
-        trState = st;
-        Object.keys(paths).forEach(function (k) { paths[k].classList.toggle("on", k === st.id); });
-        renderTrends();
-      }
+      function pick() { trState = st; renderBrands(); }
       p.addEventListener("mousedown", function (e) { e.preventDefault(); });
       p.addEventListener("click", function (e) { pick(); if (e.detail) p.blur(); });
-      p.addEventListener("mouseenter", function () { tip.textContent = st.name; tip.hidden = false; });
+      p.addEventListener("keydown", function (e) { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); pick(); } });
+      p.addEventListener("mouseenter", function () {
+        var d = brandOf(st.id);
+        tip.textContent = st.name + (d ? ": " + d[0] : "");
+        tip.hidden = false;
+      });
       p.addEventListener("mousemove", function (e) {
         var r = box.getBoundingClientRect();
         tip.style.left = (e.clientX - r.left + 14) + "px";
@@ -226,23 +224,18 @@
       p.addEventListener("mouseleave", function () { tip.hidden = true; });
       p.addEventListener("focus", function () { document.getElementById("tr-sel").textContent = st.name; });
       p.addEventListener("blur", function () { document.getElementById("tr-sel").textContent = trState ? trState.name : "United States"; });
-      p.addEventListener("keydown", function (e) { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); pick(); } });
-      paths[st.id] = p;
+      mapPaths[st.id] = p;
       svg.appendChild(p);
     });
-    document.getElementById("tr-reset").addEventListener("click", function () {
-      trState = null;
-      Object.keys(paths).forEach(function (k) { paths[k].classList.remove("on"); });
-      renderTrends();
+    document.getElementById("tr-reset").addEventListener("click", function () { trState = null; renderBrands(); });
+    load("state-brands.json").then(function (d) {
+      brandData = d;
+      Object.keys(mapPaths).forEach(function (k) {
+        var x = brandOf(k);
+        if (x && BRAND_COLORS[x[0]]) mapPaths[k].style.fill = BRAND_COLORS[x[0]];
+      });
+      renderBrands();
     });
-    /* Load Google's scripts only when the section scrolls into view. */
-    var sec = document.getElementById("trends");
-    if ("IntersectionObserver" in window) {
-      var io = new IntersectionObserver(function (entries) {
-        if (entries[0].isIntersecting) { io.disconnect(); renderTrends(); }
-      }, { rootMargin: "200px" });
-      io.observe(sec);
-    } else { renderTrends(); }
   }
 
   /* ---------- Rental ---------- */
@@ -353,7 +346,7 @@
 
   /* ---------- Start ---------- */
   buildFilters();
-  buildTrends();
+  buildBrands();
   document.getElementById("flexcar-more").addEventListener("click", function () { flexShown += 3; renderFlexcar(); });
   document.getElementById("comp-more").addEventListener("click", function () { compShown += 3; renderCompetitors(); });
   document.getElementById("recall-more").addEventListener("click", function () { recallShown += 3; renderRecalls(); });

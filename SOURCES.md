@@ -25,9 +25,8 @@ The site shows headline, source name, date and link only. It does not copy artic
 - One Google News search RSS per company: Turo, Zipcar, Hertz, Enterprise, Kyte, SIXT+ and Autonomy (`data/competitors.json`, kept 30 days, 12 per company). Only items whose headline names the company are kept. The queries are in `scripts/fetch_competitors.py`.
 - Unverified until the first workflow run. A company with no recent headlines shows an empty-state message.
 
-## Search trends
+## Top car brand by state
 
-- Google Trends embed widgets (top related searches and interest over time, last 12 months) for the search word "auto" in a chosen US state. Loaded in the visitor's browser from Google only when the section scrolls into view. Nothing is stored in this repository.
-- The loader address is in `assets/app.js` (`LOADER`). If Google changes it, the section shows a link to the same view on Google Trends instead.
+- Most common car brand and top model per state, from a Vinitel study of over 22 million DMV registrations, as reported by MotorBiscuit (published April 6, 2026). Filled in by hand in `data/state-brands.json`. The daily job does not update it. Replace it by hand when a newer study comes out.
+- Rounded estimates. The share shown is the top model's share of registered cars.
 - State outlines in `assets/us-map.js` come from US Atlas (US Census data, public domain).
-- Unverified from this repository. Check the live page after it deploys.
