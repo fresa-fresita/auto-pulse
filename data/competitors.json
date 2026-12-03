@@ -1,15 +1,78 @@
 {
- "updated": "2026-12-02T10:59:28Z",
+ "updated": "2026-12-03T15:08:50Z",
  "companies": [
   {
    "id": "turo",
    "name": "Turo",
    "items": [
     {
+     "title": "Turo Now Lets You Rent A Tesla With Full Self-Driving",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1XdFU4TERHeWU5TU8yRG1naVFxQVBQRll3aEs1Vi1iY3VYNGZkN29PTVJsRjlfSS1ZanZQVXBsTUxJT3kwRXJqTHRjUWdKOTZrRHNxSXQxQVlDWU1pUVplYTV5MnlQVjAxcjRqRFd0Z2Z3b2c2?oc=5",
+     "source": "Motor1.com",
+     "published": "2026-12-03T08:30:42Z",
+     "tags": [
+      "rental"
+     ]
+    },
+    {
+     "title": "Woman Books Turo For California Trip. Then Her Host Files A Jaw-Dropping Complaint Against Her: ‘The Next Airbnb’",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1Db1dubXduZGR1R05JZFZ1MHhXSnpXVDdROEI3Nk50bEtma0pIaWViVFMtVkY1QlRNODE4RENEVG9vbUVFRWxIbmFIejVLUDRqU1dhVnI4N2R3WjZHam1nM2tlRWpEQQ?oc=5",
+     "source": "Motor1.com",
+     "published": "2026-12-03T07:33:57Z",
+     "tags": [
+      "rental"
+     ]
+    },
+    {
      "title": "Turo’s Black Friday Deal: $50 Off Your Holiday Road Trip",
      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOOG5jRXlQRURkcHhYUjZkLTJnbmVlanAyWnFXaEZpNEVwcC1OcUtPQm14RHZvWlM4aVBFUm5vbFlUR01XNTJVN0o0VzBscXNEUVpDU3BWejFJV0swa09wWWRSV3BpT3RqYUltanlTQ09BQzNmRTJ4ZHkwTTFHYlpyRFVYQTlYRm5fNExN?oc=5",
      "source": "The Drive",
      "published": "2026-11-25T17:06:15Z",
+     "tags": [
+      "rental"
+     ]
+    },
+    {
+     "title": "Georgia Turo Host Says His $100,000 Hellcat Came Back With More Than $27,000 in Damage, Then Turo Paid Under $5,000",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdnBYRGZkbEhEUGZNNFAtNDBxa2d0MUZQMTZTMUxDOFRoNkRHOEl2V1NfMEdHTmZjZDFSZjhtNkY0YnYtOTVReEtoQ2dlOW80UDNrTHYwcVRCUllid29YUE0xcDVPU09oRENDZ0JldkxBeDdhUGFFTGY1VFF1OGV5R0g1NExJRmtMcEtxcw?oc=5",
+     "source": "Yahoo Autos",
+     "published": "2026-11-19T08:00:00Z",
+     "tags": [
+      "rental"
+     ]
+    },
+    {
+     "title": "Georgia Turo Host Says His $100,000 Hellcat Came Back With a Wheel Broken Off and $27,000 in Damage, Then Turo Covered Less Than $5,000",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQYUx6a0UzdXhTRU9xczVfSkJrN3c2djAyQ0drM3ptcXdVdDhNalZXN2pRYkZaanJNS1ZmOHp3VnlvMEpfZV9RREM3RUtHckdxY3c2WkZaVlZtOU9pWmkwVmxyaEtYSFJiSmExSkhWSXRPVXlPMnF1ZEI0eGhFdXRqbEw3T1VlVS1qbXlHVA?oc=5",
+     "source": "Yahoo Autos",
+     "published": "2026-11-19T08:00:00Z",
+     "tags": [
+      "rental"
+     ]
+    },
+    {
+     "title": "Man says his $100K Hellcat was damaged after Turo rental, now he’s stuck with the $30K bill",
+     "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPVGtuOUNzYkN1OS1YQkt4V3gxalNsc1hlbW1lWndUb1ZTTk5USGZfNFhBeVE4X1d4MzdvdzhGSU1KczZHNXhXeFc4SVphME9rTl9LLVZmbXBmTDNDVjNacW9ZR0pQbk5Jc0lRTmJQNXBNMDByYWVnUTg0bi1tSDV2UEphbjVtQkxYR3hPS0ZUbGhYYjBSWC1sY2dMZEdNLVRYcUlZZ0tRakJVRlA1N1ItSGhodkppUkJ1MjFoSTRUamdVZ2RhV3pTS244RWlvNUpCc01LR1FMeWtpUzc4cFNEMGV3Qi1EcE9zOEREWVRyUWpCQdIBhgJBVV95cUxNeTZwbGplV1FSd2Y4NnVTVXJkYUNyN3F2YzBJd3RqSWllQk44Sk5oX1VrNGo5bjkyRVd6MnR3dTdBMFhHLXRIb1RSQXpZa0JRc3FUejBScEFCVWJxZkE4NnVpUTlKbUZ5Yy05S1BjUzBGMWlWbGJEV3lGN3NBeWVoejlDU09tRUM0X2trYWJ3c0FTMFUxYXYzTW13ZnJVY24xVnZ2aEM5bm13T05OaGUtUzI3YzVwRW14dUM0ZF9sLU5pX2w1b2UzQjJHOU8xajliMi1mZUtpYzZfNXVndlJJeWd1aGpyMldHSEJESWVmbV80NVp1U3J0TmNfNzdDMmFoa2RNaThn?oc=5",
+     "source": "WSB-TV",
+     "published": "2026-11-17T08:00:00Z",
+     "tags": [
+      "rental"
+     ]
+    },
+    {
+     "title": "AAdvantage Globe Card - How To Use the $240 Turo Credit [2025]",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOT2tYSGN4QkdjOUwtSEJTSGdYU0F5bXg4X3FvZDAxZkxxWWg5YTBGNC1lV0tHbDdQLXV5WXVGYXc2dEpCMTFkRk5lRktBdVdsLWFYV01jZW9xYVY4MlF0S0Z0ZzJmdWNXbkpvVVhqRHRZc1ZyNUQzbnlmWV8wM09rbVhuTVhtWjZUSFE?oc=5",
+     "source": "Upgraded Points",
+     "published": "2026-11-17T08:00:00Z",
+     "tags": [
+      "rental"
+     ]
+    },
+    {
+     "title": "Amex Offer: Earn 4,500 Points Through Turo Car Sharing",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbWZ6U3dQaFJGWmlFMm0zRzF6cko1RDF5eHI0R3BMcmlNMVRQWTRQdHFnaVZKa214YlNHS3lNMDEtckFKd1o4aEZ0TkRaTm1uOFFubXFqSnNTWC1zN083R3FjMzlDUnluald4V2ZQMWpUZnpCUktNdlBaREo0WEhGdFRFempLWnFhdW5XZHpxVzlTN2R4Q3pNODRLU2Yxdw?oc=5",
+     "source": "The Points Guy",
+     "published": "2026-11-15T04:49:29Z",
      "tags": [
       "rental"
      ]
@@ -99,6 +162,15 @@
      ]
     },
     {
+     "title": "Hertz Is Shutting Down Its Used-Car Stores, and the Rental Counter Is Now the Showroom",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQXzZsV3hjRWtOYjF4b2VxblFOMlpUZ2gxM2JGT2YxTXVCTk1DVVhleGdJZFcybnhlYUEyYkZxalRYMmwyM19waVoxUlpzWEtPYUgwUWJncTZHQURZRlRtR3FvQmhPYUVDSV9NbWZVR3U0bENUN3QtdXVHRDJ0Q2UtQWFkU1YyajlZaHJURkZYTDA1ay1JYU5rTkdveUFMbGNyN1E?oc=5",
+     "source": "Yahoo Autos",
+     "published": "2026-11-19T08:00:00Z",
+     "tags": [
+      "rental"
+     ]
+    },
+    {
      "title": "Exclusive | Hertz Bank Lenders Form Group as Financial Risks Mount",
      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPOTZLS0l6dVJQc1lOMnJGQ3VXNUVSQnBrZWdsWl9HanB3RnhkMHVkd2ZqT3JUUzhqNl9wYkoxNVM0OE9DakxGM0RqRXdQTC1wVTBLSkN1bkl5bzVSaklpQXhIbFh4Zk9nSklvNlBPX1paZERtdzBiRTVTM0FhWkx3aG84ejJ6czBFRERQUHpKdUFVNXhxVTY0MVZDdG5hV2c?oc=5",
      "source": "WSJ",
@@ -111,15 +183,6 @@
      "title": "Hertz to Pay $1.55 Million Over Customer Data Privacy Violations",
      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOemR2MHNHNnpyTERCamc0X2JadEpHN1dDMm54NmtpMFh2dE42RDFVZmdWbm9QWmRPYWhVV2YwZU5URS1QSnd3SXdpSjN4Sndpc19XZXdfUnktVEM2ME1rNEI2dmlma29Pd0wyUldONnUzT05TbGFTeU8taFFFUEsyVzhYVmVrdGluaHdleVNrTjVydlBW?oc=5",
      "source": "Law Commentary",
-     "published": "2026-11-19T08:00:00Z",
-     "tags": [
-      "rental"
-     ]
-    },
-    {
-     "title": "Hertz Is Shutting Down Its Used-Car Stores, and the Rental Counter Is Now the Showroom",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQXzZsV3hjRWtOYjF4b2VxblFOMlpUZ2gxM2JGT2YxTXVCTk1DVVhleGdJZFcybnhlYUEyYkZxalRYMmwyM19waVoxUlpzWEtPYUgwUWJncTZHQURZRlRtR3FvQmhPYUVDSV9NbWZVR3U0bENUN3QtdXVHRDJ0Q2UtQWFkU1YyajlZaHJURkZYTDA1ay1JYU5rTkdveUFMbGNyN1E?oc=5",
-     "source": "Yahoo Autos",
      "published": "2026-11-19T08:00:00Z",
      "tags": [
       "rental"
@@ -169,6 +232,16 @@
    "name": "Enterprise",
    "items": [
     {
+     "title": "Mobility Expansion: Enterprise Mobility acquires executive transportation platform",
+     "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOMElLSHpiNklZS1k2X29VWU1KTzhScGN2dEdrY1F5V3dHMHdGaVlXMnJXbm5ZdFFsQ3BGb0lYSmtFYTM3c05UbWJXMlY0d2ZjdlZXMnNoUzl5VEtDWjZvYm9sNXJDc3RsRFREdnIxd2hxZUVrajk5SEctTy1GRDNiTFByMWRPWERDU21Sd2JuclJScjkzaTJDLTRLazN1dF9jdXRiQjVKdnptNjZUYzNIaEJUcFc3YXhFU3lRelEwc1Fkb0ZBSnFtbm1rTUpaTmthR2NhWlI3VEFTZGwtUW9v?oc=5",
+     "source": "Collision Repair Mag",
+     "published": "2026-12-02T17:06:52Z",
+     "tags": [
+      "deal",
+      "rental"
+     ]
+    },
+    {
      "title": "Enterprise Mobility acquires chauffeur services platform",
      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORkJEQkdaWmJIcHFBT3FIQ0EyR3MyMmlTWnkxREdseWdQRzhfQ29SSHpENGhjUjBxNnd0U09WR012WF92WHltX1VEZzY4YWRuYlpPbzV3NUpDYm5jX3JDM3ozYTdfNkd1Nmg5c2g4LThSaHoxYlR0RTh1Rjh3azQtdlEyV0FTNUltY3RBSkZYQkFiSWs4dnNLZjF6YV94d2dscGZoRkVueFliVXM?oc=5",
      "source": "The Business Journals",
@@ -201,7 +274,7 @@
     {
      "title": "Enterprise Mobility Adds Premium Chauffeur Services to Portfolio",
      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRE1nZEthNzBCQjhieXZnYjMzTkFmU1NrTHVCSzNfSWNZelEtSy1VbzE3SjBQUnljR0lHc2F4Y2hqaHV4WWoxcFNPUGFHUkluUU1JVnRjRjY2eGpYalZsaHk5U1A3NFdLMWRHLWdnMmFRbHN0RVZzUmhobkRDYzliaGYzTFEydVhWd3VpYnJOelBhUXJrOFRqUjUyN1llVjE5Ry1aU2U2d2RrZw?oc=5",
-     "source": "TravelPulse",
+     "source": "Travel Pulse",
      "published": "2026-12-01T15:49:00Z",
      "tags": [
       "rental"
@@ -214,6 +287,15 @@
      "published": "2026-12-01T15:15:00Z",
      "tags": [
       "deal",
+      "rental"
+     ]
+    },
+    {
+     "title": "UAE Business: Jacky’s to showcase Samsung enterprise mobility and Knox at GITEX 2026",
+     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5yU2F4Skp6Zkp5MmF2ZlBta2ZhV1dBOXpKQm5tcXlUMGI1b0Rvcy05SkNmZXJuRDRjYzVITFRobWwxTko2Mlp2bjNCd2NIbDI1UTE4?oc=5",
+     "source": "Gulf Daily News (Bahrain)",
+     "published": "2026-12-01T07:07:53Z",
+     "tags": [
       "rental"
      ]
     },
@@ -256,24 +338,6 @@
      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPM3Q5NVlFbGptQzJHNDVEVWNHMjJfSDdxOTBreFRwQmJoU3E5X3lEdEJBaHFWLVFVM3BPc18wQ1JmXzNwWjFpZGlPSDNKaG44WGdOVjRiY245U0dVaGZ0TU5DR0pHRUNmOVR4X1NGUXdDdjVDQ2hJRkF1SGNpNDE4R0EzRDlXeGdUc3hrd1lzd0VkWElfemJKSnZ1aEJYRzRQdDIxc0tiejl3Y0dZdXYzd0xBZGFOT1BFalFQbWQyTzZEQkg4clprODIxNXJRVTZqX3lZdERMcXlYc1BhWDlOcnFhUlVSV2NXNEdOV1dWMXg3dU50?oc=5",
      "source": "The Fast Mode",
      "published": "2026-11-19T14:39:11Z",
-     "tags": [
-      "rental"
-     ]
-    },
-    {
-     "title": "Jacky’s Business Solutions to showcase Samsung enterprise mobility and Knox solutions",
-     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQeDJjTkZTamhDdzVRbjZVOFpoQTlSRFIwU3g1RkdDaGZRc1BYUUhXaWhTdnNLVk03cVhraUtXXzVNOFQyQ2lyN0RXaXZSZkFzTGRPR1YtZ3oyWUlSNHRiQ2ltc2hHVGozVF9yLS14REl2TDlDcFVlY2llR29ISVlhU21rMy1zSW52TS1wdk5DelBFVzFpd0dLUkRuM2IxbmVyTlNBZ01rMlcxU0ZtUTdxbzJsOGswMi1aR1FvdEk2SkdrMjBidjhnY3hR?oc=5",
-     "source": "Intelligent CIO",
-     "published": "2026-11-16T09:21:07Z",
-     "tags": [
-      "rental"
-     ]
-    },
-    {
-     "title": "Jacky’s Business Solutions to showcase Samsung enterprise mobility and Knox at GITEX 2026",
-     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOTEMyaHBzWC05VV9GY1VmS1l2Z0pnc0VQYmprTlc3dkNJemhRWmxjT1pyUnBienJRbzFLQ1lETzV6b05oOFFjQUNnLU1UdHRWWGcxQURqNVRha3loMGV6cHhpMk1YNEJvbXhGTFhsQ0plSEYzM1JaTjQ0NGhSb3BVRjBsbEhXS3ZBcEEzc2t3RWVha0lyVElqajdlMGg2WTJHZmg1cGRjcDdqUTdnVmV2bDlVVWFhNVBkRTloREZDQUZUSzh1eXQyblRYdw?oc=5",
-     "source": "EIN News",
-     "published": "2026-11-16T08:20:00Z",
      "tags": [
       "rental"
      ]
