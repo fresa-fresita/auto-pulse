@@ -153,12 +153,12 @@
   }
 
   /* ---------- Search trends (Google Trends widgets) ---------- */
-  var TREND_TERMS = ["Auto", "Car rental", "Car sharing", "Used cars", "Electric vehicle"];
+  var TREND_TERM = "auto";
   var LOADER = "https://ssl.gstatic.com/trends_nrtr/1386_RC02/embed_loader.js";
-  var trTerm = TREND_TERMS[0], trState = null, trLoader = "idle", trSeq = 0;
+  var trState = null, trLoader = "idle", trSeq = 0;
 
   function trendsUrl() {
-    return "https://trends.google.com/trends/explore?date=today%2012-m&geo=" + (trState ? "US-" + trState.id : "US") + "&q=" + encodeURIComponent(trTerm.toLowerCase());
+    return "https://trends.google.com/trends/explore?date=today%2012-m&geo=" + (trState ? "US-" + trState.id : "US") + "&q=" + encodeURIComponent(TREND_TERM);
   }
 
   function trendsLoader(cb) {
@@ -174,10 +174,10 @@
   function renderTrends() {
     var seq = ++trSeq;
     var geo = trState ? "US-" + trState.id : "US";
-    var q = trTerm.toLowerCase();
+    var q = TREND_TERM;
     document.getElementById("tr-sel").textContent = trState ? trState.name : "United States";
     document.getElementById("tr-reset").hidden = !trState;
-    document.getElementById("tr-title").textContent = trTerm + " searches in " + (trState ? trState.name : "the United States");
+    document.getElementById("tr-title").textContent = "Top auto searches in " + (trState ? trState.name : "the United States");
     var top = document.getElementById("tr-top"), time = document.getElementById("tr-time"), fb = document.getElementById("tr-fallback");
     top.textContent = ""; time.textContent = ""; fb.hidden = true;
     document.getElementById("tr-link").href = trendsUrl();
@@ -197,16 +197,6 @@
   }
 
   function buildTrends() {
-    var chips = document.getElementById("tr-terms");
-    TREND_TERMS.forEach(function (t) {
-      var b = el("button", { "class": "chip", type: "button", "aria-pressed": t === trTerm ? "true" : "false", text: t });
-      b.addEventListener("click", function () {
-        trTerm = t;
-        Array.prototype.forEach.call(chips.children, function (c) { c.setAttribute("aria-pressed", c === b ? "true" : "false"); });
-        renderTrends();
-      });
-      chips.appendChild(b);
-    });
     var svg = document.getElementById("tr-map");
     var NS = "http://www.w3.org/2000/svg";
     var paths = {};

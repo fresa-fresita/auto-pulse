@@ -27,7 +27,7 @@ The site shows headline, source name, date and link only. It does not copy artic
 
 ## Search trends
 
-- Google Trends embed widgets (top related searches and interest over time, last 12 months) for a chosen topic and US state. Loaded in the visitor's browser from Google only when the section scrolls into view. Nothing is stored in this repository.
+- Google Trends embed widgets (top related searches and interest over time, last 12 months) for the search word "auto" in a chosen US state. Loaded in the visitor's browser from Google only when the section scrolls into view. Nothing is stored in this repository.
 - The loader address is in `assets/app.js` (`LOADER`). If Google changes it, the section shows a link to the same view on Google Trends instead.
 - State outlines in `assets/us-map.js` come from US Atlas (US Census data, public domain).
 - Unverified from this repository. Check the live page after it deploys.
