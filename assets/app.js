@@ -176,7 +176,7 @@
     var geo = trState ? "US-" + trState.id : "US";
     var q = TREND_TERM;
     document.getElementById("tr-sel").textContent = trState ? trState.name : "United States";
-    document.getElementById("tr-reset").hidden = !trState;
+    document.getElementById("tr-reset").style.visibility = trState ? "visible" : "hidden";
     document.getElementById("tr-title").textContent = "Top auto searches in " + (trState ? trState.name : "the United States");
     var top = document.getElementById("tr-top"), time = document.getElementById("tr-time"), fb = document.getElementById("tr-fallback");
     top.textContent = ""; time.textContent = ""; fb.hidden = true;
