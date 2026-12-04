@@ -1,10 +1,19 @@
 {
- "updated": "2026-12-03T15:08:50Z",
+ "updated": "2026-12-04T20:59:22Z",
  "companies": [
   {
    "id": "turo",
    "name": "Turo",
    "items": [
+    {
+     "title": "How a nail salon owner turned a Turo side-hustle into a 14-car fleet that brings up to $5,000 per vehicle",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPekV6c3kzUDA5bHRwbE9DOHFFR2xWem1hN09Gc3pJZ3Y0N2Utczg0alA2RFRncjROY2xTNHBGeS0xeTJTQVJsZ0lYWmx4YWRnS2dyNk8wekdEYVRKWC1kRWJiVU5JT1E4Y1p3U3FSTnRQY2I1NGRpV0wxWkJPSU15VWFSb1FWYm5v?oc=5",
+     "source": "Business Insider",
+     "published": "2026-12-04T10:45:00Z",
+     "tags": [
+      "rental"
+     ]
+    },
     {
      "title": "Turo Now Lets You Rent A Tesla With Full Self-Driving",
      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1XdFU4TERHeWU5TU8yRG1naVFxQVBQRll3aEs1Vi1iY3VYNGZkN29PTVJsRjlfSS1ZanZQVXBsTUxJT3kwRXJqTHRjUWdKOTZrRHNxSXQxQVlDWU1pUVplYTV5MnlQVjAxcjRqRFd0Z2Z3b2c2?oc=5",
@@ -24,10 +33,19 @@
      ]
     },
     {
+     "title": "Turo vs. Traditional Car Rentals: The Pros and Cons of Booking",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9wQVpvTmlJWDB1NlFwcmFTNnZTaDdDcnF6bW1KNVV0UGNxeFYyaVZlLWlJaEtBTkJaeVFFUjNCVzZRUlBXZVUwMWtxS0ZuT2xpUWl6OFNmNzZaaEtKcHNNTWViTXJfSnRSQkE?oc=5",
+     "source": "NerdWallet",
+     "published": "2026-11-30T08:00:00Z",
+     "tags": [
+      "rental"
+     ]
+    },
+    {
      "title": "Turo’s Black Friday Deal: $50 Off Your Holiday Road Trip",
      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOOG5jRXlQRURkcHhYUjZkLTJnbmVlanAyWnFXaEZpNEVwcC1OcUtPQm14RHZvWlM4aVBFUm5vbFlUR01XNTJVN0o0VzBscXNEUVpDU3BWejFJV0swa09wWWRSV3BpT3RqYUltanlTQ09BQzNmRTJ4ZHkwTTFHYlpyRFVYQTlYRm5fNExN?oc=5",
      "source": "The Drive",
-     "published": "2026-11-25T17:06:15Z",
+     "published": "2026-11-25T08:00:00Z",
      "tags": [
       "rental"
      ]
@@ -96,7 +114,7 @@
      "title": "Zipcar Review – Cheaper Than Owning a Car for Occasional Drivers",
      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE96TUFINklHaGhpaDJOd29MSHd1LTl1UXc5Rjk0SGt1Zm1pa29xMEc3S3V6clBWdWdtcWtBWGlSdHJTX0dKcE91S2o3cFBib1pTOTVvbGFvaw?oc=5",
      "source": "Money Crashers",
-     "published": "2026-11-23T16:00:00Z",
+     "published": "2026-11-23T08:00:00Z",
      "tags": [
       "rental"
      ]
@@ -162,18 +180,18 @@
      ]
     },
     {
-     "title": "Hertz Is Shutting Down Its Used-Car Stores, and the Rental Counter Is Now the Showroom",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQXzZsV3hjRWtOYjF4b2VxblFOMlpUZ2gxM2JGT2YxTXVCTk1DVVhleGdJZFcybnhlYUEyYkZxalRYMmwyM19waVoxUlpzWEtPYUgwUWJncTZHQURZRlRtR3FvQmhPYUVDSV9NbWZVR3U0bENUN3QtdXVHRDJ0Q2UtQWFkU1YyajlZaHJURkZYTDA1ay1JYU5rTkdveUFMbGNyN1E?oc=5",
-     "source": "Yahoo Autos",
+     "title": "Exclusive | Hertz Bank Lenders Form Group as Financial Risks Mount",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPOTZLS0l6dVJQc1lOMnJGQ3VXNUVSQnBrZWdsWl9HanB3RnhkMHVkd2ZqT3JUUzhqNl9wYkoxNVM0OE9DakxGM0RqRXdQTC1wVTBLSkN1bkl5bzVSaklpQXhIbFh4Zk9nSklvNlBPX1paZERtdzBiRTVTM0FhWkx3aG84ejJ6czBFRERQUHpKdUFVNXhxVTY0MVZDdG5hV2c?oc=5",
+     "source": "WSJ",
      "published": "2026-11-19T08:00:00Z",
      "tags": [
       "rental"
      ]
     },
     {
-     "title": "Exclusive | Hertz Bank Lenders Form Group as Financial Risks Mount",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPOTZLS0l6dVJQc1lOMnJGQ3VXNUVSQnBrZWdsWl9HanB3RnhkMHVkd2ZqT3JUUzhqNl9wYkoxNVM0OE9DakxGM0RqRXdQTC1wVTBLSkN1bkl5bzVSaklpQXhIbFh4Zk9nSklvNlBPX1paZERtdzBiRTVTM0FhWkx3aG84ejJ6czBFRERQUHpKdUFVNXhxVTY0MVZDdG5hV2c?oc=5",
-     "source": "WSJ",
+     "title": "Hertz Is Shutting Down Its Used-Car Stores, and the Rental Counter Is Now the Showroom",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQXzZsV3hjRWtOYjF4b2VxblFOMlpUZ2gxM2JGT2YxTXVCTk1DVVhleGdJZFcybnhlYUEyYkZxalRYMmwyM19waVoxUlpzWEtPYUgwUWJncTZHQURZRlRtR3FvQmhPYUVDSV9NbWZVR3U0bENUN3QtdXVHRDJ0Q2UtQWFkU1YyajlZaHJURkZYTDA1ay1JYU5rTkdveUFMbGNyN1E?oc=5",
+     "source": "Yahoo Autos",
      "published": "2026-11-19T08:00:00Z",
      "tags": [
       "rental"
@@ -242,20 +260,20 @@
      ]
     },
     {
-     "title": "Enterprise Mobility acquires chauffeur services platform",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORkJEQkdaWmJIcHFBT3FIQ0EyR3MyMmlTWnkxREdseWdQRzhfQ29SSHpENGhjUjBxNnd0U09WR012WF92WHltX1VEZzY4YWRuYlpPbzV3NUpDYm5jX3JDM3ozYTdfNkd1Nmg5c2g4LThSaHoxYlR0RTh1Rjh3azQtdlEyV0FTNUltY3RBSkZYQkFiSWs4dnNLZjF6YV94d2dscGZoRkVueFliVXM?oc=5",
-     "source": "The Business Journals",
-     "published": "2026-12-01T20:00:00Z",
+     "title": "Enterprise Mobility buys chauffeur platform Savoya, entering executive travel",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORFV5b0hNZld4STNNTmFYeTJPMnFLdUlmZWJMbmFoUW4zS3lpRjJzTERzOVNVTmxtOHd0M1hhWDI4U2toWmNEV3dDR1FvYV9EWkg5bkF6R1RtR0JtT01BX2lELVF1VUtseWJpMXlrd08zSjFqNEJlY2YzeEs1Q1BFZUJmbVRqT3hhb2JJcG5zSjBxNlRzNmk3YzJDY0g2VVRKdDF4TEVWTGEzT2JFYkVF?oc=5",
+     "source": "Dealroom",
+     "published": "2026-12-02T03:44:28Z",
      "tags": [
       "deal",
       "rental"
      ]
     },
     {
-     "title": "Enterprise Mobility buys chauffeur platform Savoya, entering executive travel",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORFV5b0hNZld4STNNTmFYeTJPMnFLdUlmZWJMbmFoUW4zS3lpRjJzTERzOVNVTmxtOHd0M1hhWDI4U2toWmNEV3dDR1FvYV9EWkg5bkF6R1RtR0JtT01BX2lELVF1VUtseWJpMXlrd08zSjFqNEJlY2YzeEs1Q1BFZUJmbVRqT3hhb2JJcG5zSjBxNlRzNmk3YzJDY0g2VVRKdDF4TEVWTGEzT2JFYkVF?oc=5",
-     "source": "Dealroom",
-     "published": "2026-12-01T15:55:54Z",
+     "title": "Enterprise Mobility acquires chauffeur services platform",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORkJEQkdaWmJIcHFBT3FIQ0EyR3MyMmlTWnkxREdseWdQRzhfQ29SSHpENGhjUjBxNnd0U09WR012WF92WHltX1VEZzY4YWRuYlpPbzV3NUpDYm5jX3JDM3ozYTdfNkd1Nmg5c2g4LThSaHoxYlR0RTh1Rjh3azQtdlEyV0FTNUltY3RBSkZYQkFiSWs4dnNLZjF6YV94d2dscGZoRkVueFliVXM?oc=5",
+     "source": "The Business Journals",
+     "published": "2026-12-01T20:00:00Z",
      "tags": [
       "deal",
       "rental"
@@ -337,7 +355,7 @@
      "title": "KDDI Spherience Wins Enterprise Mobility & IoT Gamechanger Award for Performance at The Fast Mode Awards 2026",
      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPM3Q5NVlFbGptQzJHNDVEVWNHMjJfSDdxOTBreFRwQmJoU3E5X3lEdEJBaHFWLVFVM3BPc18wQ1JmXzNwWjFpZGlPSDNKaG44WGdOVjRiY245U0dVaGZ0TU5DR0pHRUNmOVR4X1NGUXdDdjVDQ2hJRkF1SGNpNDE4R0EzRDlXeGdUc3hrd1lzd0VkWElfemJKSnZ1aEJYRzRQdDIxc0tiejl3Y0dZdXYzd0xBZGFOT1BFalFQbWQyTzZEQkg4clprODIxNXJRVTZqX3lZdERMcXlYc1BhWDlOcnFhUlVSV2NXNEdOV1dWMXg3dU50?oc=5",
      "source": "The Fast Mode",
-     "published": "2026-11-19T14:39:11Z",
+     "published": "2026-11-19T08:00:00Z",
      "tags": [
       "rental"
      ]
@@ -419,6 +437,15 @@
      "published": "2026-11-14T08:00:00Z",
      "tags": [
       "rental"
+     ]
+    },
+    {
+     "title": "Tesla invites select customers to buy Cybercab for $29,990 - with $299 monthly 'autonomy fee'",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8xOTVrMUFEeS1ZdnhVZHpzYkpEaGFwN0cydjlRRWxlU0lCem9UZXZBYVJ1bEtUb2ZiZDZpWkJkMTd1YnI4bDV3SU1BMzBMcjc1cURubkpGcEpIU1RsdVF4RGNJbWQ4YVFYQmdPMzBJMlR3QTVzaTZ0RjU3VGJ1d1U?oc=5",
+     "source": "Drive Tesla Canada",
+     "published": "2026-11-13T08:00:00Z",
+     "tags": [
+      "deal"
      ]
     },
     {
