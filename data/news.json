@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T20:59:15Z",
+ "updated": "2026-12-05T20:41:36Z",
  "sources": [
   {
    "name": "CBT News",
@@ -23,6 +23,61 @@
   }
  ],
  "items": [
+  {
+   "title": "Why NYC is trying to ban street-legal e-bikes",
+   "link": "https://electrek.co/2026/12/05/why-nyc-is-trying-to-ban-street-legal-e-bikes/",
+   "source": "Electrek",
+   "published": "2026-12-05T18:18:16Z",
+   "tags": []
+  },
+  {
+   "title": "More battery-powered locomotives headed to Union Pacific yards in 2027",
+   "link": "https://electrek.co/2026/12/05/more-battery-powered-locomotives-headed-to-union-pacific-yards-in-2027/",
+   "source": "Electrek",
+   "published": "2026-12-05T15:14:36Z",
+   "tags": [
+    "ev"
+   ]
+  },
+  {
+   "title": "Port of Oakland gets a new charging depot – and 300 Tesla Semis to go with it",
+   "link": "https://electrek.co/2026/12/05/port-of-oakland-gets-a-new-charging-depot-and-300-tesla-semis-to-go-with-it/",
+   "source": "Electrek",
+   "published": "2026-12-05T14:31:39Z",
+   "tags": [
+    "ev"
+   ]
+  },
+  {
+   "title": "Weekly roundup: China vehicle ban nears House vote, November SAAR holds at 15.7M, Ford sales fall 8.9%",
+   "link": "https://www.cbtnews.com/weekly-roundup-china-vehicle-ban-nears-house-vote-november-saar-holds-at-15-7m-ford-sales-fall-8-9/",
+   "source": "CBT News",
+   "published": "2026-12-05T10:00:50Z",
+   "tags": []
+  },
+  {
+   "title": "Samsung SDI ships its first US-made LFP batteries from its Stellantis plant",
+   "link": "https://electrek.co/2026/12/04/samsung-sdi-ships-its-first-us-made-lfp-batteries-from-its-stellantis-plant/",
+   "source": "Electrek",
+   "published": "2026-12-04T23:34:18Z",
+   "tags": []
+  },
+  {
+   "title": "Colorado’s largest solar farm is now online",
+   "link": "https://electrek.co/2026/12/04/colorados-largest-solar-farm-is-now-online/",
+   "source": "Electrek",
+   "published": "2026-12-04T22:34:56Z",
+   "tags": []
+  },
+  {
+   "title": "Top 10 EV price drops since the tax credit ended: Hyundai IONIQ 5 leads with $7,350 in savings",
+   "link": "https://electrek.co/2026/12/04/top-10-ev-price-drops-since-tax-credit-ended-hyundai-ioniq-5-leads-7350-in-savings/",
+   "source": "Electrek",
+   "published": "2026-12-04T21:58:04Z",
+   "tags": [
+    "ev"
+   ]
+  },
   {
    "title": "Podcast: Elon Musk makes Tesla lawyers nervous at shareholders’ meeting",
    "link": "https://electrek.co/2026/12/04/podcast-elon-musk-makes-tesla-lawyers-nervous-at-shareholders-meeting/",
@@ -1125,59 +1180,6 @@
    "link": "https://www.cbtnews.com/whats-motivating-luxury-car-buyers/",
    "source": "CBT News",
    "published": "2026-11-30T20:18:40Z",
-   "tags": []
-  },
-  {
-   "title": "EIA: Renewables and storage added 20x the capacity of fossil fuels and nuclear in 2026",
-   "link": "https://electrek.co/2026/11/30/eia-renewables-and-storage-added-20x-the-capacity-of-fossil-fuels-and-nuclear-in-2026/",
-   "source": "Electrek",
-   "published": "2026-11-30T20:04:41Z",
-   "tags": []
-  },
-  {
-   "title": "Anker Wall Light Cam S4 $130 low, Aiper EcoSurfer Senti solar robot pool skimmer $800, Worx 80V 24-inch snow blower, more",
-   "link": "https://electrek.co/2026/11/30/anker-wall-light-cam-s4-aiper-ecosurfer-senti-solar-robot-pool-skimmer-worx-80v-24-inch-snow-blower-more/",
-   "source": "Electrek",
-   "published": "2026-11-30T19:00:00Z",
-   "tags": []
-  },
-  {
-   "title": "Toyota’s top-selling car in Europe will become an EV, following the Corolla",
-   "link": "https://electrek.co/2026/11/30/toyotas-top-seller-europe-become-ev-after-corolla/",
-   "source": "Electrek",
-   "published": "2026-11-30T18:38:33Z",
-   "tags": [
-    "ev"
-   ]
-  },
-  {
-   "title": "Electrify America is gearing up for 800 kW EV charging",
-   "link": "https://electrek.co/2026/11/30/electrify-america-is-gearing-up-for-800-kw-ev-charging/",
-   "source": "Electrek",
-   "published": "2026-11-30T17:56:45Z",
-   "tags": [
-    "ev"
-   ]
-  },
-  {
-   "title": "BYD turns up the heat for Black Friday, cutting prices by nearly 50% in the heart of Europe",
-   "link": "https://electrek.co/2026/11/30/byd-turns-up-heat-black-friday-slashing-prices-nearly-50-heart-of-europe/",
-   "source": "Electrek",
-   "published": "2026-11-30T17:33:32Z",
-   "tags": []
-  },
-  {
-   "title": "Automotive AI Newsletter – November 30, 2026",
-   "link": "https://www.automotiveworld.com/newsletters/automotive-ai-newsletter-november-30-2026/",
-   "source": "Automotive World",
-   "published": "2026-11-30T16:30:25Z",
-   "tags": []
-  },
-  {
-   "title": "Automotive Manufacturing Newsletter – November 30, 2026",
-   "link": "https://www.automotiveworld.com/newsletters/automotive-manufacturing-newsletter-november-30-2026/",
-   "source": "Automotive World",
-   "published": "2026-11-30T16:29:30Z",
    "tags": []
   }
  ]

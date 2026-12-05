@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T20:59:22Z",
+ "updated": "2026-12-05T20:41:44Z",
  "companies": [
   {
    "id": "turo",
@@ -135,6 +135,15 @@
    "name": "Hertz",
    "items": [
     {
+     "title": "Man Gets Flat In Hertz Rental. Then He Tries To Get It Fixed At Discount Tire: ‘Do Better’",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE90SF9HZTBNeEhwYWJSSWlUdEt4YnJ3Z3ZfelJYVGZkdTB4WlpyUTFjT2V2dEx4dlIwaDBkNXhLNkIxQWNqQWYzRnprN1NtdzlWUkVJdkdnbkNHb0ZyRTJEcnBZUnZQWTVkZjhqMFVOR3Z3Y2pUVXc?oc=5",
+     "source": "Motor1.com",
+     "published": "2026-12-04T09:52:53Z",
+     "tags": [
+      "rental"
+     ]
+    },
+    {
      "title": "Hertz Closes All Hertz Car Sales Lots, Shifts Used-Vehicle Retail Online – Dashboard by NIADA",
      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMy12ZFNERjYtUnBkbS1vM3B0bmlkMm9selF0UU9uRlRWdkNUUHBnNU5qbkp3UFNYYXRXbzRtbHhaVFJmZjByempKVDFpWWktUnhIWk1yMmRNSXlsMjdaQ1ItY1lhRTBTRmJ2NjRPZWRrc0VJQ1g3VTdFUzFCSmN5Z2l6c3dUbWp4V1NOTGJZa2JIN1pIcVNScXhEekdRdGJuWUE?oc=5",
      "source": "National Independent Automobile Dealers Association",
@@ -166,15 +175,6 @@
      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPMWFQNlFEZEZQam9HVkFXZk5ubE1hMmJmQ1FPWk15RGVPOW9JSlRnLTNmVmJ1X2Q0dDZhYUJOWkpCY0UxXzZGaFVtSm14amxHLWdHemFPZHVpN1YwM25tVnVZY0w3RDA1Yll4a0YzMUpNWHBrckJRQ2pCY0ptX1FxWmZPaWRHNmYtZzFHUnRn?oc=5",
      "source": "Frequent Miler",
      "published": "2026-12-01T00:45:56Z",
-     "tags": [
-      "rental"
-     ]
-    },
-    {
-     "title": "Man Gets Flat In Hertz Rental. Then He Tries To Get It Fixed At Discount Tire: ‘Do Better’",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE90SF9HZTBNeEhwYWJSSWlUdEt4YnJ3Z3ZfelJYVGZkdTB4WlpyUTFjT2V2dEx4dlIwaDBkNXhLNkIxQWNqQWYzRnprN1NtdzlWUkVJdkdnbkNHb0ZyRTJEcnBZUnZQWTVkZjhqMFVOR3Z3Y2pUVXc?oc=5",
-     "source": "Motor1.com",
-     "published": "2026-11-29T07:16:58Z",
      "tags": [
       "rental"
      ]
@@ -260,20 +260,20 @@
      ]
     },
     {
-     "title": "Enterprise Mobility buys chauffeur platform Savoya, entering executive travel",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORFV5b0hNZld4STNNTmFYeTJPMnFLdUlmZWJMbmFoUW4zS3lpRjJzTERzOVNVTmxtOHd0M1hhWDI4U2toWmNEV3dDR1FvYV9EWkg5bkF6R1RtR0JtT01BX2lELVF1VUtseWJpMXlrd08zSjFqNEJlY2YzeEs1Q1BFZUJmbVRqT3hhb2JJcG5zSjBxNlRzNmk3YzJDY0g2VVRKdDF4TEVWTGEzT2JFYkVF?oc=5",
-     "source": "Dealroom",
-     "published": "2026-12-02T03:44:28Z",
+     "title": "Enterprise Mobility acquires chauffeur services platform",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORkJEQkdaWmJIcHFBT3FIQ0EyR3MyMmlTWnkxREdseWdQRzhfQ29SSHpENGhjUjBxNnd0U09WR012WF92WHltX1VEZzY4YWRuYlpPbzV3NUpDYm5jX3JDM3ozYTdfNkd1Nmg5c2g4LThSaHoxYlR0RTh1Rjh3azQtdlEyV0FTNUltY3RBSkZYQkFiSWs4dnNLZjF6YV94d2dscGZoRkVueFliVXM?oc=5",
+     "source": "The Business Journals",
+     "published": "2026-12-01T20:00:00Z",
      "tags": [
       "deal",
       "rental"
      ]
     },
     {
-     "title": "Enterprise Mobility acquires chauffeur services platform",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORkJEQkdaWmJIcHFBT3FIQ0EyR3MyMmlTWnkxREdseWdQRzhfQ29SSHpENGhjUjBxNnd0U09WR012WF92WHltX1VEZzY4YWRuYlpPbzV3NUpDYm5jX3JDM3ozYTdfNkd1Nmg5c2g4LThSaHoxYlR0RTh1Rjh3azQtdlEyV0FTNUltY3RBSkZYQkFiSWs4dnNLZjF6YV94d2dscGZoRkVueFliVXM?oc=5",
-     "source": "The Business Journals",
-     "published": "2026-12-01T20:00:00Z",
+     "title": "Enterprise Mobility buys chauffeur platform Savoya, entering executive travel",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORFV5b0hNZld4STNNTmFYeTJPMnFLdUlmZWJMbmFoUW4zS3lpRjJzTERzOVNVTmxtOHd0M1hhWDI4U2toWmNEV3dDR1FvYV9EWkg5bkF6R1RtR0JtT01BX2lELVF1VUtseWJpMXlrd08zSjFqNEJlY2YzeEs1Q1BFZUJmbVRqT3hhb2JJcG5zSjBxNlRzNmk3YzJDY0g2VVRKdDF4TEVWTGEzT2JFYkVF?oc=5",
+     "source": "Dealroom",
+     "published": "2026-12-01T15:55:54Z",
      "tags": [
       "deal",
       "rental"
@@ -446,16 +446,6 @@
      "published": "2026-11-13T08:00:00Z",
      "tags": [
       "deal"
-     ]
-    },
-    {
-     "title": "Autonomy Adds Volkswagen ID.4 EVs to California Subscription Fleet",
-     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE83Y3ZjcllBQlItbFVTVU1HdHdkSEl1dWNZTTVLS1VfTm9VSDdjT043RDlvamJ6VmJXVnI2dVFkbHFnbE42cWVmTUg0NE9KdUVSNy1YSG94YXVLTkZ2WERpVXJrei1oQmdWSENYZXotZ1hrenBJRGlZ?oc=5",
-     "source": "The Buzz - Electric Vehicle News",
-     "published": "2026-11-05T08:00:00Z",
-     "tags": [
-      "rental",
-      "ev"
      ]
     }
    ]

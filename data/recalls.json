@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-04T20:59:18Z",
+ "updated": "2026-12-05T20:41:39Z",
  "window_days": 90,
- "campaigns_in_window": 206,
+ "campaigns_in_window": 209,
  "by_make": [
   {
    "make": "Ford",
-   "count": 21
+   "count": 22
   },
   {
    "make": "Forest River",
@@ -53,6 +53,29 @@
   }
  ],
  "recent": [
+  {
+   "id": "26V794000",
+   "date": "2026-12-01",
+   "makes": [
+    "Kme",
+    "Spartan Fire"
+   ],
+   "models": [
+    "Fc-94",
+    "Panther",
+    "Predator",
+    "Severe Service"
+   ],
+   "more_models": 0,
+   "years": [
+    2024,
+    2026
+   ],
+   "component": "Equipment:Emergency:Fire Supression:Hoses/Piping/Fittings/Valves",
+   "summary": "Kovatch Mobile Equipment Corp. (KME) is recalling certain 2025 Spartan Fire FC-94, KME Predator, 2024-2025 Panther, and 2024-2026 Severe Service emergency vehicles. The rear cover may bypass the track latch and physical stop and…",
+   "units": 16,
+   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V794000"
+  },
   {
    "id": "26V793000",
    "date": "2026-12-01",
@@ -134,6 +157,25 @@
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V788000"
   },
   {
+   "id": "26V787000",
+   "date": "2026-11-25",
+   "makes": [
+    "Brinkley Rv"
+   ],
+   "models": [
+    "Model I"
+   ],
+   "more_models": 0,
+   "years": [
+    2026,
+    2027
+   ],
+   "component": "Structure:Body:Step/Ladder",
+   "summary": "Brinkley RV (Brinkley) is recalling certain 2026-2027 Model I trailers. The exterior ladder may not be properly secured to the support backer.",
+   "units": 183,
+   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V787000"
+  },
+  {
    "id": "26V786000",
    "date": "2026-11-25",
    "makes": [
@@ -147,7 +189,7 @@
     2022,
     2027
    ],
-   "component": "Electrical System:Propulsion System: Cables",
+   "component": "Electrical System:Propulsion System:Traction Battery",
    "summary": "International Motors, LLC (International) is recalling certain 2022-2027 IC Bus EVSB school buses. The high voltage battery cables may loosen, causing a loss of drive power.",
    "units": 2286,
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V786000"
@@ -228,6 +270,26 @@
    "summary": "Ford Motor Company (Ford) is recalling certain 2020â2022 Escape and 2021-2024 Bronco Sport vehicles equipped with 1.5L engines. The catalytic converter may develop cracks and allow carbon monoxide to leak inside the vehicle cab…",
    "units": 704152,
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V782000"
+  },
+  {
+   "id": "26V781000",
+   "date": "2026-11-24",
+   "makes": [
+    "Ford"
+   ],
+   "models": [
+    "Explorer",
+    "Transit"
+   ],
+   "more_models": 0,
+   "years": [
+    2020,
+    2027
+   ],
+   "component": "Engine And Engine Cooling:Engine:Hard Parts Internal/Mechanical",
+   "summary": "Ford Motor Company (Ford) is recalling certain 2020-2027 Explorer and 2023-2027 Transit vehicles. A connecting rod may fracture and breach the engine block, allowing engine oil to leak onto hot engine surfaces.",
+   "units": 56384,
+   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V781000"
   },
   {
    "id": "26V779000",
@@ -328,7 +390,7 @@
     2027,
     2027
    ],
-   "component": "Engine And Engine Cooling:Engine:Oil/Lubrication:Pipes, Hoses, And Fittings",
+   "component": "Engine And Engine Cooling:Engine:Gasoline:Turbo/Supercharger",
    "summary": "BMW of North America, LLC (BMW) is recalling certain 2027 BMW M3 and M4 Competition vehicles. An improperly tightened turbocharger oil line can loosen and leak oil.",
    "units": 3,
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V775000"
@@ -490,7 +552,7 @@
     2012,
     2013
    ],
-   "component": "Air Bags:Frontal:Driver Side:Inflator Module",
+   "component": "Air Bags:Frontal:Passenger Side:Inflator Module",
    "summary": "Honda (American Honda Motor Co.) is recalling certain 2013 Acura RDX, ILX, 2012-2013 Honda CR-V, Civic, and 2013 Accord vehicles equipped with certain Takata front and passenger air bag inflators. The inflators may rupture due to…",
    "units": 810592,
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V765000"
@@ -531,7 +593,7 @@
     2022,
     2027
    ],
-   "component": "Electrical System:Software",
+   "component": "Exterior Lighting:Brake Lights",
    "summary": "New Flyer of America, Inc. (New Flyer) is recalling certain 2022-2027 XE40, 2025-2026 XE60, 2026 XN35, XE35, 2026-2027 XD40, XHE40, 2027 XDE40, and XD60 transit buses. The brake lights may not illuminate when the rear service bra…",
    "units": 180,
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V763000"
@@ -597,70 +659,6 @@
    "summary": "Chrysler (FCA US, LLC) is recalling certain 2026 Dodge Durango vehicles. The vehicles were manufactured with an incorrect powertrain that may cause a loss of drive power.",
    "units": 15,
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V760000"
-  },
-  {
-   "id": "26V759000",
-   "date": "2026-11-19",
-   "makes": [
-    "Mack"
-   ],
-   "models": [
-    "Anthem An (4)",
-    "Pinnacle (Pi/Pn)",
-    "Pioneer Pr (4)"
-   ],
-   "more_models": 0,
-   "years": [
-    2027,
-    2027
-   ],
-   "component": "Steering:Linkages:Knuckle:Spindle:Arm",
-   "summary": "Mack Trucks, Inc. (Mack) is recalling certain 2027 Anthem AN (4), Pioneer PR (4), and Pinnacle (PI/PN) vehicles. Due to a manufacturing error, the front steering knuckles may crack and break, which can result in a loss of vehicle…",
-   "units": 141,
-   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V759000"
-  },
-  {
-   "id": "26V758000",
-   "date": "2026-11-19",
-   "makes": [
-    "Volvo"
-   ],
-   "models": [
-    "Vn",
-    "Vnl (4)",
-    "Vnr (4)"
-   ],
-   "more_models": 0,
-   "years": [
-    2027,
-    2027
-   ],
-   "component": "Steering:Linkages:Knuckle:Spindle:Arm",
-   "summary": "Volvo Trucks North America (Volvo Trucks) is recalling certain 2027 VNL (4), VNR (4), and VN vehicles. Due to a manufacturing error, the front steering knuckles may crack and break, which can result in a loss of vehicle steering…",
-   "units": 755,
-   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V758000"
-  },
-  {
-   "id": "26V757000",
-   "date": "2026-11-19",
-   "makes": [
-    "BMW"
-   ],
-   "models": [
-    "430I Convertible",
-    "430I Xdrive Convertible",
-    "M4 Competition Xdrive Convertible",
-    "M440I Convertible"
-   ],
-   "more_models": 1,
-   "years": [
-    2027,
-    2027
-   ],
-   "component": "Visibility:Rearview Mirrors/Devices:Interior",
-   "summary": "BMW of North America, LLC (BMW) is recalling certain 2027 M4 Convertible, and 430i, 430i xDrive, M440i, M440i xDrive convertible vehicles. The rearview mirror may be insufficiently attached. During a crash, the front passenger ai…",
-   "units": 83,
-   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V757000"
   }
  ]
 }
