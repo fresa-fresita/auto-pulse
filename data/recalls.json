@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-05T20:41:39Z",
+ "updated": "2026-12-06T20:42:30Z",
  "window_days": 90,
- "campaigns_in_window": 209,
+ "campaigns_in_window": 208,
  "by_make": [
   {
    "make": "Ford",
@@ -390,7 +390,7 @@
     2027,
     2027
    ],
-   "component": "Engine And Engine Cooling:Engine:Gasoline:Turbo/Supercharger",
+   "component": "Engine And Engine Cooling:Engine:Oil/Lubrication:Pipes, Hoses, And Fittings",
    "summary": "BMW of North America, LLC (BMW) is recalling certain 2027 BMW M3 and M4 Competition vehicles. An improperly tightened turbocharger oil line can loosen and leak oil.",
    "units": 3,
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V775000"
@@ -552,7 +552,7 @@
     2012,
     2013
    ],
-   "component": "Air Bags:Frontal:Passenger Side:Inflator Module",
+   "component": "Air Bags:Frontal:Driver Side:Inflator Module",
    "summary": "Honda (American Honda Motor Co.) is recalling certain 2013 Acura RDX, ILX, 2012-2013 Honda CR-V, Civic, and 2013 Accord vehicles equipped with certain Takata front and passenger air bag inflators. The inflators may rupture due to…",
    "units": 810592,
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V765000"

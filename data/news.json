@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T20:41:36Z",
+ "updated": "2026-12-06T20:42:27Z",
  "sources": [
   {
    "name": "CBT News",
@@ -23,6 +23,36 @@
   }
  ],
  "items": [
+  {
+   "title": "Tesla now markets SpaceX’s Starlink to owners with a $99 Mini deal",
+   "link": "https://electrek.co/2026/12/06/tesla-spacex-starlink-mini-owner-offer/",
+   "source": "Electrek",
+   "published": "2026-12-06T17:06:30Z",
+   "tags": []
+  },
+  {
+   "title": "Why I’d rather have a 45 lb e-bike than a 100-mile e-bike",
+   "link": "https://electrek.co/2026/12/06/why-id-rather-have-a-45-lb-e-bike-than-a-100-mile-e-bike/",
+   "source": "Electrek",
+   "published": "2026-12-06T14:56:06Z",
+   "tags": []
+  },
+  {
+   "title": "Xpeng puts a bullish price on its consumer humanoid robots",
+   "link": "https://electrek.co/2026/12/05/xpeng-puts-a-bullish-price-on-its-consumer-humanoid-robots/",
+   "source": "Electrek",
+   "published": "2026-12-05T22:16:15Z",
+   "tags": []
+  },
+  {
+   "title": "Forbidden fruit: Buick hybrid minivan gets 738 hp, 250 mile electric-only range",
+   "link": "https://electrek.co/2026/12/05/forbidden-fruit-buick-hybrid-minivan-gets-738-hp-250-mile-electric-only-range/",
+   "source": "Electrek",
+   "published": "2026-12-05T21:02:41Z",
+   "tags": [
+    "ev"
+   ]
+  },
   {
    "title": "Why NYC is trying to ban street-legal e-bikes",
    "link": "https://electrek.co/2026/12/05/why-nyc-is-trying-to-ban-street-legal-e-bikes/",
@@ -1150,36 +1180,6 @@
    "link": "https://www.cbtnews.com/unifor-pushes-to-block-stellantis-sale/",
    "source": "CBT News",
    "published": "2026-12-01T10:53:25Z",
-   "tags": []
-  },
-  {
-   "title": "The Kia EV3 or Chevy Equinox EV — which offers more range for less?",
-   "link": "https://electrek.co/2026/11/30/kia-ev3-or-chevy-equinox-ev-which-offers-more-range-for-less/",
-   "source": "Electrek",
-   "published": "2026-11-30T22:20:26Z",
-   "tags": [
-    "ev"
-   ]
-  },
-  {
-   "title": "Kia is overhauling the EV5 with a new style and high-tech interior [Video]",
-   "link": "https://electrek.co/2026/11/30/kia-overhauling-ev5-new-style-high-tech-interior/",
-   "source": "Electrek",
-   "published": "2026-11-30T20:53:30Z",
-   "tags": []
-  },
-  {
-   "title": "Why dealership leaders need to build conflict resilience",
-   "link": "https://www.cbtnews.com/dealership-conflict-resilience/",
-   "source": "CBT News",
-   "published": "2026-11-30T20:31:45Z",
-   "tags": []
-  },
-  {
-   "title": "What’s motivating luxury car buyers during the year-end sales push",
-   "link": "https://www.cbtnews.com/whats-motivating-luxury-car-buyers/",
-   "source": "CBT News",
-   "published": "2026-11-30T20:18:40Z",
    "tags": []
   }
  ]
