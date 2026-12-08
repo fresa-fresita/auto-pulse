@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-06T20:42:30Z",
+ "updated": "2026-12-08T02:18:14Z",
  "window_days": 90,
- "campaigns_in_window": 208,
+ "campaigns_in_window": 200,
  "by_make": [
   {
    "make": "Ford",
-   "count": 22
+   "count": 15
   },
   {
    "make": "Forest River",
@@ -36,10 +36,6 @@
    "count": 6
   },
   {
-   "make": "Freightliner",
-   "count": 5
-  },
-  {
    "make": "Honda",
    "count": 5
   },
@@ -49,6 +45,10 @@
   },
   {
    "make": "Land Rover",
+   "count": 5
+  },
+  {
+   "make": "Mack",
    "count": 5
   }
  ],
