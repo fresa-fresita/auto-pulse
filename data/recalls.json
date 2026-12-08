@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-08T02:18:14Z",
+ "updated": "2026-12-08T23:38:09Z",
  "window_days": 90,
- "campaigns_in_window": 200,
+ "campaigns_in_window": 203,
  "by_make": [
   {
    "make": "Ford",
@@ -44,15 +44,34 @@
    "count": 5
   },
   {
-   "make": "Land Rover",
+   "make": "Kenworth",
    "count": 5
   },
   {
-   "make": "Mack",
+   "make": "Land Rover",
    "count": 5
   }
  ],
  "recent": [
+  {
+   "id": "26V796000",
+   "date": "2026-12-03",
+   "makes": [
+    "Newell"
+   ],
+   "models": [
+    "P50"
+   ],
+   "more_models": 0,
+   "years": [
+    2023,
+    2027
+   ],
+   "component": "Equipment",
+   "summary": "Newell Coach Corp. (Newell) is recalling certain 2023-2027 P50 coaches. Wood components that are located too close to the electric galley heater may ignite, potentially causing a fire.",
+   "units": 103,
+   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V796000"
+  },
   {
    "id": "26V794000",
    "date": "2026-12-01",
@@ -71,7 +90,7 @@
     2024,
     2026
    ],
-   "component": "Equipment:Emergency:Fire Supression:Hoses/Piping/Fittings/Valves",
+   "component": "Equipment:Mechanical:Carrier/Rack",
    "summary": "Kovatch Mobile Equipment Corp. (KME) is recalling certain 2025 Spartan Fire FC-94, KME Predator, 2024-2025 Panther, and 2024-2026 Severe Service emergency vehicles. The rear cover may bypass the track latch and physical stop and…",
    "units": 16,
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V794000"
@@ -138,6 +157,25 @@
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V790000"
   },
   {
+   "id": "26V789000",
+   "date": "2026-11-27",
+   "makes": [
+    "Lamborghini"
+   ],
+   "models": [
+    "Temerario"
+   ],
+   "more_models": 0,
+   "years": [
+    2026,
+    2026
+   ],
+   "component": "Fuel System, Gasoline:Delivery:Hoses, Lines/Piping, And Fittings",
+   "summary": "Lamborghini (Automobili Lamborghini) is recalling certain 2026 Temerario vehicles. The fuel system may have been improperly reassembled during a previous warranty repair, which can result in a fuel leak.",
+   "units": 47,
+   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V789000"
+  },
+  {
    "id": "26V788000",
    "date": "2026-11-25",
    "makes": [
@@ -189,7 +227,7 @@
     2022,
     2027
    ],
-   "component": "Electrical System:Propulsion System:Traction Battery",
+   "component": "Electrical System:Propulsion System: Cables",
    "summary": "International Motors, LLC (International) is recalling certain 2022-2027 IC Bus EVSB school buses. The high voltage battery cables may loosen, causing a loss of drive power.",
    "units": 2286,
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V786000"
@@ -292,6 +330,29 @@
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V781000"
   },
   {
+   "id": "26V780000",
+   "date": "2026-11-24",
+   "makes": [
+    "Kenworth",
+    "Peterbilt"
+   ],
+   "models": [
+    "520",
+    "548",
+    "567",
+    "589"
+   ],
+   "more_models": 5,
+   "years": [
+    2027,
+    2027
+   ],
+   "component": "Steering:Linkages:Tie Rod Assembly",
+   "summary": "PACCAR Incorporated (PACCAR) is recalling certain 2027 Kenworth W900, W990, T480, T800B, T880, Peterbilt 520, 548, 567, and 589 vehicles. The steering arm and/or tie rod bracket fasteners may fail, resulting in a loss of steering…",
+   "units": 123,
+   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V780000"
+  },
+  {
    "id": "26V779000",
    "date": "2026-11-24",
    "makes": [
@@ -390,7 +451,7 @@
     2027,
     2027
    ],
-   "component": "Engine And Engine Cooling:Engine:Oil/Lubrication:Pipes, Hoses, And Fittings",
+   "component": "Engine And Engine Cooling:Engine:Gasoline:Turbo/Supercharger",
    "summary": "BMW of North America, LLC (BMW) is recalling certain 2027 BMW M3 and M4 Competition vehicles. An improperly tightened turbocharger oil line can loosen and leak oil.",
    "units": 3,
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V775000"
@@ -593,72 +654,10 @@
     2022,
     2027
    ],
-   "component": "Exterior Lighting:Brake Lights",
+   "component": "Electrical System:Software",
    "summary": "New Flyer of America, Inc. (New Flyer) is recalling certain 2022-2027 XE40, 2025-2026 XE60, 2026 XN35, XE35, 2026-2027 XD40, XHE40, 2027 XDE40, and XD60 transit buses. The brake lights may not illuminate when the rear service bra…",
    "units": 180,
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V763000"
-  },
-  {
-   "id": "26V762000",
-   "date": "2026-11-19",
-   "makes": [
-    "Porsche"
-   ],
-   "models": [
-    "911",
-    "Panamera",
-    "Panamera 4 E-Hybrid",
-    "Panamera 4S E-Hybrid"
-   ],
-   "more_models": 2,
-   "years": [
-    2024,
-    2027
-   ],
-   "component": "Air Bags:Frontal",
-   "summary": "Porsche Cars North America, Inc. (Porsche) is recalling certain 2024-2026 Panamera, 2025-2026 Panamera Turbo S E-Hybrid, Panamera Turbo E-Hybrid, Panamera 4S E-Hybrid, Panamera 4 E-Hybrid, 911, and 2027 Panamera vehicles. A wire…",
-   "units": 14345,
-   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V762000"
-  },
-  {
-   "id": "26V761000",
-   "date": "2026-11-19",
-   "makes": [
-    "Rivian"
-   ],
-   "models": [
-    "R1S",
-    "R1T",
-    "R2"
-   ],
-   "more_models": 0,
-   "years": [
-    2022,
-    2027
-   ],
-   "component": "Equipment:Other:Labels",
-   "summary": "Rivian Automotive, LLC (Rivian) is recalling certain 2022-2027 R1S, R1T, and 2027 R2 vehicles. The tire placard and/or certification label may not correctly list the wheel, tire, and spare tire configuration of the vehicle. As su…",
-   "units": 1619,
-   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V761000"
-  },
-  {
-   "id": "26V760000",
-   "date": "2026-11-19",
-   "makes": [
-    "Dodge"
-   ],
-   "models": [
-    "Durango"
-   ],
-   "more_models": 0,
-   "years": [
-    2026,
-    2026
-   ],
-   "component": "Engine",
-   "summary": "Chrysler (FCA US, LLC) is recalling certain 2026 Dodge Durango vehicles. The vehicles were manufactured with an incorrect powertrain that may cause a loss of drive power.",
-   "units": 15,
-   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V760000"
   }
  ]
 }
