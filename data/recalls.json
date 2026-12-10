@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-08T23:38:09Z",
+ "updated": "2026-12-10T03:21:12Z",
  "window_days": 90,
- "campaigns_in_window": 203,
+ "campaigns_in_window": 196,
  "by_make": [
   {
    "make": "Ford",
@@ -9,7 +9,7 @@
   },
   {
    "make": "Forest River",
-   "count": 11
+   "count": 9
   },
   {
    "make": "Altec",
@@ -40,19 +40,57 @@
    "count": 5
   },
   {
-   "make": "Hyundai",
-   "count": 5
-  },
-  {
    "make": "Kenworth",
    "count": 5
   },
   {
    "make": "Land Rover",
    "count": 5
+  },
+  {
+   "make": "Mack",
+   "count": 5
   }
  ],
  "recent": [
+  {
+   "id": "26V799000",
+   "date": "2026-12-04",
+   "makes": [
+    "Highland Ridge Tt"
+   ],
+   "models": [
+    "Colt"
+   ],
+   "more_models": 0,
+   "years": [
+    2027,
+    2027
+   ],
+   "component": "Equipment:Other:Labels",
+   "summary": "Highland Ridge RV (Highland Ridge) is recalling certain 2027 Colt travel trailers. The certification label and tire and loading information label may list the incorrect tire size and/or GAWR. As such, these vehicles fail to compl…",
+   "units": 12,
+   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V799000"
+  },
+  {
+   "id": "26V798000",
+   "date": "2026-12-04",
+   "makes": [
+    "Heartland"
+   ],
+   "models": [
+    "Prowler"
+   ],
+   "more_models": 0,
+   "years": [
+    2027,
+    2027
+   ],
+   "component": "Equipment:Other:Labels",
+   "summary": "Jayco, Inc. (Jayco) is recalling certain 2027 Heartland Prowler travel trailers. The certification label and tire and loading information label may list the incorrect tire size and/or GAWR. As such, these vehicles fail to comply…",
+   "units": 15,
+   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V798000"
+  },
   {
    "id": "26V796000",
    "date": "2026-12-03",
@@ -73,6 +111,27 @@
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V796000"
   },
   {
+   "id": "26V795000",
+   "date": "2026-12-03",
+   "makes": [
+    "Fleetwood",
+    "Holiday Rambler"
+   ],
+   "models": [
+    "Altitude",
+    "Incline"
+   ],
+   "more_models": 0,
+   "years": [
+    2025,
+    2027
+   ],
+   "component": "Electrical System:Wiring:Fuses And Circuit Breakers",
+   "summary": "REV Recreation Group (REV) is recalling certain 2025-2027 Holiday Rambler Incline and Fleetwood Altitude recreational vehicles. A software error may decrease the circuit protection on the interior lights.",
+   "units": 250,
+   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V795000"
+  },
+  {
    "id": "26V794000",
    "date": "2026-12-01",
    "makes": [
@@ -90,7 +149,7 @@
     2024,
     2026
    ],
-   "component": "Equipment:Mechanical:Carrier/Rack",
+   "component": "Equipment:Emergency:Fire Supression:Hoses/Piping/Fittings/Valves",
    "summary": "Kovatch Mobile Equipment Corp. (KME) is recalling certain 2025 Spartan Fire FC-94, KME Predator, 2024-2025 Panther, and 2024-2026 Severe Service emergency vehicles. The rear cover may bypass the track latch and physical stop and…",
    "units": 16,
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V794000"
@@ -135,6 +194,26 @@
    "summary": "Forest River, Inc. (Forest River) is recalling certain 2027 Flagstaff and Rockwood camping trailers. The support cross bar may be improperly welded to the frame.",
    "units": 47,
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V792000"
+  },
+  {
+   "id": "26V791000",
+   "date": "2026-11-30",
+   "makes": [
+    "Mercedes-Benz"
+   ],
+   "models": [
+    "Cla 250+ (Ev)",
+    "Cla 350 4Matic (Ev)"
+   ],
+   "more_models": 0,
+   "years": [
+    2027,
+    2027
+   ],
+   "component": "Steering:Column",
+   "summary": "Mercedes-Benz USA, LLC (MBUSA) is recalling certain 2027 CLA 250+ (EV) and CLA 350 4MATIC (EV) vehicles. The locking pawl on the mechanically adjustable steering column may be damaged.",
+   "units": 145,
+   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V791000"
   },
   {
    "id": "26V790000",
@@ -227,7 +306,7 @@
     2022,
     2027
    ],
-   "component": "Electrical System:Propulsion System: Cables",
+   "component": "Electrical System:Propulsion System:Traction Battery",
    "summary": "International Motors, LLC (International) is recalling certain 2022-2027 IC Bus EVSB school buses. The high voltage battery cables may loosen, causing a loss of drive power.",
    "units": 2286,
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V786000"
@@ -347,7 +426,7 @@
     2027,
     2027
    ],
-   "component": "Steering:Linkages:Tie Rod Assembly",
+   "component": "Steering:Linkages:Knuckle:Spindle:Arm",
    "summary": "PACCAR Incorporated (PACCAR) is recalling certain 2027 Kenworth W900, W990, T480, T800B, T880, Peterbilt 520, 548, 567, and 589 vehicles. The steering arm and/or tie rod bracket fasteners may fail, resulting in a loss of steering…",
    "units": 123,
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V780000"
@@ -575,89 +654,6 @@
    "summary": "Blue Bird Body Company (Blue Bird) is recalling certain 2026-2027 All American, Vision, and 2026 S3FE transit buses. The huck collars may not have been properly connected to the mating pins.",
    "units": 199,
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V767000"
-  },
-  {
-   "id": "26V766000",
-   "date": "2026-11-19",
-   "makes": [
-    "Genesis"
-   ],
-   "models": [
-    "Gv80"
-   ],
-   "more_models": 0,
-   "years": [
-    2026,
-    2026
-   ],
-   "component": "Suspension:Front:Control Arm:Upper Ball Joint",
-   "summary": "Hyundai Motor America (Genesis) is recalling certain 2026 Genesis GV80 vehicles. Due to a manufacturing error, the front-left upper control arm ball joint may detach from the steering knuckle, which can result in a loss of vehicl…",
-   "units": 188,
-   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V766000"
-  },
-  {
-   "id": "26V765000",
-   "date": "2026-11-19",
-   "makes": [
-    "Acura",
-    "Honda"
-   ],
-   "models": [
-    "Accord",
-    "Civic",
-    "Cr-V",
-    "Ilx"
-   ],
-   "more_models": 1,
-   "years": [
-    2012,
-    2013
-   ],
-   "component": "Air Bags:Frontal:Driver Side:Inflator Module",
-   "summary": "Honda (American Honda Motor Co.) is recalling certain 2013 Acura RDX, ILX, 2012-2013 Honda CR-V, Civic, and 2013 Accord vehicles equipped with certain Takata front and passenger air bag inflators. The inflators may rupture due to…",
-   "units": 810592,
-   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V765000"
-  },
-  {
-   "id": "26V764000",
-   "date": "2026-11-19",
-   "makes": [
-    "Volvo"
-   ],
-   "models": [
-    "Vnl (4)"
-   ],
-   "more_models": 0,
-   "years": [
-    2027,
-    2027
-   ],
-   "component": "Steering:Critical Fasteners",
-   "summary": "Volvo Trucks North America (Volvo Trucks) is recalling certain 2027 VOLVO VNL (4) vehicles. The steering gear may be insufficiently tightened to the rail.",
-   "units": 7,
-   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V764000"
-  },
-  {
-   "id": "26V763000",
-   "date": "2026-11-19",
-   "makes": [
-    "New Flyer"
-   ],
-   "models": [
-    "Xd40",
-    "Xd60",
-    "Xde40",
-    "Xe35"
-   ],
-   "more_models": 4,
-   "years": [
-    2022,
-    2027
-   ],
-   "component": "Electrical System:Software",
-   "summary": "New Flyer of America, Inc. (New Flyer) is recalling certain 2022-2027 XE40, 2025-2026 XE60, 2026 XN35, XE35, 2026-2027 XD40, XHE40, 2027 XDE40, and XD60 transit buses. The brake lights may not illuminate when the rear service bra…",
-   "units": 180,
-   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V763000"
   }
  ]
 }
