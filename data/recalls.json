@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-10T03:21:12Z",
+ "updated": "2026-12-11T05:58:37Z",
  "window_days": 90,
- "campaigns_in_window": 196,
+ "campaigns_in_window": 198,
  "by_make": [
   {
    "make": "Ford",
@@ -53,6 +53,28 @@
   }
  ],
  "recent": [
+  {
+   "id": "26V800000",
+   "date": "2026-12-04",
+   "makes": [
+    "E-One"
+   ],
+   "models": [
+    "Commercial",
+    "Cyclone Ii",
+    "Cyclone N",
+    "Quest Ii"
+   ],
+   "more_models": 3,
+   "years": [
+    2016,
+    2026
+   ],
+   "component": "Equipment:Mechanical:Carrier/Rack",
+   "summary": "E-One Incorporated (E-One) is recalling certain 2016-2017, 2019-2021 Typhoon, 2017 Cyclone II, 2017 Quest II, 2024 Vector, 2017 and 2025 Comm, 2022-2026 Typhoon N, and Cyclone N emergency vehicles. The rear cover may bypass the t…",
+   "units": 88,
+   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V800000"
+  },
   {
    "id": "26V799000",
    "date": "2026-12-04",
@@ -126,7 +148,7 @@
     2025,
     2027
    ],
-   "component": "Electrical System:Wiring:Fuses And Circuit Breakers",
+   "component": "Electrical System:Software",
    "summary": "REV Recreation Group (REV) is recalling certain 2025-2027 Holiday Rambler Incline and Fleetwood Altitude recreational vehicles. A software error may decrease the circuit protection on the interior lights.",
    "units": 250,
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V795000"
@@ -426,7 +448,7 @@
     2027,
     2027
    ],
-   "component": "Steering:Linkages:Knuckle:Spindle:Arm",
+   "component": "Steering:Linkages:Tie Rod Assembly",
    "summary": "PACCAR Incorporated (PACCAR) is recalling certain 2027 Kenworth W900, W990, T480, T800B, T880, Peterbilt 520, 548, 567, and 589 vehicles. The steering arm and/or tie rod bracket fasteners may fail, resulting in a loss of steering…",
    "units": 123,
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V780000"
@@ -613,47 +635,25 @@
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V771000"
   },
   {
-   "id": "26V768000",
-   "date": "2026-11-20",
+   "id": "26V770000",
+   "date": "2026-11-23",
    "makes": [
-    "Blue Bird"
+    "Mitsubishi Fuso"
    ],
    "models": [
-    "All American School Bus",
-    "All American School Bus (Electric)",
-    "Vision School Bus",
-    "Vision School Bus (Electric)"
+    "Rizon Fec7K (E16)",
+    "Rizon Fec9K (E18)",
+    "Rizon Fecxk (E18)"
    ],
    "more_models": 0,
    "years": [
-    2026,
-    2027
+    2024,
+    2025
    ],
-   "component": "Suspension:Front:Steer Axle",
-   "summary": "Blue Bird Body Company (Blue Bird) is recalling certain 2026-2027 All American, All American electric, Vision, and Vision electric school buses. The huck collars may not have been properly connected to the mating pins.",
-   "units": 4981,
-   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V768000"
-  },
-  {
-   "id": "26V767000",
-   "date": "2026-11-20",
-   "makes": [
-    "Blue Bird"
-   ],
-   "models": [
-    "All American Transit Bus",
-    "S3Fe",
-    "Vision Transit Bus"
-   ],
-   "more_models": 0,
-   "years": [
-    2026,
-    2027
-   ],
-   "component": "Suspension:Front:Steer Axle",
-   "summary": "Blue Bird Body Company (Blue Bird) is recalling certain 2026-2027 All American, Vision, and 2026 S3FE transit buses. The huck collars may not have been properly connected to the mating pins.",
-   "units": 199,
-   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V767000"
+   "component": "Electrical System: Instrument Cluster/Panel",
+   "summary": "Mitsubishi Fuso Truck of America, Inc. (MFTA) is recalling certain 2024 FEC7K, FEC9K, and 2025 FECXK vehicles. The instrument panel cluster may fail to display the speedometer, turn signal, and other safety system telltale lights…",
+   "units": 244,
+   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V770000"
   }
  ]
 }

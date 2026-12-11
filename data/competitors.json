@@ -1,10 +1,19 @@
 {
- "updated": "2026-12-10T03:21:23Z",
+ "updated": "2026-12-11T05:58:40Z",
  "companies": [
   {
    "id": "turo",
    "name": "Turo",
    "items": [
+    {
+     "title": "How to make money renting vehicles on Turo, from an 'All-Star Host' with a 14-car fleet",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdzRYU3VhS1VPV0d0SUd5cldlU0xDWXJpNGRVblowRll0UWxtdWhXaTdvSFFGdGJZeXNPYVdkSzZVS2pPVXN0OXJ0RlNidzVKb0lfSW5OSUFHdXRKeXFEeDdLeGJkMWlJVEcya1FLbUs4OHNWaTNtcHZoX2Y1WkZwaUQwT2hkOWRfQ00tdVhxR004bURaLWNTWEFMcERidw?oc=5",
+     "source": "Yahoo Finance",
+     "published": "2026-12-10T10:30:01Z",
+     "tags": [
+      "rental"
+     ]
+    },
     {
      "title": "Turo's giant hotel trolley brings car delivery to life",
      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9kNGJsNHZXWk4ya2Zvd0hDblRmOVhlbHRWU1hmb3o1QjVwN2dPM3hJSld3ajdxUHVrLU8wbURuN2x2Y00ydl9LZ29kQ0FiWkhBMHczWFU5SGR2SkJkZEJhbXhuRl92dWs0TmZN?oc=5",
@@ -103,15 +112,6 @@
      "tags": [
       "rental"
      ]
-    },
-    {
-     "title": "Man says his $100K Hellcat was damaged after Turo rental, now he’s stuck with the $30K bill",
-     "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPVGtuOUNzYkN1OS1YQkt4V3gxalNsc1hlbW1lWndUb1ZTTk5USGZfNFhBeVE4X1d4MzdvdzhGSU1KczZHNXhXeFc4SVphME9rTl9LLVZmbXBmTDNDVjNacW9ZR0pQbk5Jc0lRTmJQNXBNMDByYWVnUTg0bi1tSDV2UEphbjVtQkxYR3hPS0ZUbGhYYjBSWC1sY2dMZEdNLVRYcUlZZ0tRakJVRlA1N1ItSGhodkppUkJ1MjFoSTRUamdVZ2RhV3pTS244RWlvNUpCc01LR1FMeWtpUzc4cFNEMGV3Qi1EcE9zOEREWVRyUWpCQdIBhgJBVV95cUxNeTZwbGplV1FSd2Y4NnVTVXJkYUNyN3F2YzBJd3RqSWllQk44Sk5oX1VrNGo5bjkyRVd6MnR3dTdBMFhHLXRIb1RSQXpZa0JRc3FUejBScEFCVWJxZkE4NnVpUTlKbUZ5Yy05S1BjUzBGMWlWbGJEV3lGN3NBeWVoejlDU09tRUM0X2trYWJ3c0FTMFUxYXYzTW13ZnJVY24xVnZ2aEM5bm13T05OaGUtUzI3YzVwRW14dUM0ZF9sLU5pX2w1b2UzQjJHOU8xajliMi1mZUtpYzZfNXVndlJJeWd1aGpyMldHSEJESWVmbV80NVp1U3J0TmNfNzdDMmFoa2RNaThn?oc=5",
-     "source": "WSB-TV",
-     "published": "2026-11-17T08:00:00Z",
-     "tags": [
-      "rental"
-     ]
     }
    ]
   },
@@ -136,15 +136,6 @@
      "tags": [
       "rental"
      ]
-    },
-    {
-     "title": "Zipcar Closure to Impact Local Car-sharing Network",
-     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5YS2ZCOXo5Q0FZNGZqN3JCSTU1S3VMLWxkQ1Q1WFBmSjllTmkwY0RpcV80dWdGNTRhQUoyTkhKZDBpRUl0d0hGU2JVUFpHNW9sV3g1aFpGek4yMWZrbVNrOHhVVGxRelc2ZWpEOHpGT2Q1TXFfTV9vRUozbU0?oc=5",
-     "source": "EalingToday.co.uk",
-     "published": "2026-11-10T15:04:23Z",
-     "tags": [
-      "rental"
-     ]
     }
    ]
   },
@@ -153,10 +144,37 @@
    "name": "Hertz",
    "items": [
     {
+     "title": "Senator Blumenthal questions Hertz's use of AI scanners to inspect rental cars",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVmpjTlBYdWtKMkNTaU1ZWEJuS2tIZ19NbDc2TXhnRHVtRzhPRTgwV0xRd1NOMmFYU2hrUU1TMVFNSThkbEJmT0RSQzdsM3c5ckJWNC0ycXpldFFOUWVEMGEzQU1Cc3BOS0tqR0NScnRUZFVJclE0ZkJOM3R0eERDVGJwQWNsTmVyci1ZZVhuOUNHdDJGb2syWUFqTHFDNXpmRllJNlpsUTRpbU5oM1M0d1p1UGhaQ0U?oc=5",
+     "source": "Reuters",
+     "published": "2026-12-10T21:03:34Z",
+     "tags": [
+      "rental"
+     ]
+    },
+    {
+     "title": "Hertz keeping customers in the dark on its use of AI to scan vehicles for damage, lawmaker says",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOdjFiQndRMDZYTzVhb0EwSVFOVXFFUjE0aW10LVB4dm85NlVxaUVtcDFncHZIalg2OWtfSjBSa0lpXzJvRUl2bW1jN191WnZNbG1BY0c4TFM5SzBaUHlDQ1VFSmE1ZzBuSWlnOHBodXI1NVNZR1BIUnZlX3RKRmFZR2M3UQ?oc=5",
+     "source": "CBS News",
+     "published": "2026-12-10T17:53:00Z",
+     "tags": [
+      "rental"
+     ]
+    },
+    {
      "title": "Hertz Finds December Holiday Travelers Are Embracing Flexibility as Disruptions and Costs Remain Top of Mind",
      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNTTY5ek1ILVRHUzdOWURpa1h4ak5qbzBnRm1HWmxfZWVvQ01WdXFfMmlodXdncm9vZDMzeEZnYVd4ZVhLencwbWgzYlI2SUpGekx6S2RCbUFGWmlzc3Naa2hpMkRoc01ROU9DWFptY2RwSEExaWFQOWI0OGhjWGd3WFd1bHlSY2VyUW54REZnMnB1MTcwR2hESDRjamF2MENuMWtOWVN2UjVwSjNYNXYwU1BTaU5MaXlCY0xCOGxySjV4MG5QZWgxYVNkTzhsWFlFR3ZGZGRlbDlWcEdidklUdHBMUkxHdl9mZWFkWnFHR2NwUWdCblJybg?oc=5",
      "source": "Business Wire",
      "published": "2026-12-09T13:30:00Z",
+     "tags": [
+      "rental"
+     ]
+    },
+    {
+     "title": "Hertz Convertible Holders Tap Advisers Before Likely Debt Talks",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcERueXFmb3NsUE5hZzBoMDc2ODRaVldUOUxRQzlFc1llX3RYVmxjYjFjZVRpX2xXa3dYTlYwZ1R3akUwTzhfVHJYSDN6VVFUcWZRYTNNaHRtVmtXUzRZRmVrQ285NnhxNXVfNWhJMnRldUdrdjZ5dE50Y2lVRE1rVWFLSjl2Zl9QRzZPemloc0hidXNXOENpYnBJN1VaLWJhNWJ3OFNmbGV4OVpfZ25hcTNfUWE?oc=5",
+     "source": "Bloomberg.com",
+     "published": "2026-12-08T22:31:44Z",
      "tags": [
       "rental"
      ]
@@ -225,36 +243,9 @@
      ]
     },
     {
-     "title": "Hertz Is Shutting Down Its Used-Car Stores, and the Rental Counter Is Now the Showroom",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQXzZsV3hjRWtOYjF4b2VxblFOMlpUZ2gxM2JGT2YxTXVCTk1DVVhleGdJZFcybnhlYUEyYkZxalRYMmwyM19waVoxUlpzWEtPYUgwUWJncTZHQURZRlRtR3FvQmhPYUVDSV9NbWZVR3U0bENUN3QtdXVHRDJ0Q2UtQWFkU1YyajlZaHJURkZYTDA1ay1JYU5rTkdveUFMbGNyN1E?oc=5",
-     "source": "Yahoo Autos",
-     "published": "2026-11-19T08:00:00Z",
-     "tags": [
-      "rental"
-     ]
-    },
-    {
      "title": "Exclusive | Hertz Bank Lenders Form Group as Financial Risks Mount",
      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPOTZLS0l6dVJQc1lOMnJGQ3VXNUVSQnBrZWdsWl9HanB3RnhkMHVkd2ZqT3JUUzhqNl9wYkoxNVM0OE9DakxGM0RqRXdQTC1wVTBLSkN1bkl5bzVSaklpQXhIbFh4Zk9nSklvNlBPX1paZERtdzBiRTVTM0FhWkx3aG84ejJ6czBFRERQUHpKdUFVNXhxVTY0MVZDdG5hV2c?oc=5",
      "source": "WSJ",
-     "published": "2026-11-19T08:00:00Z",
-     "tags": [
-      "rental"
-     ]
-    },
-    {
-     "title": "Hertz Shutting Down Its Used Car Stores a Year After Launching Online Buying Portal",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNOUZ6SWtwX0tnOXY4ZG9vRHZwNTh5V3Y1bmdmRVUzdHFrbk1Jb2FneW9XQ01mMEEwejUyQTUxUzlhOFNMNVFwcGlpcWRRVHBSUm5JZlhVYjZBRWJuZUJ2cDhkUlRhWFh4MlBrVGRiV3JjQkFPTk5tT0tDcnp4MWtIbjNYcmlqSjU1QW5SMmVfWHlQLUNJempnMTVaeTZ2ZXpBVnc?oc=5",
-     "source": "Yahoo Autos",
-     "published": "2026-11-19T08:00:00Z",
-     "tags": [
-      "rental"
-     ]
-    },
-    {
-     "title": "Hertz to Pay $1.55 Million Over Customer Data Privacy Violations",
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOemR2MHNHNnpyTERCamc0X2JadEpHN1dDMm54NmtpMFh2dE42RDFVZmdWbm9QWmRPYWhVV2YwZU5URS1QSnd3SXdpSjN4Sndpc19XZXdfUnktVEM2ME1rNEI2dmlma29Pd0wyUldONnUzT05TbGFTeU8taFFFUEsyVzhYVmVrdGluaHdleVNrTjVydlBW?oc=5",
-     "source": "Law Commentary",
      "published": "2026-11-19T08:00:00Z",
      "tags": [
       "rental"
@@ -267,6 +258,46 @@
    "name": "Enterprise",
    "items": [
     {
+     "title": "TRG Acquires Hasar Mexico Enterprise Mobility And Hardware Business To Expand Latin American Operations",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNT3hkcG9GR0lsQzgzeXdfRDZvQ093cFJQVXZmNUw3aWxLQW9aYTlSQW9Wam1mYldiZllPTTREc3FLVF9nZ2lnWllFemI1dzVXcjhmNTAtU3lUM2xBUDFtb1FXZ1RBSi1sSVozQlVoVlZ2OHI3eDd5X3FnYWpxejVfWmdncUVCMm1aWGE5S25YenpVSUc2d3c1UE1aT09EX0hxOVpQZTZWeDBpbG1tZXpRam9RcDdLRjFicms1YS12ejA?oc=5",
+     "source": "Pulse 2.0",
+     "published": "2026-12-10T20:14:03Z",
+     "tags": [
+      "deal",
+      "rental"
+     ]
+    },
+    {
+     "title": "TRG Acquires Hasar Mexico's Enterprise Mobility and Hardware Solutions Unit",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQcHRqZEE1T09IbnZDazJYX2IxRUJUVmEtMHlFc1VyNG1NaUhRWmQ4dDBwVnBlOWdHaWxvc0ZRMkJlMnJMQVhuT0djNm9ZSGpTc1RaZjJsYnpNTHdSOTBMQkFWcm1nRk5EaS03bTY3V1N6UHdnNFg0VWs4b1BYTXRrVGZmdHFfZklKLTJZUFFrT1dLdThka3ZOUkI2VGhaUlFfaEZjdmhwNnEta0FBRHFhWUNWcVZZRE5ncTc4SmxOZw?oc=5",
+     "source": "TMCnet",
+     "published": "2026-12-10T15:25:25Z",
+     "tags": [
+      "deal",
+      "rental"
+     ]
+    },
+    {
+     "title": "Gemspring Capital-Backed TRG Acquires Hasar Mexico’s Enterprise Mobility and Hardware Solutions Unit",
+     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOaFA5dUc3VXh0ZzJhS0N1R2FCMEJ1cUtIMGVnTUhpV2Y0SE9JMFZ0VXVLaUdBN2piZUdpbVVkcEVPcWI0X3VWMjdTTzJjUUZ5M2h0NmF1VkotWi1jc2xUS2pOS18zdG1oemV5OFZHOUhidVNGdTd5aEpzODhEYjN1OEpkWkZTUXdJNEUxbVFub3dXQWNoUUtsSTNBZ25wMXFEMGhyN2JvTnRSekYxb0ZDNndTR0tPekc4SnJaam1Zd2pSSFBBY0Y2ZTdhWU5taG03aHdlbg?oc=5",
+     "source": "citybiz",
+     "published": "2026-12-10T14:43:35Z",
+     "tags": [
+      "deal",
+      "rental"
+     ]
+    },
+    {
+     "title": "Gemspring Capital's TRG buys Hasar Mexico's enterprise mobility and hardware unit",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdGkwT1Jtb2drOVpwUnl6NjJNVHBHOHNueHU2Zi01QlcxMkNGRUpvM1RhNGt3V0R0b1pScHo3TENNZWw1LVZJdXpzTHdreUM3RG9ObGVVaWc3MkNnOW8wWHpsQzdSUF9fZVpsU3NFS25MdEZNbkYydUxPTm5HZkRyLTNsbmFLRHVPYktZRzEtcDljWE1QUHBsNm9ZTlVPQy1QYTd3NGRpT21qZ0s1RVNfdkt5U1VtUGNjSWp6UlJicWk?oc=5",
+     "source": "PEI Private Equity",
+     "published": "2026-12-10T14:12:20Z",
+     "tags": [
+      "deal",
+      "rental"
+     ]
+    },
+    {
      "title": "Enterprise Mobility Acquires Savoya To Expand Into Executive Chauffeur Services",
      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNXlPeHpkcnRKejBPODMyNmlkU01sTGd3Vk9MWWlfZDFLakNCb0I5cm53QXhWMk5nUXltZmZ2cHJUbDhfS3F3OWVCTTFHTnFSQnlqeUVJRjJxNFRmbEY4ZE84RnpfSHNORThkYVlMUVNRYXJEYzFpdFd4R0VvWkt6ZVlMMERFYzZaYnJfZGdTYWhEUTQ3U1AwdVhCd2tFdHFm?oc=5",
      "source": "Pulse 2.0",
@@ -278,9 +309,9 @@
     },
     {
      "title": "Orpheum Theatre, Galesburg, receives grant from Enterprise Mobility Foundation",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSzBFZ1YtMkI3T2RJajNFSzRsNS1JWm1iaWl5YmNTTFlBS1lma05xUng3ZFREZnFYdjlQYzR5TGNJZHpNVGR0SnB4dXBqTHhjVW9RYUVPV2Zqb3JVOTRJY0RtamtEUlpBN21JZXlOSEd2WWVobUVCTlo4bkFqN2hHTHcwa1AxRkYyRF9wUmhleHRkX25KZlRDckx2UmlQZnhOeDRlNzMxejdZNmlJZE1iQnk5VG5rNncxUHQwc1hGNG3SAcYBQVVfeXFMTkRVZDhXemF0amFfVEVxNTJYLW14M0pZRW1KemN1NXpoSjlrZGJPbFBaOXNYNTNCa3pBT1FYU0VrYnJEUnZ2V3dSRkV0QUJxT2FOQ1JVU2ZQUGw4MjlqOUhEZmhGQ1NISzdrUEQ0NmRRbXU2S0hwcjdOckZIdnlJZHhvX2E4cU9sNFA3NjlFNG5PSFhzZGVnTTY5Y0ZCX0h3bjF1ZXNXT2hydm1DcS1ZTWdrVC1mZ2JrUkhhOG03d3RfLUNhSkFB?oc=5",
-     "source": "OurQuadCities",
-     "published": "2026-12-08T01:23:07Z",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNYzc0UHRBVFhJbGwyWFNsRGh0eDEyX1Y5akFhc2F3YkJ6UFRqSFUyY1VUU1ZNRUdXT3g2NFBYb2JZNHo4LXMtdzVHbm9mSDAyTUlmemp2UUlnVk5nRXRld3dfWG5JMEs0cjgwRmZaQXV0NEk5aGM0Sm8xck01V05aRFVvSlpJVWp4VnFvS29KRkJaZUU0S1E?oc=5",
+     "source": "Yahoo",
+     "published": "2026-12-08T01:23:00Z",
      "tags": [
       "rental"
      ]
@@ -341,43 +372,6 @@
      "published": "2026-12-01T15:55:37Z",
      "tags": [
       "deal",
-      "rental"
-     ]
-    },
-    {
-     "title": "Enterprise Mobility Adds Premium Chauffeur Services to Portfolio",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRE1nZEthNzBCQjhieXZnYjMzTkFmU1NrTHVCSzNfSWNZelEtSy1VbzE3SjBQUnljR0lHc2F4Y2hqaHV4WWoxcFNPUGFHUkluUU1JVnRjRjY2eGpYalZsaHk5U1A3NFdLMWRHLWdnMmFRbHN0RVZzUmhobkRDYzliaGYzTFEydVhWd3VpYnJOelBhUXJrOFRqUjUyN1llVjE5Ry1aU2U2d2RrZw?oc=5",
-     "source": "Travel Pulse",
-     "published": "2026-12-01T15:49:00Z",
-     "tags": [
-      "rental"
-     ]
-    },
-    {
-     "title": "Enterprise Mobility to Acquire Savoya, Leading Platform in Premium Executive Ground Transportation",
-     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPV0gtS0V3LXpaV3pEa1NTdjI0TjJmLWlwSDI4ZzdONWtBSEljN0wxdkNscFM3RnYxSVNjN3VSTUN3UmIwaTZaczVmRHh0TnRsRGkwbmdSZFRPRWo3U2RFNEw1bVItcXdOUG5Cak9OXzZLQ0RtSWpIcFBfbGZENUJWU25nOHctMjEtUjVNSS1HMkxvYUMxblE2dEc2eFk1dmFJMFdiWlVpYWRtQjRiOGdHb1Q1Q2tOSzZ1dkRMTldqUEk2LUFKdGh1VV9HXzZ4U0V6ekg1cVhiZnppektwNnFMNUFXNkEtMjZZ?oc=5",
-     "source": "PR Newswire",
-     "published": "2026-12-01T15:15:00Z",
-     "tags": [
-      "deal",
-      "rental"
-     ]
-    },
-    {
-     "title": "UAE Business: Jacky’s to showcase Samsung enterprise mobility and Knox at GITEX 2026",
-     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5yU2F4Skp6Zkp5MmF2ZlBta2ZhV1dBOXpKQm5tcXlUMGI1b0Rvcy05SkNmZXJuRDRjYzVITFRobWwxTko2Mlp2bjNCd2NIbDI1UTE4?oc=5",
-     "source": "Gulf Daily News (Bahrain)",
-     "published": "2026-12-01T07:07:53Z",
-     "tags": [
-      "rental"
-     ]
-    },
-    {
-     "title": "Jacky’s to showcase Samsung enterprise mobility and Knox at GITEX 2026",
-     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVVJXTDhucEh6V0VFX2lvNUZROVB6aWJJVkVsb3Y0Mm5zbzJFcGhqNlJFb1p2UXFvRF94VHdmc0tadWFuVjMtYVJQUlFCUWNoUldQNlVtZVNVZmpTMk9VbE5ncEwzUFR6akFyY2YxY1Y0YVNxNmlDYjJXTm40OHlUdDhXSjUyaXpOeUZJSHlfTmVXLUtZZERsd2dyb0tBZy1CZ2tfLWpmM2dFbmhScUtDMUx1cWdKTmdwbkE?oc=5",
-     "source": "TradeArabia",
-     "published": "2026-12-01T06:57:25Z",
-     "tags": [
       "rental"
      ]
     }
