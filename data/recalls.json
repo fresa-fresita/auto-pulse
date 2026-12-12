@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-11T05:58:37Z",
+ "updated": "2026-12-12T05:57:52Z",
  "window_days": 90,
- "campaigns_in_window": 198,
+ "campaigns_in_window": 199,
  "by_make": [
   {
    "make": "Ford",
@@ -53,6 +53,25 @@
   }
  ],
  "recent": [
+  {
+   "id": "26V803000",
+   "date": "2026-12-08",
+   "makes": [
+    "Lucid"
+   ],
+   "models": [
+    "Air"
+   ],
+   "more_models": 0,
+   "years": [
+    2022,
+    2026
+   ],
+   "component": "Air Bags:Frontal:Passenger Side:Inflator Module",
+   "summary": "Lucid USA, Inc. (Lucid) is recalling certain 2022-2026 Air vehicles. The front passenger air bag may have been manufactured incorrectly, which could prevent it from deploying properly.",
+   "units": 27826,
+   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V803000"
+  },
   {
    "id": "26V800000",
    "date": "2026-12-04",
@@ -471,7 +490,7 @@
     2016,
     2025
    ],
-   "component": "Equipment:Mechanical:Carrier/Rack",
+   "component": "Equipment:Emergency:Fire Supression:Hoses/Piping/Fittings/Valves",
    "summary": "Spartan Fire, LLC (Spartan) is recalling certain 2023-2024 FC-94, 2016-2019, 2022 Gladiator, 2017-2020,2022, 2024-2025 Metrostar, 2023 KME Panther, and Predator emergency vehicles. The rear cover may bypass the track latch and ph…",
    "units": 40,
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V779000"
@@ -633,27 +652,6 @@
    "summary": "Tiffin Motorhomes, Inc. (Tiffin) is recalling certain 2027 Cornerstone and Zephyr recreational vehicles. The sideview mirrors may detached from the support arm.",
    "units": 17,
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V771000"
-  },
-  {
-   "id": "26V770000",
-   "date": "2026-11-23",
-   "makes": [
-    "Mitsubishi Fuso"
-   ],
-   "models": [
-    "Rizon Fec7K (E16)",
-    "Rizon Fec9K (E18)",
-    "Rizon Fecxk (E18)"
-   ],
-   "more_models": 0,
-   "years": [
-    2024,
-    2025
-   ],
-   "component": "Electrical System: Instrument Cluster/Panel",
-   "summary": "Mitsubishi Fuso Truck of America, Inc. (MFTA) is recalling certain 2024 FEC7K, FEC9K, and 2025 FECXK vehicles. The instrument panel cluster may fail to display the speedometer, turn signal, and other safety system telltale lights…",
-   "units": 244,
-   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V770000"
   }
  ]
 }

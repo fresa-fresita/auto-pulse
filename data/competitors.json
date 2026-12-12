@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T05:58:40Z",
+ "updated": "2026-12-12T05:57:55Z",
  "companies": [
   {
    "id": "turo",
@@ -144,10 +144,28 @@
    "name": "Hertz",
    "items": [
     {
+     "title": "Hertz Survey Finds Americans Prioritizing Flexibility and Affordability This Christmas",
+     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNQ2RaS1ZreUx3Z2JycHJMMVNJeE12UHNMN05GcngwamRUT3IySFhHYzhMQmFXNHp0SlZmRzI5eVYxc1BkbWdsTTFLMzFWQXhKLU9IMldGQXlEb2pRQ3NuVTNPZjRGenFuLU43T3JwdGcxYUs1M2ptN1pzVEsxblF5SWV2Njg4Y2pOTXl6anJFNjk3Y2ZJRm83c2ZCeWlndHJ0T3A3Y2lPcXZmajBXbmFkUXV0QkhwWmcyZnA4NnZ0RXVaTTFjXzVyVEFQdw?oc=5",
+     "source": "FTN news",
+     "published": "2026-12-11T18:31:33Z",
+     "tags": [
+      "rental"
+     ]
+    },
+    {
+     "title": "Senator Blumenthal Questions Hertz AI Scanners Used to Inspect Rental Cars",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdGVaZlR5NTZHQWs0OHlCcURxSTc5V1pSOU5ETW9vQVNuNjFBR2ZGbW94akxZOXFneTFnQnlIQlVVLUxDY3FsUllRUnpyTWt0VnlfSlJfQzlfaHRwU2dnUUU5aG5sV2tOeW1WNVdQc0VRcXVfTkNmcUVtSWZESUhGUi1ReERndVpRYVYwLUNzZEFjVmZraFFiNw?oc=5",
+     "source": "Technology Org",
+     "published": "2026-12-11T12:17:00Z",
+     "tags": [
+      "rental"
+     ]
+    },
+    {
      "title": "Senator Blumenthal questions Hertz's use of AI scanners to inspect rental cars",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVmpjTlBYdWtKMkNTaU1ZWEJuS2tIZ19NbDc2TXhnRHVtRzhPRTgwV0xRd1NOMmFYU2hrUU1TMVFNSThkbEJmT0RSQzdsM3c5ckJWNC0ycXpldFFOUWVEMGEzQU1Cc3BOS0tqR0NScnRUZFVJclE0ZkJOM3R0eERDVGJwQWNsTmVyci1ZZVhuOUNHdDJGb2syWUFqTHFDNXpmRllJNlpsUTRpbU5oM1M0d1p1UGhaQ0U?oc=5",
-     "source": "Reuters",
-     "published": "2026-12-10T21:03:34Z",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQM2dZcGlza05rNnk1OUpXUzctZ2ZRLXNMSWZjVkVoZW5LZnFFX2lUVlR0c3RIX0M5UDVUMllLbUh0dHRZeGFGSzNVa21VWmNObGUtUFZTTWxfdXQ4bGQzUVREU2R3aWNMaV9GMjFxNlZmSjRiM3lMT3FELUVEaFI0ZUtEMA?oc=5",
+     "source": "Raleigh News & Observer",
+     "published": "2026-12-10T21:18:09Z",
      "tags": [
       "rental"
      ]
@@ -232,24 +250,6 @@
      "tags": [
       "rental"
      ]
-    },
-    {
-     "title": "15% off a 2+ day Hertz booking via Capital One Travel, up to $50 off",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPMWFQNlFEZEZQam9HVkFXZk5ubE1hMmJmQ1FPWk15RGVPOW9JSlRnLTNmVmJ1X2Q0dDZhYUJOWkpCY0UxXzZGaFVtSm14amxHLWdHemFPZHVpN1YwM25tVnVZY0w3RDA1Yll4a0YzMUpNWHBrckJRQ2pCY0ptX1FxWmZPaWRHNmYtZzFHUnRn?oc=5",
-     "source": "Frequent Miler",
-     "published": "2026-12-01T00:45:56Z",
-     "tags": [
-      "rental"
-     ]
-    },
-    {
-     "title": "Exclusive | Hertz Bank Lenders Form Group as Financial Risks Mount",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPOTZLS0l6dVJQc1lOMnJGQ3VXNUVSQnBrZWdsWl9HanB3RnhkMHVkd2ZqT3JUUzhqNl9wYkoxNVM0OE9DakxGM0RqRXdQTC1wVTBLSkN1bkl5bzVSaklpQXhIbFh4Zk9nSklvNlBPX1paZERtdzBiRTVTM0FhWkx3aG84ejJ6czBFRERQUHpKdUFVNXhxVTY0MVZDdG5hV2c?oc=5",
-     "source": "WSJ",
-     "published": "2026-11-19T08:00:00Z",
-     "tags": [
-      "rental"
-     ]
     }
    ]
   },
@@ -257,6 +257,16 @@
    "id": "enterprise",
    "name": "Enterprise",
    "items": [
+    {
+     "title": "TRG acquires enterprise mobility services unit — plus 2 more M&A deals to know",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOa3M1bm93bW5yLVY1cU5BZ1hxV3hLS3d5VnJ2VlNXRUFuU2liN1JxT3RrcGs2cEc0NURIcHdFN0ZPVHV3VUtVUW9QRldxdFlVQlZtLVR5b3A1SXhOdEppb1JrVER5ZzRHTjdCakhsYk1vYlQ2RjczcVhiSlRQRktMczRvQmVZQlpMQjJTYlgzN2J3S1NRR3dERFBMYVBmeF9CSXgwaW1Sc2lEMTJo?oc=5",
+     "source": "The Business Journals",
+     "published": "2026-12-11T20:35:00Z",
+     "tags": [
+      "deal",
+      "rental"
+     ]
+    },
     {
      "title": "TRG Acquires Hasar Mexico Enterprise Mobility And Hardware Business To Expand Latin American Operations",
      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNT3hkcG9GR0lsQzgzeXdfRDZvQ093cFJQVXZmNUw3aWxLQW9aYTlSQW9Wam1mYldiZllPTTREc3FLVF9nZ2lnWllFemI1dzVXcjhmNTAtU3lUM2xBUDFtb1FXZ1RBSi1sSVozQlVoVlZ2OHI3eDd5X3FnYWpxejVfWmdncUVCMm1aWGE5S25YenpVSUc2d3c1UE1aT09EX0hxOVpQZTZWeDBpbG1tZXpRam9RcDdLRjFicms1YS12ejA?oc=5",
@@ -364,16 +374,6 @@
       "deal",
       "rental"
      ]
-    },
-    {
-     "title": "Enterprise Mobility Completes Acquisition of Chauffeur Platform Savoya",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbG9FVHpCM0dzSkstZ0pKN0F0bFdpWUxBWmdRbkpOMHdMUmlYUjl6Y1dUNEVhVHI0cXhZa1gtUkUyM09DT2xwMm5YTkFELTNUcU1zTlc4U0FIZHphVVNHa2UwN1RrN0toNFJoQkgyNFA0ZjU5eG1TV0dPQTJWcVJCcnFGQ2tFQXMxSU9VWmNEU3lZN2k0YWoyUTBKMC1mQQ?oc=5",
-     "source": "Securities.io",
-     "published": "2026-12-01T15:55:37Z",
-     "tags": [
-      "deal",
-      "rental"
-     ]
     }
    ]
   },
@@ -400,15 +400,6 @@
      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQVjhTd3JfRzVVYjVSSk0tQzdfT2JXcVJZd0llSTZqVTE3bzdCdXo1RkZPUWZMczBwVkNmd3MteUN2amVDRDRka0gxVFdHMk9SNlh0YUZzQkg1a2VPLXRtelBGeGdGOGVBbm8zcVplLWRraW4yaVhncm1KSEhTN0diemtn?oc=5",
      "source": "The Independent",
      "published": "2026-11-24T11:53:00Z",
-     "tags": [
-      "rental"
-     ]
-    },
-    {
-     "title": "SIXT Offers Black Friday Savings on SIXT+ Car Subscription, Waiving $199 Enrollment Fee",
-     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNVkhZc3h5TzRxa3k0eW5PRXZ3XzFVMC15M2dSSDN3YjdkOVFrczZFWVFaVklDdjZGZ2o5ejUzY0Y1b1JzYlYyQmttUDNpaFB4WjlmRG8yUzAzNVpfQmxDMFprSEgtbDVyWU1XOFdOZXdBZFBTdFgtcGJwYU5sR2tkWWpiN1hjYnVjZUxWUllsdjZlZXkzS3hPTWlwcVFpMlg4RnNzRWhGQ1JONm93N2owOWpVNGVyUE1yR0d5bUF0Z1J2enlUTDFzblcyNA?oc=5",
-     "source": "EIN Presswire",
-     "published": "2026-11-11T08:00:00Z",
      "tags": [
       "rental"
      ]
