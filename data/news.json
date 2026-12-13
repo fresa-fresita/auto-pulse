@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T05:57:49Z",
+ "updated": "2026-12-13T04:41:18Z",
  "sources": [
   {
    "name": "CBT News",
@@ -23,6 +23,36 @@
   }
  ],
  "items": [
+  {
+   "title": "Ferquiastur goes green with 30 new 1,142 hp IVECO electric semi trucks",
+   "link": "https://electrek.co/2026/12/12/ferquiastur-goes-green-with-30-new-1142-hp-iveco-electric-semi-trucks/",
+   "source": "Electrek",
+   "published": "2026-12-12T17:23:07Z",
+   "tags": []
+  },
+  {
+   "title": "Zeekr celebrates 1 MILLION deliveries as it plans South American expansion",
+   "link": "https://electrek.co/2026/12/12/zeekr-celebrates-1-million-deliveries-as-it-plans-south-american-expansion/",
+   "source": "Electrek",
+   "published": "2026-12-12T15:18:49Z",
+   "tags": []
+  },
+  {
+   "title": "This Windrose electric semi drove 206,760 miles – and that’s just THIS YEAR",
+   "link": "https://electrek.co/2026/12/12/this-windrose-electric-semi-drove-206760-miles-and-thats-just-this-year/",
+   "source": "Electrek",
+   "published": "2026-12-12T13:47:24Z",
+   "tags": []
+  },
+  {
+   "title": "Weekly Roundup: House passes Chinese vehicle ban bill, Lithia settles Oregon markup claims, Lucid wins Pennsylvania sales case",
+   "link": "https://www.cbtnews.com/weekly-roundup-house-passes-chinese-vehicle-ban-bill-lithia-settles-oregon-markup-claims-lucid-wins-pennsylvania-sales-case/",
+   "source": "CBT News",
+   "published": "2026-12-12T10:01:49Z",
+   "tags": [
+    "legal"
+   ]
+  },
   {
    "title": "Fully electric cars just outsold ICE cars in China over 12 months",
    "link": "https://electrek.co/2026/12/11/fully-electric-cars-just-outsold-ice-cars-in-china-over-12-months/",
@@ -1137,40 +1167,6 @@
    "source": "CBT News",
    "published": "2026-12-08T15:00:28Z",
    "tags": []
-  },
-  {
-   "title": "Ferrari CEO says Luce’s launch colors led to the design backlash",
-   "link": "https://electrek.co/2026/12/08/ferrari-ceo-luce-ev-wrong-color-launch/",
-   "source": "Electrek",
-   "published": "2026-12-08T14:48:00Z",
-   "tags": [
-    "launch"
-   ]
-  },
-  {
-   "title": "LGES restores 13 of 15 battery plants after cyberattack",
-   "link": "https://www.automotiveworld.com/news/lges-restores-13-of-15-battery-plants-after-cyberattack/",
-   "source": "Automotive World",
-   "published": "2026-12-08T14:44:55Z",
-   "tags": [
-    "ev"
-   ]
-  },
-  {
-   "title": "Dissatisfaction swirls around CEOs at Honda and Stellantis",
-   "link": "https://www.automotiveworld.com/analysis/dissatisfaction-swirls-around-ceos-at-honda-and-stellantis/",
-   "source": "Automotive World",
-   "published": "2026-12-08T14:42:49Z",
-   "tags": []
-  },
-  {
-   "title": "Tesla’s 4680 battery production chief leaves the company",
-   "link": "https://www.automotiveworld.com/news/teslas-4680-battery-production-chief-leaves-the-company/",
-   "source": "Automotive World",
-   "published": "2026-12-08T14:11:47Z",
-   "tags": [
-    "ev"
-   ]
   }
  ]
 }

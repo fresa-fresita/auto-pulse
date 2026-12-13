@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-12T05:57:52Z",
+ "updated": "2026-12-13T04:41:22Z",
  "window_days": 90,
- "campaigns_in_window": 199,
+ "campaigns_in_window": 203,
  "by_make": [
   {
    "make": "Ford",
@@ -20,10 +20,6 @@
    "count": 6
   },
   {
-   "make": "Grand Design",
-   "count": 6
-  },
-  {
    "make": "RAM",
    "count": 6
   },
@@ -34,6 +30,10 @@
   {
    "make": "Volvo",
    "count": 6
+  },
+  {
+   "make": "Grand Design",
+   "count": 5
   },
   {
    "make": "Honda",
@@ -54,6 +54,48 @@
  ],
  "recent": [
   {
+   "id": "26V806000",
+   "date": "2026-12-10",
+   "makes": [
+    "Ic Bus"
+   ],
+   "models": [
+    "Cesb"
+   ],
+   "more_models": 0,
+   "years": [
+    2026,
+    2028
+   ],
+   "component": "Suspension:Front:Steer Axle",
+   "summary": "International Motors, LLC (International) is recalling certain 2026-2028 IC Bus CESB school buses. The front steer axle huck collars may not have been properly connected to the mating pins.",
+   "units": 1473,
+   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V806000"
+  },
+  {
+   "id": "26V804000",
+   "date": "2026-12-10",
+   "makes": [
+    "Ic Bus",
+    "International"
+   ],
+   "models": [
+    "Cecb",
+    "Lt",
+    "Mv",
+    "Rh"
+   ],
+   "more_models": 0,
+   "years": [
+    2026,
+    2027
+   ],
+   "component": "Suspension:Front:Steer Axle",
+   "summary": "International Motors, LLC (International) is recalling certain 2026-2027 LT, RH, MV, and 2027 IC Bus CECB vehicles. The front steer axle huck collars may not have been properly connected to the mating pins.",
+   "units": 4556,
+   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V804000"
+  },
+  {
    "id": "26V803000",
    "date": "2026-12-08",
    "makes": [
@@ -71,6 +113,45 @@
    "summary": "Lucid USA, Inc. (Lucid) is recalling certain 2022-2026 Air vehicles. The front passenger air bag may have been manufactured incorrectly, which could prevent it from deploying properly.",
    "units": 27826,
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V803000"
+  },
+  {
+   "id": "26V802000",
+   "date": "2026-12-08",
+   "makes": [
+    "Fiat"
+   ],
+   "models": [
+    "Topolino"
+   ],
+   "more_models": 0,
+   "years": [
+    2026,
+    2026
+   ],
+   "component": "Latches/Locks/Linkages:Doors:Latch",
+   "summary": "Chrysler (FCA US, LLC) is recalling certain 2026 Fiat Topolino vehicles. Misaligned latches can cause the doors to unexpectedly open while driving.",
+   "units": 137,
+   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V802000"
+  },
+  {
+   "id": "26V801000",
+   "date": "2026-12-04",
+   "makes": [
+    "Ineos"
+   ],
+   "models": [
+    "Grenadier",
+    "Grenadier Quartermaster"
+   ],
+   "more_models": 0,
+   "years": [
+    2024,
+    2026
+   ],
+   "component": "Service Brakes, Hydraulic:Foundation Components:Disc:Caliper",
+   "summary": "Ineos Automotive Americas, LLC (Ineos) is recalling certain 2024-2026 Grenadier, and 2025 Grenadier Quartermaster vehicles. The brake caliper bolts may not have been tightened properly and can loosen and detach.",
+   "units": 17,
+   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V801000"
   },
   {
    "id": "26V800000",
@@ -133,6 +214,25 @@
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V798000"
   },
   {
+   "id": "26V797000",
+   "date": "2026-12-03",
+   "makes": [
+    "Thomas Built Buses"
+   ],
+   "models": [
+    "Saf-T-Liner C2 Jouley"
+   ],
+   "more_models": 0,
+   "years": [
+    2026,
+    2027
+   ],
+   "component": "Electrical System:Propulsion System:Inverter",
+   "summary": "Daimler Trucks North America, LLC (DTNA) is recalling certain 2026-2027 Thomas Built SAF-T-LINER C2 JOULEY electric school buses. An internal inverter fastener may loosen or detach, possibly resulting in a loss of drive power.",
+   "units": 217,
+   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V797000"
+  },
+  {
    "id": "26V796000",
    "date": "2026-12-03",
    "makes": [
@@ -190,7 +290,7 @@
     2024,
     2026
    ],
-   "component": "Equipment:Emergency:Fire Supression:Hoses/Piping/Fittings/Valves",
+   "component": "Equipment:Mechanical:Carrier/Rack",
    "summary": "Kovatch Mobile Equipment Corp. (KME) is recalling certain 2025 Spartan Fire FC-94, KME Predator, 2024-2025 Panther, and 2024-2026 Severe Service emergency vehicles. The rear cover may bypass the track latch and physical stop and…",
    "units": 16,
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V794000"
@@ -347,7 +447,7 @@
     2022,
     2027
    ],
-   "component": "Electrical System:Propulsion System:Traction Battery",
+   "component": "Electrical System:Propulsion System: Cables",
    "summary": "International Motors, LLC (International) is recalling certain 2022-2027 IC Bus EVSB school buses. The high voltage battery cables may loosen, causing a loss of drive power.",
    "units": 2286,
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V786000"
@@ -490,7 +590,7 @@
     2016,
     2025
    ],
-   "component": "Equipment:Emergency:Fire Supression:Hoses/Piping/Fittings/Valves",
+   "component": "Equipment:Mechanical:Carrier/Rack",
    "summary": "Spartan Fire, LLC (Spartan) is recalling certain 2023-2024 FC-94, 2016-2019, 2022 Gladiator, 2017-2020,2022, 2024-2025 Metrostar, 2023 KME Panther, and Predator emergency vehicles. The rear cover may bypass the track latch and ph…",
    "units": 40,
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V779000"
@@ -555,103 +655,6 @@
    "summary": "Ford Motor Company (Ford) is recalling certain 2025-2026 Bronco Sport and Escape vehicles. The high-pressure fuel pump (HPFP) mounting bolt may have been tightened improperly, which can allow the pump to loosen and leak fuel.",
    "units": 6,
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V776000"
-  },
-  {
-   "id": "26V775000",
-   "date": "2026-11-24",
-   "makes": [
-    "BMW"
-   ],
-   "models": [
-    "M3 Competition",
-    "M4 Competition"
-   ],
-   "more_models": 0,
-   "years": [
-    2027,
-    2027
-   ],
-   "component": "Engine And Engine Cooling:Engine:Gasoline:Turbo/Supercharger",
-   "summary": "BMW of North America, LLC (BMW) is recalling certain 2027 BMW M3 and M4 Competition vehicles. An improperly tightened turbocharger oil line can loosen and leak oil.",
-   "units": 3,
-   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V775000"
-  },
-  {
-   "id": "26V774000",
-   "date": "2026-11-24",
-   "makes": [
-    "Ford"
-   ],
-   "models": [
-    "Explorer"
-   ],
-   "more_models": 0,
-   "years": [
-    2026,
-    2027
-   ],
-   "component": "Exterior Lighting:Headlights",
-   "summary": "Ford Motor Company (Ford) is recalling certain 2026-2027 Explorer vehicles. The left-side low beam headlight may become inoperative. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Sta…",
-   "units": 15356,
-   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V774000"
-  },
-  {
-   "id": "26V773000",
-   "date": "2026-11-24",
-   "makes": [
-    "RAM"
-   ],
-   "models": [
-    "Promaster"
-   ],
-   "more_models": 0,
-   "years": [
-    2023,
-    2025
-   ],
-   "component": "Engine And Engine Cooling:Cooling System:Radiator Assembly",
-   "summary": "Chrysler (FCA US, LLC) is recalling certain 2023-2025 Ram ProMaster vehicles. The engine cooling fan bearing may fail and overheat.",
-   "units": 88,
-   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V773000"
-  },
-  {
-   "id": "26V772000",
-   "date": "2026-11-24",
-   "makes": [
-    "Jeep"
-   ],
-   "models": [
-    "Compass"
-   ],
-   "more_models": 0,
-   "years": [
-    2023,
-    2027
-   ],
-   "component": "Engine And Engine Cooling:Engine:Engine Control Module (Ecu/Ecm):Software",
-   "summary": "Chrysler (FCA US LLC) is recalling certain 2023-2027 Jeep Compass vehicles. The engine control module software may improperly allow the vehicle speed to exceed the tire speed rating, which can result in unexpected tire failure.",
-   "units": 81541,
-   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V772000"
-  },
-  {
-   "id": "26V771000",
-   "date": "2026-11-24",
-   "makes": [
-    "Tiffin"
-   ],
-   "models": [
-    "Cornerstone",
-    "Zephyr"
-   ],
-   "more_models": 0,
-   "years": [
-    2027,
-    2027
-   ],
-   "component": "Visibility:Rearview Mirrors/Devices:Exterior",
-   "summary": "Tiffin Motorhomes, Inc. (Tiffin) is recalling certain 2027 Cornerstone and Zephyr recreational vehicles. The sideview mirrors may detached from the support arm.",
-   "units": 17,
-   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V771000"
   }
  ]
 }
