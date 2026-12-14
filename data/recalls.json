@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T04:41:22Z",
+ "updated": "2026-12-14T03:51:56Z",
  "window_days": 90,
  "campaigns_in_window": 203,
  "by_make": [
@@ -267,7 +267,7 @@
     2025,
     2027
    ],
-   "component": "Electrical System:Software",
+   "component": "Electrical System:Wiring:Fuses And Circuit Breakers",
    "summary": "REV Recreation Group (REV) is recalling certain 2025-2027 Holiday Rambler Incline and Fleetwood Altitude recreational vehicles. A software error may decrease the circuit protection on the interior lights.",
    "units": 250,
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V795000"
@@ -290,7 +290,7 @@
     2024,
     2026
    ],
-   "component": "Equipment:Mechanical:Carrier/Rack",
+   "component": "Equipment:Emergency:Fire Supression:Hoses/Piping/Fittings/Valves",
    "summary": "Kovatch Mobile Equipment Corp. (KME) is recalling certain 2025 Spartan Fire FC-94, KME Predator, 2024-2025 Panther, and 2024-2026 Severe Service emergency vehicles. The rear cover may bypass the track latch and physical stop and…",
    "units": 16,
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V794000"
@@ -447,7 +447,7 @@
     2022,
     2027
    ],
-   "component": "Electrical System:Propulsion System: Cables",
+   "component": "Electrical System:Propulsion System:Traction Battery",
    "summary": "International Motors, LLC (International) is recalling certain 2022-2027 IC Bus EVSB school buses. The high voltage battery cables may loosen, causing a loss of drive power.",
    "units": 2286,
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V786000"
