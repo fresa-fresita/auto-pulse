@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T03:51:53Z",
+ "updated": "2026-12-15T10:09:48Z",
  "sources": [
   {
    "name": "CBT News",
@@ -23,6 +23,367 @@
   }
  ],
  "items": [
+  {
+   "title": "Your deal jacket may be digital. That doesn’t mean your process is",
+   "link": "https://www.cbtnews.com/your-deal-jacket-may-be-digital/",
+   "source": "CBT News",
+   "published": "2026-12-15T09:59:15Z",
+   "tags": []
+  },
+  {
+   "title": "Renault and Geely extend sales tie-up to Argentina, Korea",
+   "link": "https://www.automotiveworld.com/news/renault-and-geely-extend-sales-tie-up-to-argentina-korea/",
+   "source": "Automotive World",
+   "published": "2026-12-15T09:46:35Z",
+   "tags": []
+  },
+  {
+   "title": "CaoCao begins closed-road robotaxi trials in Abu Dhabi",
+   "link": "https://www.automotiveworld.com/news/caocao-begins-closed-road-robotaxi-trials-in-abu-dhabi/",
+   "source": "Automotive World",
+   "published": "2026-12-15T06:15:22Z",
+   "tags": []
+  },
+  {
+   "title": "Kodiak AI starts daily driverless truck runs for IKEA",
+   "link": "https://www.automotiveworld.com/news/kodiak-ai-starts-daily-driverless-truck-runs-for-ikea/",
+   "source": "Automotive World",
+   "published": "2026-12-15T05:55:12Z",
+   "tags": []
+  },
+  {
+   "title": "All-electric BMW M3 to debut at CES with 625 kW output",
+   "link": "https://www.automotiveworld.com/news/all-electric-bmw-m3-to-debut-at-ces-with-625-kw-output/",
+   "source": "Automotive World",
+   "published": "2026-12-15T05:45:05Z",
+   "tags": [
+    "launch"
+   ]
+  },
+  {
+   "title": "Forvia Hella forms automotive lighting joint venture",
+   "link": "https://www.automotiveworld.com/news/forvia-hella-forms-automotive-lighting-joint-venture/",
+   "source": "Automotive World",
+   "published": "2026-12-15T05:30:00Z",
+   "tags": []
+  },
+  {
+   "title": "San Pedro Bay Ports pony up $31 million to put more electric trucks to work",
+   "link": "https://electrek.co/2026/12/14/san-pedro-bay-ports-pony-up-31-million-to-put-more-electric-trucks-to-work/",
+   "source": "Electrek",
+   "published": "2026-12-15T01:38:13Z",
+   "tags": []
+  },
+  {
+   "title": "Baby, it’s cold outside – but it’s warm inside with Briggs & Stratton’s Sequoya Cross",
+   "link": "https://electrek.co/2026/12/14/baby-its-cold-outside-but-its-warm-inside-with-briggs-strattons-sequoya-cross/",
+   "source": "Electrek",
+   "published": "2026-12-15T00:35:44Z",
+   "tags": []
+  },
+  {
+   "title": "As EV sales, oil costs and wildfires spike, UK gov’t considers.. fewer EVs? (update)",
+   "link": "https://electrek.co/2026/12/14/ev-sales-oil-costs-and-temperatures-are-spiking-so-uk-govt-pushes-more-gas/",
+   "source": "Electrek",
+   "published": "2026-12-15T00:35:00Z",
+   "tags": [
+    "ev"
+   ]
+  },
+  {
+   "title": "Lambretta’s just-launched electric scooter may be the best-looking e-moped yet",
+   "link": "https://electrek.co/2026/12/14/lambrettas-just-launched-electric-scooter-may-be-the-best-looking-e-moped-yet/",
+   "source": "Electrek",
+   "published": "2026-12-15T00:19:09Z",
+   "tags": [
+    "launch"
+   ]
+  },
+  {
+   "title": "BYD’s 5-minute EV chargers are coming to the UK",
+   "link": "https://electrek.co/2026/12/14/byd-5-minute-ev-chargers-are-coming-to-the-uk/",
+   "source": "Electrek",
+   "published": "2026-12-15T00:00:56Z",
+   "tags": [
+    "ev"
+   ]
+  },
+  {
+   "title": "New York’s largest offshore wind farm is now online",
+   "link": "https://electrek.co/2026/12/14/new-yorks-largest-offshore-wind-farm-is-now-online/",
+   "source": "Electrek",
+   "published": "2026-12-14T22:39:27Z",
+   "tags": []
+  },
+  {
+   "title": "Kia’s first hydrogen-powered EV spotted, and it’s a Carnival [Images]",
+   "link": "https://electrek.co/2026/12/14/kias-first-hydrogen-powered-ev-carnival-images/",
+   "source": "Electrek",
+   "published": "2026-12-14T22:08:07Z",
+   "tags": [
+    "ev"
+   ]
+  },
+  {
+   "title": "The next Lexus LFA may not be 100% electric after all",
+   "link": "https://electrek.co/2026/12/14/next-lexus-lfa-not-100-electric-after-all/",
+   "source": "Electrek",
+   "published": "2026-12-14T20:36:39Z",
+   "tags": []
+  },
+  {
+   "title": "Why dealers should stop delegating AI adoption",
+   "link": "https://www.cbtnews.com/why-dealers-should-stop-delegating-ai-adoption/",
+   "source": "CBT News",
+   "published": "2026-12-14T19:14:39Z",
+   "tags": []
+  },
+  {
+   "title": "The first AI move dealers should make before the new year",
+   "link": "https://www.cbtnews.com/the-ai-step-dealers-should-take/",
+   "source": "CBT News",
+   "published": "2026-12-14T19:13:29Z",
+   "tags": []
+  },
+  {
+   "title": "Monarc e-bike lows $679 off, EcoFlow power station flash sale $1,183 off, Baseus 3K solar tracking cam $70 off, more",
+   "link": "https://electrek.co/2026/12/14/monarc-e-bikes-holidays-ecoflow-flash-sale-power-station-baseus-3k-solar-tracking-cam-more/",
+   "source": "Electrek",
+   "published": "2026-12-14T19:00:00Z",
+   "tags": []
+  },
+  {
+   "title": "Lucid (LCID) recalls nearly 28,000 Air EVs, and a software update won’t fix this one",
+   "link": "https://electrek.co/2026/12/14/lucid-lcid-recalls-nearly-28000-air-evs-software-update-wont-fix-this-one/",
+   "source": "Electrek",
+   "published": "2026-12-14T18:58:58Z",
+   "tags": [
+    "recall",
+    "ev"
+   ]
+  },
+  {
+   "title": "Energy Dept has forced WA to pay $43m to keep a nonworking coal plant open",
+   "link": "https://electrek.co/2026/12/14/energy-dept-again-forces-was-last-coal-plant-open-costing-43m-for-nothing/",
+   "source": "Electrek",
+   "published": "2026-12-14T18:53:46Z",
+   "tags": []
+  },
+  {
+   "title": "Sen. Moreno urges dealers to advocate for the Connected Vehicle Security Act",
+   "link": "https://www.cbtnews.com/sen-moreno-connected-vehicle-security-act/",
+   "source": "CBT News",
+   "published": "2026-12-14T18:05:13Z",
+   "tags": []
+  },
+  {
+   "title": "Faraday Future calls it quits on EVs after $4 billion, tries to sell car business",
+   "link": "https://electrek.co/2026/12/14/faraday-future-exits-ev-manufacturing-sells-car-business/",
+   "source": "Electrek",
+   "published": "2026-12-14T17:52:26Z",
+   "tags": [
+    "ev"
+   ]
+  },
+  {
+   "title": "BMW’s smallest electric SUV looks like it’s getting rid of this one controversial feature",
+   "link": "https://electrek.co/2026/12/14/bmws-smallest-ev-suv-getting-rid-of-feature/",
+   "source": "Electrek",
+   "published": "2026-12-14T17:43:43Z",
+   "tags": []
+  },
+  {
+   "title": "Baumann Auto Group acquires Lima Auto Mall in Ohio",
+   "link": "https://www.cbtnews.com/baumann-auto-group-acquires-lima-auto-mall-in-ohio/",
+   "source": "CBT News",
+   "published": "2026-12-14T17:07:09Z",
+   "tags": [
+    "deal"
+   ]
+  },
+  {
+   "title": "Automotive AI Newsletter – December 14, 2026",
+   "link": "https://www.automotiveworld.com/newsletters/automotive-ai-newsletter-december-14-2026/",
+   "source": "Automotive World",
+   "published": "2026-12-14T16:30:14Z",
+   "tags": []
+  },
+  {
+   "title": "Automotive Manufacturing Newsletter – December 14, 2026",
+   "link": "https://www.automotiveworld.com/newsletters/automotive-manufacturing-newsletter-december-14-2026/",
+   "source": "Automotive World",
+   "published": "2026-12-14T16:29:18Z",
+   "tags": []
+  },
+  {
+   "title": "Autonomous Mobility Newsletter – December 14, 2026",
+   "link": "https://www.automotiveworld.com/newsletters/autonomous-mobility-newsletter-december-14-2026/",
+   "source": "Automotive World",
+   "published": "2026-12-14T16:28:22Z",
+   "tags": []
+  },
+  {
+   "title": "China Automotive Newsletter – December 14, 2026",
+   "link": "https://www.automotiveworld.com/newsletters/china-automotive-newsletter-december-14-2026/",
+   "source": "Automotive World",
+   "published": "2026-12-14T16:27:46Z",
+   "tags": []
+  },
+  {
+   "title": "Commercial Vehicle Newsletter – December 14, 2026",
+   "link": "https://www.automotiveworld.com/newsletters/commercial-vehicle-newsletter-december-14-2026/",
+   "source": "Automotive World",
+   "published": "2026-12-14T16:26:50Z",
+   "tags": []
+  },
+  {
+   "title": "E-Mobility Newsletter – December 14, 2026",
+   "link": "https://www.automotiveworld.com/newsletters/e-mobility-newsletter-december-14-2026/",
+   "source": "Automotive World",
+   "published": "2026-12-14T16:25:26Z",
+   "tags": []
+  },
+  {
+   "title": "Industry Pulse Newsletter – December 14, 2026",
+   "link": "https://www.automotiveworld.com/newsletters/industry-pulse-newsletter-december-14-2026/",
+   "source": "Automotive World",
+   "published": "2026-12-14T16:24:54Z",
+   "tags": []
+  },
+  {
+   "title": "Software-Defined Vehicle Newsletter – December 14, 2026",
+   "link": "https://www.automotiveworld.com/newsletters/software-defined-vehicle-newsletter-december-14-2026/",
+   "source": "Automotive World",
+   "published": "2026-12-14T16:23:57Z",
+   "tags": []
+  },
+  {
+   "title": "Tesla Model Y L now costs $64,000, and you’ll wait until spring for one",
+   "link": "https://electrek.co/2026/12/14/tesla-model-y-l-price-64000-wait-spring-2027/",
+   "source": "Electrek",
+   "published": "2026-12-14T16:20:05Z",
+   "tags": []
+  },
+  {
+   "title": "Hyundai and Kia offer bigger EV incentives as Tesla and BYD shake up their home turf",
+   "link": "https://electrek.co/2026/12/14/hyundai-kia-offer-bigger-ev-incentives-tesla-byd-shake-up-home-turf/",
+   "source": "Electrek",
+   "published": "2026-12-14T15:50:29Z",
+   "tags": [
+    "ev"
+   ]
+  },
+  {
+   "title": "Rivian takes $8,000 off the R1 Quad and throws in its Tesla FSD rival",
+   "link": "https://electrek.co/2026/12/14/rivian-r1-quad-8000-off-free-autonomy-plus/",
+   "source": "Electrek",
+   "published": "2026-12-14T15:42:43Z",
+   "tags": []
+  },
+  {
+   "title": "RockED certification program expands across the automotive industry",
+   "link": "https://www.cbtnews.com/rocked-certification-program/",
+   "source": "CBT News",
+   "published": "2026-12-14T15:33:48Z",
+   "tags": []
+  },
+  {
+   "title": "Stellantis to build 51,000 Fiat 500s in 2026, union says",
+   "link": "https://www.automotiveworld.com/news/stellantis-to-build-51000-fiat-500s-in-2026-union-says/",
+   "source": "Automotive World",
+   "published": "2026-12-14T14:55:55Z",
+   "tags": []
+  },
+  {
+   "title": "Elon Musk promised Tesla shareholders an AWS. He built it at SpaceX instead",
+   "link": "https://electrek.co/2026/12/14/elon-musk-tesla-aws-dojo-compute-spacex/",
+   "source": "Electrek",
+   "published": "2026-12-14T14:28:52Z",
+   "tags": []
+  },
+  {
+   "title": "China challenges proposed vehicle restrictions, Used-car inventory rises, Exclusive Sen. Bernie Moreno interview",
+   "link": "https://www.cbtnews.com/cbt-automotive-newscast-december-14-2026/",
+   "source": "CBT News",
+   "published": "2026-12-14T14:00:52Z",
+   "tags": []
+  },
+  {
+   "title": "Tesla targets January 2029 for German Cybercab output",
+   "link": "https://www.automotiveworld.com/news/tesla-targets-january-2029-for-german-cybercab-output/",
+   "source": "Automotive World",
+   "published": "2026-12-14T13:45:15Z",
+   "tags": []
+  },
+  {
+   "title": "Fox Motors acquires Battle Creek Honda, DeMaagd GMC Nissan and collision center",
+   "link": "https://www.cbtnews.com/fox-motors-acquires-battle-creek-honda-demaagd-gmc-nissan-and-collision-center/",
+   "source": "CBT News",
+   "published": "2026-12-14T13:21:13Z",
+   "tags": [
+    "deal"
+   ]
+  },
+  {
+   "title": "Beijing calls in US automakers over connected car ban bill",
+   "link": "https://www.automotiveworld.com/news/beijing-calls-in-us-automakers-over-connected-car-ban-bill/",
+   "source": "Automotive World",
+   "published": "2026-12-14T13:10:59Z",
+   "tags": []
+  },
+  {
+   "title": "China car tax shift frees up cash, but rates stay the same",
+   "link": "https://www.automotiveworld.com/news/china-car-tax-shift-frees-up-cash-but-rates-stay-the-same/",
+   "source": "Automotive World",
+   "published": "2026-12-14T12:55:56Z",
+   "tags": []
+  },
+  {
+   "title": "Diesel’s dire days continue as Toyota electric workhorse heads down under",
+   "link": "https://electrek.co/2026/12/14/diesels-dire-days-continue-as-toyota-electric-workhorse-heads-down-under/",
+   "source": "Electrek",
+   "published": "2026-12-14T12:53:52Z",
+   "tags": []
+  },
+  {
+   "title": "Indian court rejects VW challenge to US$1.2bn tax demand",
+   "link": "https://www.automotiveworld.com/news/indian-court-rejects-vw-challenge-to-us1-2bn-tax-demand/",
+   "source": "Automotive World",
+   "published": "2026-12-14T12:18:03Z",
+   "tags": [
+    "legal"
+   ]
+  },
+  {
+   "title": "China summons GM and other automakers over proposed Chinese vehicle restrictions",
+   "link": "https://www.cbtnews.com/china-summons-gm-over-restrictions/",
+   "source": "CBT News",
+   "published": "2026-12-14T12:01:39Z",
+   "tags": []
+  },
+  {
+   "title": "Used-vehicle inventory rises as retail sales pace slows in November",
+   "link": "https://www.cbtnews.com/used-vehicle-inventory/",
+   "source": "CBT News",
+   "published": "2026-12-14T11:38:09Z",
+   "tags": []
+  },
+  {
+   "title": "Stellantis demands deeper insight of Tier-N suppliers",
+   "link": "https://www.automotiveworld.com/analysis/stellantis-demands-deeper-insight-of-tier-n-suppliers/",
+   "source": "Automotive World",
+   "published": "2026-12-14T11:26:36Z",
+   "tags": []
+  },
+  {
+   "title": "Nissan unveils next-gen Skyline after 26-month dev cycle",
+   "link": "https://www.automotiveworld.com/news/nissan-unveils-next-gen-skyline-after-26-month-dev-cycle/",
+   "source": "Automotive World",
+   "published": "2026-12-14T11:18:14Z",
+   "tags": [
+    "launch"
+   ]
+  },
   {
    "title": "Ferquiastur goes green with 30 new 1,142 hp IVECO electric semi trucks",
    "link": "https://electrek.co/2026/12/12/ferquiastur-goes-green-with-30-new-1142-hp-iveco-electric-semi-trucks/",
@@ -791,381 +1152,6 @@
    "link": "https://www.cbtnews.com/texas-car-guy-social-media/",
    "source": "CBT News",
    "published": "2026-12-09T19:06:17Z",
-   "tags": []
-  },
-  {
-   "title": "Velotric 70-mile Breeze 1 e-bike hits new $1,599 low, EcoFlow flash sale drops 800W alternator charger to new $209 low, more",
-   "link": "https://electrek.co/2026/12/09/velotric-breeze-1-e-bike-ecoflow-flash-sale-800w-alternator-charger-more/",
-   "source": "Electrek",
-   "published": "2026-12-09T19:00:00Z",
-   "tags": []
-  },
-  {
-   "title": "BYD’s new Tang SUV can launch a drone from its roof",
-   "link": "https://electrek.co/2026/12/09/byds-new-tang-suv-launch-drone-from-its-roof/",
-   "source": "Electrek",
-   "published": "2026-12-09T18:03:23Z",
-   "tags": [
-    "launch"
-   ]
-  },
-  {
-   "title": "Kerrigan report finds Q3 dealership M&A market favors top franchises",
-   "link": "https://www.cbtnews.com/q3-blue-sky-report-2026-market/",
-   "source": "CBT News",
-   "published": "2026-12-09T17:06:09Z",
-   "tags": []
-  },
-  {
-   "title": "Rivian unveils D2, its lidar-equipped Uber set to debut in 2028",
-   "link": "https://electrek.co/2026/12/09/rivian-unveils-d2-its-lidar-equipped-uber-set-to-debut-in-2028/",
-   "source": "Electrek",
-   "published": "2026-12-09T16:50:50Z",
-   "tags": [
-    "launch"
-   ]
-  },
-  {
-   "title": "Rivian’s Point-to-Point autonomy is shockingly close to Tesla FSD",
-   "link": "https://electrek.co/2026/12/09/rivians-point-to-point-autonomy-is-shockingly-close-to-tesla-fsd/",
-   "source": "Electrek",
-   "published": "2026-12-09T16:48:51Z",
-   "tags": []
-  },
-  {
-   "title": "Ford to spread Fathom production methods across line-up",
-   "link": "https://www.automotiveworld.com/intelligence/ford-to-spread-fathom-production-methods-across-line-up/",
-   "source": "Automotive World",
-   "published": "2026-12-09T15:35:36Z",
-   "tags": []
-  },
-  {
-   "title": "Tesla is installing 372 Megapacks in a 1.4 GWh Dutch grid battery",
-   "link": "https://electrek.co/2026/12/09/tesla-megapack-netherlands-mufasa-1-4-gwh-battery/",
-   "source": "Electrek",
-   "published": "2026-12-09T15:35:20Z",
-   "tags": [
-    "ev"
-   ]
-  },
-  {
-   "title": "Hyundai gives the Santa Fe a sharp new look and high-tech interior [Images]",
-   "link": "https://electrek.co/2026/12/09/hyundai-santa-fe-sharp-new-look-high-tech-interior-images/",
-   "source": "Electrek",
-   "published": "2026-12-09T15:15:52Z",
-   "tags": []
-  },
-  {
-   "title": "Trump pardons diesel mechanics. How did fixing a truck become a federal crime?",
-   "link": "https://www.cbtnews.com/trump-pardons-diesel-mechanics/",
-   "source": "CBT News",
-   "published": "2026-12-09T15:06:07Z",
-   "tags": []
-  },
-  {
-   "title": "Ford recall lawsuits, VW cuts sales outlook, Dealers prioritize 2027 efficiency",
-   "link": "https://www.cbtnews.com/cbt-automotive-newscast-december-09-2026/",
-   "source": "CBT News",
-   "published": "2026-12-09T15:00:55Z",
-   "tags": [
-    "recall",
-    "legal"
-   ]
-  },
-  {
-   "title": "The Story of the $4 Rate: Why Outdated Booking Grids Squeeze Honest Car Rental Operators — and How We Fix It Together",
-   "link": "https://www.autorentalnews.com/articles/the-story-of-the-4-rate-why-outdated-booking-grids-squeeze-honest-car-rental-operators-and-how-we-fix-it-together",
-   "source": "Auto Rental News",
-   "published": "2026-12-09T15:00:03Z",
-   "tags": [
-    "rental"
-   ]
-  },
-  {
-   "title": "Electric Mercedes-AMG C 53 unveiled with 671 hp and 414-mile range",
-   "link": "https://electrek.co/2026/12/09/mercedes-amg-c-53-electric-671-hp-414-mile-range/",
-   "source": "Electrek",
-   "published": "2026-12-09T14:31:25Z",
-   "tags": [
-    "launch"
-   ]
-  },
-  {
-   "title": "The country where a third of all motorcycles sold are electric",
-   "link": "https://electrek.co/2026/12/09/the-country-where-a-third-of-all-motorcycles-sold-are-electric/",
-   "source": "Electrek",
-   "published": "2026-12-09T14:29:00Z",
-   "tags": []
-  },
-  {
-   "title": "Asset sale flatters VW cash flow, but core issues persist",
-   "link": "https://www.automotiveworld.com/analysis/asset-sale-flatters-vw-cash-flow-but-core-issues-persist/",
-   "source": "Automotive World",
-   "published": "2026-12-09T12:41:51Z",
-   "tags": []
-  },
-  {
-   "title": "Woolworths goes green with 41 new electric delivery vans",
-   "link": "https://electrek.co/2026/12/09/woolworths-goes-green-with-41-new-electric-delivery-vans/",
-   "source": "Electrek",
-   "published": "2026-12-09T12:38:05Z",
-   "tags": []
-  },
-  {
-   "title": "E-bikes make great holiday gifts for teens, but here’s what parents should know first",
-   "link": "https://electrek.co/2026/12/09/e-bikes-make-great-holiday-gifts-for-teens-but-heres-what-parents-should-know-first/",
-   "source": "Electrek",
-   "published": "2026-12-09T12:27:33Z",
-   "tags": []
-  },
-  {
-   "title": "EU deal widens Made in Europe to UK, Japan, Korea",
-   "link": "https://www.automotiveworld.com/news/eu-deal-widens-made-in-europe-to-uk-japan-korea/",
-   "source": "Automotive World",
-   "published": "2026-12-09T12:17:49Z",
-   "tags": []
-  },
-  {
-   "title": "Ford faces class-action lawsuits over carbon monoxide recall + executive changes",
-   "link": "https://www.cbtnews.com/ford-faces-class-action-lawsuits-exec-changes/",
-   "source": "CBT News",
-   "published": "2026-12-09T11:48:46Z",
-   "tags": [
-    "recall",
-    "legal"
-   ]
-  },
-  {
-   "title": "GM’s Mary Barra says she is not ready to retire yet",
-   "link": "https://www.automotiveworld.com/news/gms-mary-barra-says-she-is-not-ready-to-retire-yet/",
-   "source": "Automotive World",
-   "published": "2026-12-09T09:10:36Z",
-   "tags": []
-  },
-  {
-   "title": "Renault secures French lithium as Arverne project advances",
-   "link": "https://www.automotiveworld.com/news/renault-secures-french-lithium-as-arverne-project-advances/",
-   "source": "Automotive World",
-   "published": "2026-12-09T09:01:53Z",
-   "tags": []
-  },
-  {
-   "title": "Toyota to build electric Hilux in Argentina from 2027",
-   "link": "https://www.automotiveworld.com/news/toyota-to-build-electric-hilux-in-argentina-from-2027/",
-   "source": "Automotive World",
-   "published": "2026-12-09T09:00:36Z",
-   "tags": []
-  },
-  {
-   "title": "Genesis 2.0 could cut WeRide city launches to three months",
-   "link": "https://www.automotiveworld.com/news/genesis-2-0-could-cut-weride-city-launches-to-three-months/",
-   "source": "Automotive World",
-   "published": "2026-12-09T08:36:11Z",
-   "tags": [
-    "launch"
-   ]
-  },
-  {
-   "title": "Tesla leans on Shanghai exports as China demand weakens",
-   "link": "https://www.automotiveworld.com/news/tesla-leans-on-shanghai-exports-as-china-demand-weakens/",
-   "source": "Automotive World",
-   "published": "2026-12-09T08:35:17Z",
-   "tags": []
-  },
-  {
-   "title": "Years-old engineering decisions haunt Ford’s 2026 recalls",
-   "link": "https://www.automotiveworld.com/news/years-old-engineering-decisions-haunt-fords-2026-recalls/",
-   "source": "Automotive World",
-   "published": "2026-12-09T08:14:13Z",
-   "tags": [
-    "recall"
-   ]
-  },
-  {
-   "title": "Renault gives Megane E-Tech electric 500 km range battery",
-   "link": "https://www.automotiveworld.com/news/renault-gives-megane-e-tech-electric-500-km-range-battery/",
-   "source": "Automotive World",
-   "published": "2026-12-09T08:00:26Z",
-   "tags": [
-    "ev"
-   ]
-  },
-  {
-   "title": "Fleet charging infrastructure now drives EV buying plan",
-   "link": "https://www.automotiveworld.com/news/fleet-charging-infrastructure-now-drives-ev-buying-plan/",
-   "source": "Automotive World",
-   "published": "2026-12-09T07:55:21Z",
-   "tags": [
-    "ev"
-   ]
-  },
-  {
-   "title": "Daimler Buses hands over Zwenkau electric bus depot",
-   "link": "https://www.automotiveworld.com/news/daimler-buses-hands-over-zwenkau-electric-bus-depot/",
-   "source": "Automotive World",
-   "published": "2026-12-09T06:50:38Z",
-   "tags": []
-  },
-  {
-   "title": "Mercedes VLE sets Euro NCAP Crash Avoidance high of 91%",
-   "link": "https://www.automotiveworld.com/news/mercedes-vle-sets-euro-ncap-crash-avoidance-high-of-91/",
-   "source": "Automotive World",
-   "published": "2026-12-09T06:45:03Z",
-   "tags": []
-  },
-  {
-   "title": "Hyundai India R&D centre to test cars for global markets",
-   "link": "https://www.automotiveworld.com/news/hyundai-india-rd-centre-to-test-cars-for-global-markets/",
-   "source": "Automotive World",
-   "published": "2026-12-09T06:40:07Z",
-   "tags": []
-  },
-  {
-   "title": "Solaris Urbino 40 electric wins Los Angeles bus order",
-   "link": "https://www.automotiveworld.com/news/solaris-urbino-40-electric-wins-los-angeles-bus-order/",
-   "source": "Automotive World",
-   "published": "2026-12-09T06:35:57Z",
-   "tags": []
-  },
-  {
-   "title": "Mercedes-AMG C 53 goes electric with simulated gearshifts",
-   "link": "https://www.automotiveworld.com/news/mercedes-amg-c-53-goes-electric-with-simulated-gearshifts/",
-   "source": "Automotive World",
-   "published": "2026-12-09T06:30:30Z",
-   "tags": []
-  },
-  {
-   "title": "BYD Flash Charging signs first European network partner",
-   "link": "https://www.automotiveworld.com/news/byd-flash-charging-signs-first-european-network-partner/",
-   "source": "Automotive World",
-   "published": "2026-12-09T06:25:00Z",
-   "tags": [
-    "ev"
-   ]
-  },
-  {
-   "title": "Continental wins factory fitment for new BMW i3 tyres",
-   "link": "https://www.automotiveworld.com/news/continental-wins-factory-fitment-for-new-bmw-i3-tyres/",
-   "source": "Automotive World",
-   "published": "2026-12-09T06:20:04Z",
-   "tags": []
-  },
-  {
-   "title": "Hyundai Nexo beats Toyota’s hydrogen range record in Japan",
-   "link": "https://www.automotiveworld.com/news/hyundai-nexo-beats-toyotas-hydrogen-range-record-in-japan/",
-   "source": "Automotive World",
-   "published": "2026-12-09T06:15:17Z",
-   "tags": []
-  },
-  {
-   "title": "Tesla’s 4680 battery chief exits as cells hold back vehicle production",
-   "link": "https://electrek.co/2026/12/08/tesla-4680-battery-chief-bonne-eggleston-leaves/",
-   "source": "Electrek",
-   "published": "2026-12-09T00:34:13Z",
-   "tags": [
-    "ev"
-   ]
-  },
-  {
-   "title": "Mitsubishi’s new EV is even more expensive to lease than a Tesla Model Y",
-   "link": "https://electrek.co/2026/12/08/mitsubishis-new-ev-more-expensive-lease-than-tesla-model-y/",
-   "source": "Electrek",
-   "published": "2026-12-08T22:20:22Z",
-   "tags": [
-    "rental",
-    "ev"
-   ]
-  },
-  {
-   "title": "Tesla’s 2026 Holiday Update bundles FSD v15, Grok for older Model 3/Y",
-   "link": "https://electrek.co/2026/12/08/tesla-2026-holiday-update-fsd-v15-grok-intel/",
-   "source": "Electrek",
-   "published": "2026-12-08T21:07:06Z",
-   "tags": []
-  },
-  {
-   "title": "IONNA brings discounted charging and Plug & Charge to Stellantis EVs",
-   "link": "https://electrek.co/2026/12/08/ionna-brings-discounted-charging-plug-charge-stellantis-evs/",
-   "source": "Electrek",
-   "published": "2026-12-08T20:14:14Z",
-   "tags": [
-    "ev"
-   ]
-  },
-  {
-   "title": "VW board split over taking Chinese software to Europe",
-   "link": "https://www.automotiveworld.com/news/vw-board-split-over-taking-chinese-software-to-europe/",
-   "source": "Automotive World",
-   "published": "2026-12-08T19:18:14Z",
-   "tags": []
-  },
-  {
-   "title": "EcoFlow Christmas Sale offers 50% power station discounts + bonus savings from $229, Lectric e-bikes up to $822 off, Segway, more",
-   "link": "https://electrek.co/2026/12/08/ecoflow-christmas-sale-power-station-lectric-e-bikes-segway-more/",
-   "source": "Electrek",
-   "published": "2026-12-08T19:00:00Z",
-   "tags": []
-  },
-  {
-   "title": "How independent dealers can turn social media into a powerful sales tool",
-   "link": "https://www.cbtnews.com/independent-dealers/",
-   "source": "CBT News",
-   "published": "2026-12-08T18:52:15Z",
-   "tags": []
-  },
-  {
-   "title": "What FTC consent orders can teach dealers about F&I compliance",
-   "link": "https://www.cbtnews.com/ftc-consent-fi-compliance/",
-   "source": "CBT News",
-   "published": "2026-12-08T18:51:07Z",
-   "tags": []
-  },
-  {
-   "title": "Holman spotlights the customer experience with the launch of its ‘There’s No Place Like Holman’ campaign",
-   "link": "https://www.cbtnews.com/holman-campaign/",
-   "source": "CBT News",
-   "published": "2026-12-08T18:45:23Z",
-   "tags": [
-    "launch"
-   ]
-  },
-  {
-   "title": "The Lexus TZ is on sale for under $65,000, but the long-range version costs more",
-   "link": "https://electrek.co/2026/12/08/lexus-tz-on-sale-under-65000-long-range-version-costs-more/",
-   "source": "Electrek",
-   "published": "2026-12-08T17:58:56Z",
-   "tags": []
-  },
-  {
-   "title": "StepRanger Pro 60V review: This electric utility cart is way more useful (and fun!) than I expected",
-   "link": "https://electrek.co/2026/12/08/stepranger-pro-60v-review-this-electric-utility-cart-is-way-more-useful-and-fun-than-i-expected/",
-   "source": "Electrek",
-   "published": "2026-12-08T16:54:29Z",
-   "tags": []
-  },
-  {
-   "title": "ZT Automotive acquires five New Jersey dealerships from Jack Daniels Motors",
-   "link": "https://www.cbtnews.com/zt-automotive-acquires-five-new-jersey-dealerships-from-jack-daniels-motors/",
-   "source": "CBT News",
-   "published": "2026-12-08T16:51:40Z",
-   "tags": [
-    "deal"
-   ]
-  },
-  {
-   "title": "Toyota’s first extended-range EV is almost here, and it’s called the Highlander 9X",
-   "link": "https://electrek.co/2026/12/08/toyota-readies-highlander-9x-first-extended-range-ev/",
-   "source": "Electrek",
-   "published": "2026-12-08T15:44:28Z",
-   "tags": [
-    "ev"
-   ]
-  },
-  {
-   "title": "Semiconductor supply race, Used-car prices edge up, McCoy Ford prioritizes daily training",
-   "link": "https://www.cbtnews.com/cbt-automotive-newscast-december-08-2026/",
-   "source": "CBT News",
-   "published": "2026-12-08T15:00:28Z",
    "tags": []
   }
  ]

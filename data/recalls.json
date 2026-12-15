@@ -1,23 +1,23 @@
 {
- "updated": "2026-12-14T03:51:56Z",
+ "updated": "2026-12-15T10:09:50Z",
  "window_days": 90,
- "campaigns_in_window": 203,
+ "campaigns_in_window": 206,
  "by_make": [
   {
    "make": "Ford",
    "count": 15
   },
   {
+   "make": "Altec",
+   "count": 9
+  },
+  {
    "make": "Forest River",
    "count": 9
   },
   {
-   "make": "Altec",
-   "count": 7
-  },
-  {
    "make": "BMW",
-   "count": 6
+   "count": 7
   },
   {
    "make": "RAM",
@@ -53,6 +53,86 @@
   }
  ],
  "recent": [
+  {
+   "id": "26V812000",
+   "date": "2026-12-11",
+   "makes": [
+    "Altec"
+   ],
+   "models": [
+    "Aerial Device",
+    "Digger Derrick"
+   ],
+   "more_models": 0,
+   "years": [
+    2026,
+    2026
+   ],
+   "component": "Forward Collision Avoidance: Sensing System: Radar",
+   "summary": "Altec Industries, Inc. (Altec) is recalling certain 2026 Digger Derrick and Aerial Device vehicles built with a Bendix radar system. Altec installed aftermarket bumpers with a protective guard on certain chassis equipped with Ben…",
+   "units": 38,
+   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V812000"
+  },
+  {
+   "id": "26V810000",
+   "date": "2026-12-11",
+   "makes": [
+    "Altec"
+   ],
+   "models": [
+    "At Series"
+   ],
+   "more_models": 0,
+   "years": [
+    2016,
+    2026
+   ],
+   "component": "Suspension:Rear",
+   "summary": "Altec Industries, Inc. (Altec) is recalling certain 2016-2026 AT200A vehicles. A rear suspension stabilizer bolt may not have been tightened properly.",
+   "units": 1370,
+   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V810000"
+  },
+  {
+   "id": "26V809000",
+   "date": "2026-12-10",
+   "makes": [
+    "Mazda"
+   ],
+   "models": [
+    "Mazda6",
+    "Mazdaspeed6",
+    "Mpv",
+    "Rx-8"
+   ],
+   "more_models": 0,
+   "years": [
+    2003,
+    2011
+   ],
+   "component": "Air Bags:Frontal:Passenger Side:Inflator Module",
+   "summary": "Mazda North American Operations (Mazda) is recalling certain 2003-2008 Mazda 6, 2006-2007 Mazdaspeed6, 2004-2006 MPV, and 2004-2011 RX-8 vehicles equipped with certain Takata front passenger air bag inflators installed as replace…",
+   "units": 142024,
+   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V809000"
+  },
+  {
+   "id": "26V808000",
+   "date": "2026-12-10",
+   "makes": [
+    "BMW"
+   ],
+   "models": [
+    "Ix3 50 Xdrive"
+   ],
+   "more_models": 0,
+   "years": [
+    2027,
+    2027
+   ],
+   "component": "Service Brakes, Hydraulic:Antilock/Traction Control/Electronic Limited Slip:Control Unit/…",
+   "summary": "BMW of North America, LLC (BMW) is recalling certain 2027 IX3 50 XDrive electric vehicles. An extra spring inside the Integrated Brake System's Electronic Control Unit may cause a short circuit, disabling power-assisted braking,…",
+   "units": 4,
+   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V808000"
+  },
   {
    "id": "26V806000",
    "date": "2026-12-10",
@@ -148,7 +228,7 @@
     2024,
     2026
    ],
-   "component": "Service Brakes, Hydraulic:Foundation Components:Disc:Caliper",
+   "component": "Service Brakes, Hydraulic:Critical Fasteners",
    "summary": "Ineos Automotive Americas, LLC (Ineos) is recalling certain 2024-2026 Grenadier, and 2025 Grenadier Quartermaster vehicles. The brake caliper bolts may not have been tightened properly and can loosen and detach.",
    "units": 17,
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V801000"
@@ -267,7 +347,7 @@
     2025,
     2027
    ],
-   "component": "Electrical System:Wiring:Fuses And Circuit Breakers",
+   "component": "Electrical System:Software",
    "summary": "REV Recreation Group (REV) is recalling certain 2025-2027 Holiday Rambler Incline and Fleetwood Altitude recreational vehicles. A software error may decrease the circuit protection on the interior lights.",
    "units": 250,
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V795000"
@@ -447,7 +527,7 @@
     2022,
     2027
    ],
-   "component": "Electrical System:Propulsion System:Traction Battery",
+   "component": "Electrical System:Propulsion System: Cables",
    "summary": "International Motors, LLC (International) is recalling certain 2022-2027 IC Bus EVSB school buses. The high voltage battery cables may loosen, causing a loss of drive power.",
    "units": 2286,
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V786000"
@@ -571,90 +651,6 @@
    "summary": "PACCAR Incorporated (PACCAR) is recalling certain 2027 Kenworth W900, W990, T480, T800B, T880, Peterbilt 520, 548, 567, and 589 vehicles. The steering arm and/or tie rod bracket fasteners may fail, resulting in a loss of steering…",
    "units": 123,
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V780000"
-  },
-  {
-   "id": "26V779000",
-   "date": "2026-11-24",
-   "makes": [
-    "Kme",
-    "Spartan Fire"
-   ],
-   "models": [
-    "Fc-94",
-    "Gladiator",
-    "Metrostar",
-    "Panther"
-   ],
-   "more_models": 1,
-   "years": [
-    2016,
-    2025
-   ],
-   "component": "Equipment:Mechanical:Carrier/Rack",
-   "summary": "Spartan Fire, LLC (Spartan) is recalling certain 2023-2024 FC-94, 2016-2019, 2022 Gladiator, 2017-2020,2022, 2024-2025 Metrostar, 2023 KME Panther, and Predator emergency vehicles. The rear cover may bypass the track latch and ph…",
-   "units": 40,
-   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V779000"
-  },
-  {
-   "id": "26V778000",
-   "date": "2026-11-24",
-   "makes": [
-    "Lincoln"
-   ],
-   "models": [
-    "Nautilus"
-   ],
-   "more_models": 0,
-   "years": [
-    2025,
-    2026
-   ],
-   "component": "Equipment:Other:Labels",
-   "summary": "Ford Motor Company (Ford) is recalling certain 2025-2026 Lincoln Nautilus vehicles. The tire and loading information placard and certification label may be damaged or missing. As such, these vehicles fail to comply with the requi…",
-   "units": 5115,
-   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V778000"
-  },
-  {
-   "id": "26V777000",
-   "date": "2026-11-24",
-   "makes": [
-    "Ford",
-    "Lincoln"
-   ],
-   "models": [
-    "Mustang",
-    "Nautilus",
-    "Navigator"
-   ],
-   "more_models": 0,
-   "years": [
-    2019,
-    2019
-   ],
-   "component": "Electrical System: Instrument Cluster/Panel",
-   "summary": "Ford Motor Company (Ford) is recalling certain 2019 Mustang, Lincoln Nautilus, and Lincoln Navigator vehicles. The instrument panel cluster (IPC) display may become blank.",
-   "units": 1130,
-   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V777000"
-  },
-  {
-   "id": "26V776000",
-   "date": "2026-11-24",
-   "makes": [
-    "Ford"
-   ],
-   "models": [
-    "Bronco Sport",
-    "Escape"
-   ],
-   "more_models": 0,
-   "years": [
-    2025,
-    2026
-   ],
-   "component": "Fuel System, Gasoline:Delivery:Fuel Pump",
-   "summary": "Ford Motor Company (Ford) is recalling certain 2025-2026 Bronco Sport and Escape vehicles. The high-pressure fuel pump (HPFP) mounting bolt may have been tightened improperly, which can allow the pump to loosen and leak fuel.",
-   "units": 6,
-   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V776000"
   }
  ]
 }

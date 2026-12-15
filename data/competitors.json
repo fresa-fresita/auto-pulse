@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T03:51:59Z",
+ "updated": "2026-12-15T10:09:54Z",
  "companies": [
   {
    "id": "turo",
@@ -147,7 +147,16 @@
      "title": "Man Gets Flat In Hertz Rental. Then He Tries To Get It Fixed At Discount Tire: ‘Do Better’",
      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE90SF9HZTBNeEhwYWJSSWlUdEt4YnJ3Z3ZfelJYVGZkdTB4WlpyUTFjT2V2dEx4dlIwaDBkNXhLNkIxQWNqQWYzRnprN1NtdzlWUkVJdkdnbkNHb0ZyRTJEcnBZUnZQWTVkZjhqMFVOR3Z3Y2pUVXc?oc=5",
      "source": "Motor1.com",
-     "published": "2026-12-12T17:37:47Z",
+     "published": "2026-12-14T03:16:41Z",
+     "tags": [
+      "rental"
+     ]
+    },
+    {
+     "title": "Senator Says Hertz’s AI Scanner Billed an Atlanta Renter $350, $190 of It in Fees, for Unseen Damage — Now Hertz Has Until Jan. 8",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQa3VMWTRpRFFMUDRxLXhDc0pvVG9lWTcyem5jSXRJajBXZkJiWDZtVDNPeWZYSHRWMzI2NnhSWmhPR0RPXzhGdUF0RTZNb2VrOGtWQTZKWFVkY25TakRWbjl1elhTQ2o5SXBTRkcyOEFjQ2xhejNoUzhHYzA1b2NwYjhhS084Z2c5MGNFMkpNN0RvQVE?oc=5",
+     "source": "Yahoo",
+     "published": "2026-12-13T12:12:00Z",
      "tags": [
       "rental"
      ]
@@ -234,15 +243,6 @@
      ]
     },
     {
-     "title": "Hertz Is Said to Make Payment on $200 Million Bond Due Tuesday",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWUNncDdJQnRKbXEweWxlX3QweEd3RmExb01DN3lZWEVBN3oxbWNmYlRKb294S0pXazd5MWt4M2hVMjBfaC1Ea2V3U1J6Y1JCYUxCLXgzM05CemFCVThzQUw4dmRDVTdEMGR2aVJTbll6Sk9HbUpVWVBfYVF6OUxoc0VTeUFRTDRWYm1YSWgtNWk2VmFFT21BTmtlSVdWbUJKNGRfclRlVjJRMzNLaG40eWs1VQ?oc=5",
-     "source": "Bloomberg.com",
-     "published": "2026-12-01T17:46:05Z",
-     "tags": [
-      "rental"
-     ]
-    },
-    {
      "title": "Capital One Travel Tuesday deals: Free 4th hotel night, 30% off stays, Hertz discounts",
      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOeUVOZ1lTaWhkUzBqbFZITktPZkZwNDE3d2FSZm15VFVRQVFOdjJ4Slk1RmtIaEp5WGdQQUpaWWtfTTBKeGNtT2FCb3kwbldXdEhvRV9rSEM2aDRoV3J5QTYxc1FSdlphZDlSMmFaX2lkMG9tSU9xSU5iYUs2UFBydFJfYnlPc2RUc0I1UkdrajBIbUVUcE1KUS1EQldUOFlGbkJDOWEyU18xUGxGSFdVTU5vRHRVbjhmQ2UxMmlOSzZSQ0xtaVZZRjJXek1lRWxDaTRIa0xkc2dXZUVkeVN0NHM4RWJQRnpEN1NNVHVNOTNKRTA?oc=5",
      "source": "Yahoo Finance",
@@ -321,7 +321,7 @@
      "title": "Orpheum Theatre, Galesburg, receives grant from Enterprise Mobility Foundation",
      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNYzc0UHRBVFhJbGwyWFNsRGh0eDEyX1Y5akFhc2F3YkJ6UFRqSFUyY1VUU1ZNRUdXT3g2NFBYb2JZNHo4LXMtdzVHbm9mSDAyTUlmemp2UUlnVk5nRXRld3dfWG5JMEs0cjgwRmZaQXV0NEk5aGM0Sm8xck01V05aRFVvSlpJVWp4VnFvS29KRkJaZUU0S1E?oc=5",
      "source": "Yahoo",
-     "published": "2026-12-08T01:23:00Z",
+     "published": "2026-12-08T01:23:07Z",
      "tags": [
       "rental"
      ]
@@ -415,32 +415,6 @@
      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOeXMzelVxRTVNTXFuX2d4cFFTZ1RVdUNKUlQ3TUtYcDktTTNRU3ExbjBXSFFIYTVpUllsXzh1STlWMlJwcGRtZWtOazJrbXMwMmtzTFhQNGY2REJnX3hLTktvdkRxUlF3NVBFSnBDa25NMmw3TGJkbDE0MEhXU1g1aXZhRG40Q3RuNGNUV0dVUmJZbUsxTGtlVER4TWJwQlBVT3BSSXJVdw?oc=5",
      "source": "Teslarati",
      "published": "2026-11-20T08:00:00Z",
-     "tags": [
-      "rental"
-     ]
-    },
-    {
-     "title": "Tesla is inviting select customers to buy a Cybercab for personal use at $29,990 plus a $299-a-month autonomy subscription, with first deliveries listed for Austin and no steering wheel or pedals in…",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5VZDlCYk5HZXJSU0N5NDRWam9SR3hpU2pFZC02bGJuekdfcDd2SzN6R0JWaTBKTEVxSDhiWDlUb3V6a3JXM2xHY0FHOVBja0Q5d182S1YwUW1JWXhLVk5Td213cy1CVWlCQ0FfXzgwaWpKQQ?oc=5",
-     "source": "Make Tech Easier",
-     "published": "2026-11-15T08:00:00Z",
-     "tags": [
-      "deal",
-      "rental"
-     ]
-    },
-    {
-     "title": "Tesla Cybercab’s autonomy agreement is insane: $299/mo or it doesn’t move",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbWFqT1hKOF9zREtBajN5cVUxaEpxLUdDUDRiX1hmV0V1cWV2QmZ4REFVdUdHTTRUZkFFUzdockVsUF9kZ2RPenV4X1U2bnBWdFA5QUJKZW1XZXJlalNRalVVYXNyOXRuQkY1cGFGN25jTG1SalFUbm0xZEY0SjAxaGJGeTVEWWZDekNnQg?oc=5",
-     "source": "Electrek",
-     "published": "2026-11-14T08:00:00Z",
-     "tags": []
-    },
-    {
-     "title": "Tesla Opens Cybercab Pre-Orders for Select Customers With $299 Autonomy Subscription: how 11 outlets framed it",
-     "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxONWVJME5UcXlFUkdtSUFkNHg5MVNmMWdXd3VrQzFTd1laNVd5RUpqXzJZM1dNMF93UmFuVEwyQlJqbzFzRFFjNnNFUjZDUU0tTEdjLUlTaDRidjNRZzBhNWtsS190VHU4Q2oxeFpCUGllTkFRTDA5ZENPSVZkX2QxY0drbU1MS3hsS19SQ0FCSjJLaEhPcW53OVV5ZTZHTzlEdEdvTTFmclp2bmdFMlBHeXlCS0VmUnpYN3phNU92VzZnLXU0YWZaOFQzZ0ZQYlozNmtaSTRrWGVRLVA1dGhUQ1p6UzhIcUZPTkE?oc=5",
-     "source": "NewsCord",
-     "published": "2026-11-14T08:00:00Z",
      "tags": [
       "rental"
      ]
