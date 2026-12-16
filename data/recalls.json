@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-15T10:09:50Z",
+ "updated": "2026-12-16T06:00:04Z",
  "window_days": 90,
- "campaigns_in_window": 206,
+ "campaigns_in_window": 204,
  "by_make": [
   {
    "make": "Ford",
@@ -24,10 +24,6 @@
    "count": 6
   },
   {
-   "make": "Toyota",
-   "count": 6
-  },
-  {
    "make": "Volvo",
    "count": 6
   },
@@ -44,12 +40,16 @@
    "count": 5
   },
   {
-   "make": "Land Rover",
+   "make": "Mack",
    "count": 5
   },
   {
-   "make": "Mack",
+   "make": "Toyota",
    "count": 5
+  },
+  {
+   "make": "Blue Bird",
+   "count": 4
   }
  ],
  "recent": [

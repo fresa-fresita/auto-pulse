@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T10:09:54Z",
+ "updated": "2026-12-16T06:00:07Z",
  "companies": [
   {
    "id": "turo",
@@ -144,6 +144,15 @@
    "name": "Hertz",
    "items": [
     {
+     "title": "Bilt Revamps Travel Experience with Lufthansa 1:1 Transfers and Hertz, SIXT Booking",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYll1T0I3MDc2V3ZTMHltbm5BVmZPbzRnS2dCdi1TRkNya3I0X28zdk85ejNyOHRtbDFGb01KN3BTZFNjbXp4RS0ybHB2dHlHaVRWdkVUREVwLU5oSTk3VURZaGhreDUyYjRYeHhpZy1lRTNBNGdZWTFWbE93N2UtZ2hNX2pzc3NPMUptTXRybTNZSVJDeGJ2dDNYQVFqV29NMlEyQV8zbXNwWFp0MFdkZ3pFZw?oc=5",
+     "source": "FF News",
+     "published": "2026-12-15T16:44:54Z",
+     "tags": [
+      "rental"
+     ]
+    },
+    {
      "title": "Man Gets Flat In Hertz Rental. Then He Tries To Get It Fixed At Discount Tire: ‘Do Better’",
      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE90SF9HZTBNeEhwYWJSSWlUdEt4YnJ3Z3ZfelJYVGZkdTB4WlpyUTFjT2V2dEx4dlIwaDBkNXhLNkIxQWNqQWYzRnprN1NtdzlWUkVJdkdnbkNHb0ZyRTJEcnBZUnZQWTVkZjhqMFVOR3Z3Y2pUVXc?oc=5",
      "source": "Motor1.com",
@@ -209,7 +218,7 @@
     {
      "title": "Hertz Convertible Holders Tap Advisers Before Likely Debt Talks",
      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcERueXFmb3NsUE5hZzBoMDc2ODRaVldUOUxRQzlFc1llX3RYVmxjYjFjZVRpX2xXa3dYTlYwZ1R3akUwTzhfVHJYSDN6VVFUcWZRYTNNaHRtVmtXUzRZRmVrQ285NnhxNXVfNWhJMnRldUdrdjZ5dE50Y2lVRE1rVWFLSjl2Zl9QRzZPemloc0hidXNXOENpYnBJN1VaLWJhNWJ3OFNmbGV4OVpfZ25hcTNfUWE?oc=5",
-     "source": "Bloomberg",
+     "source": "Bloomberg.com",
      "published": "2026-12-08T22:31:44Z",
      "tags": [
       "rental"
@@ -241,15 +250,6 @@
      "tags": [
       "rental"
      ]
-    },
-    {
-     "title": "Capital One Travel Tuesday deals: Free 4th hotel night, 30% off stays, Hertz discounts",
-     "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOeUVOZ1lTaWhkUzBqbFZITktPZkZwNDE3d2FSZm15VFVRQVFOdjJ4Slk1RmtIaEp5WGdQQUpaWWtfTTBKeGNtT2FCb3kwbldXdEhvRV9rSEM2aDRoV3J5QTYxc1FSdlphZDlSMmFaX2lkMG9tSU9xSU5iYUs2UFBydFJfYnlPc2RUc0I1UkdrajBIbUVUcE1KUS1EQldUOFlGbkJDOWEyU18xUGxGSFdVTU5vRHRVbjhmQ2UxMmlOSzZSQ0xtaVZZRjJXek1lRWxDaTRIa0xkc2dXZUVkeVN0NHM4RWJQRnpEN1NNVHVNOTNKRTA?oc=5",
-     "source": "Yahoo Finance",
-     "published": "2026-12-01T16:57:34Z",
-     "tags": [
-      "rental"
-     ]
     }
    ]
   },
@@ -257,6 +257,13 @@
    "id": "enterprise",
    "name": "Enterprise",
    "items": [
+    {
+     "title": "Enterprise Rent-A-Car eyes parking lot expansion in Richardson",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWVdvS0RwVVVNUjA1ZzRTbnBwV3RVR3k1dDhhMUw2cU5XNWxDc0Q0cElfNVgzTHVsVlM1SEFzVC1PTG9lcnR6SzhFcktrM3REaS1Ed0dPbGo2TUdMbGVsX2cwRTAwdXNVM2JFbVBpNHFqVGRKTHlBZEFLMnRfeVFHS2hCWGFLVjRWWWNKaEZkUGE2dy1ibTU1TjNybWM4MkZUVWxBSEVpSFFZVGoxYUpRdg?oc=5",
+     "source": "Community Impact Newspaper",
+     "published": "2026-12-15T22:58:57Z",
+     "tags": []
+    },
     {
      "title": "TRG acquires enterprise mobility services unit — plus 2 more M&A deals to know",
      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOa3M1bm93bW5yLVY1cU5BZ1hxV3hLS3d5VnJ2VlNXRUFuU2liN1JxT3RrcGs2cEc0NURIcHdFN0ZPVHV3VUtVUW9QRldxdFlVQlZtLVR5b3A1SXhOdEppb1JrVER5ZzRHTjdCakhsYk1vYlQ2RjczcVhiSlRQRktMczRvQmVZQlpMQjJTYlgzN2J3S1NRR3dERFBMYVBmeF9CSXgwaW1Sc2lEMTJo?oc=5",
@@ -318,19 +325,19 @@
      ]
     },
     {
-     "title": "Orpheum Theatre, Galesburg, receives grant from Enterprise Mobility Foundation",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNYzc0UHRBVFhJbGwyWFNsRGh0eDEyX1Y5akFhc2F3YkJ6UFRqSFUyY1VUU1ZNRUdXT3g2NFBYb2JZNHo4LXMtdzVHbm9mSDAyTUlmemp2UUlnVk5nRXRld3dfWG5JMEs0cjgwRmZaQXV0NEk5aGM0Sm8xck01V05aRFVvSlpJVWp4VnFvS29KRkJaZUU0S1E?oc=5",
-     "source": "Yahoo",
-     "published": "2026-12-08T01:23:07Z",
+     "title": "BVRLA names Enterprise Mobility boss Ryan Johnson as next chair",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOOWVxUVBWV29tbWlGblU5TWxuaWtJNWlkdmNMRWI4UXRaTHd3dWtSemJkd1BpTnhsb09oY0M3cHFid1NVeUNuTzh2SnYwWGFQMVJXMDRsMVZlYnQ1VllHWnNGdEdXdjVINWtOd1pKOWJDVzdHY0ZsTXA1WU03eEw4VEI5ZmFlTUNsRGQ0RHBKWUtESkk?oc=5",
+     "source": "Fleet World",
+     "published": "2026-12-07T10:04:17Z",
      "tags": [
       "rental"
      ]
     },
     {
-     "title": "BVRLA names Enterprise Mobility boss Ryan Johnson as next chair",
-     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOOWVxUVBWV29tbWlGblU5TWxuaWtJNWlkdmNMRWI4UXRaTHd3dWtSemJkd1BpTnhsb09oY0M3cHFid1NVeUNuTzh2SnYwWGFQMVJXMDRsMVZlYnQ1VllHWnNGdEdXdjVINWtOd1pKOWJDVzdHY0ZsTXA1WU03eEw4VEI5ZmFlTUNsRGQ0RHBKWUtESkk?oc=5",
-     "source": "Fleet World",
-     "published": "2026-12-07T10:04:17Z",
+     "title": "Orpheum Theatre, Galesburg, receives grant from Enterprise Mobility Foundation",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNYzc0UHRBVFhJbGwyWFNsRGh0eDEyX1Y5akFhc2F3YkJ6UFRqSFUyY1VUU1ZNRUdXT3g2NFBYb2JZNHo4LXMtdzVHbm9mSDAyTUlmemp2UUlnVk5nRXRld3dfWG5JMEs0cjgwRmZaQXV0NEk5aGM0Sm8xck01V05aRFVvSlpJVWp4VnFvS29KRkJaZUU0S1E?oc=5",
+     "source": "Yahoo",
+     "published": "2026-12-07T08:00:00Z",
      "tags": [
       "rental"
      ]
@@ -360,16 +367,6 @@
      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORkJEQkdaWmJIcHFBT3FIQ0EyR3MyMmlTWnkxREdseWdQRzhfQ29SSHpENGhjUjBxNnd0U09WR012WF92WHltX1VEZzY4YWRuYlpPbzV3NUpDYm5jX3JDM3ozYTdfNkd1Nmg5c2g4LThSaHoxYlR0RTh1Rjh3azQtdlEyV0FTNUltY3RBSkZYQkFiSWs4dnNLZjF6YV94d2dscGZoRkVueFliVXM?oc=5",
      "source": "The Business Journals",
      "published": "2026-12-01T20:00:00Z",
-     "tags": [
-      "deal",
-      "rental"
-     ]
-    },
-    {
-     "title": "Enterprise Mobility buys chauffeur platform Savoya, entering executive travel",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORFV5b0hNZld4STNNTmFYeTJPMnFLdUlmZWJMbmFoUW4zS3lpRjJzTERzOVNVTmxtOHd0M1hhWDI4U2toWmNEV3dDR1FvYV9EWkg5bkF6R1RtR0JtT01BX2lELVF1VUtseWJpMXlrd08zSjFqNEJlY2YzeEs1Q1BFZUJmbVRqT3hhb2JJcG5zSjBxNlRzNmk3YzJDY0g2VVRKdDF4TEVWTGEzT2JFYkVF?oc=5",
-     "source": "Dealroom",
-     "published": "2026-12-01T15:55:54Z",
      "tags": [
       "deal",
       "rental"
