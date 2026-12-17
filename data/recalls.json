@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T21:14:29Z",
+ "updated": "2026-12-17T17:57:42Z",
  "window_days": 90,
  "campaigns_in_window": 206,
  "by_make": [
@@ -16,12 +16,12 @@
    "count": 9
   },
   {
-   "make": "BMW",
-   "count": 7
+   "make": "RAM",
+   "count": 8
   },
   {
-   "make": "RAM",
-   "count": 6
+   "make": "BMW",
+   "count": 7
   },
   {
    "make": "Volvo",
@@ -54,6 +54,28 @@
  ],
  "recent": [
   {
+   "id": "26V818000",
+   "date": "2026-12-15",
+   "makes": [
+    "Mci"
+   ],
+   "models": [
+    "D4000",
+    "D4005",
+    "D4500",
+    "D4505"
+   ],
+   "more_models": 6,
+   "years": [
+    2007,
+    2027
+   ],
+   "component": "Equipment Adaptive/Mobility:Wheelchair Lift/Ramp:Controls/Control Wiring",
+   "summary": "Motor Coach Industries (MCI) is recalling certain coach buses equipped with Braun wheelchair lifts with model numbers NUVL855RM24, NL500M24, NUSP34S31X48RWO, NULC63S30X51MMC, NUVL855R, and NUVL603C. Please see the complete list o…",
+   "units": 3882,
+   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V818000"
+  },
+  {
    "id": "26V812000",
    "date": "2026-12-11",
    "makes": [
@@ -68,7 +90,7 @@
     2026,
     2026
    ],
-   "component": "Forward Collision Avoidance: Sensing System: Radar",
+   "component": "Structure:Body:Bumpers",
    "summary": "Altec Industries, Inc. (Altec) is recalling certain 2026 Digger Derrick and Aerial Device vehicles built with a Bendix radar system. Altec installed aftermarket bumpers with a protective guard on certain chassis equipped with Ben…",
    "units": 38,
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V812000"
@@ -153,6 +175,25 @@
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V808000"
   },
   {
+   "id": "26V807000",
+   "date": "2026-12-10",
+   "makes": [
+    "RAM"
+   ],
+   "models": [
+    "1500"
+   ],
+   "more_models": 0,
+   "years": [
+    2025,
+    2025
+   ],
+   "component": "Electronic Stability Control (Esc)",
+   "summary": "Chrysler (FCA US, LLC) is recalling certain 2025 Ram 1500 vehicles. The electronic brake booster spindle arm may break, which can cause a loss of electronic stability control. As such, these vehicles fail to comply with the requi…",
+   "units": 24919,
+   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V807000"
+  },
+  {
    "id": "26V806000",
    "date": "2026-12-10",
    "makes": [
@@ -170,6 +211,27 @@
    "summary": "International Motors, LLC (International) is recalling certain 2026-2028 IC Bus CESB school buses. The front steer axle huck collars may not have been properly connected to the mating pins.",
    "units": 1473,
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V806000"
+  },
+  {
+   "id": "26V805000",
+   "date": "2026-12-10",
+   "makes": [
+    "RAM"
+   ],
+   "models": [
+    "1500",
+    "2500",
+    "3500"
+   ],
+   "more_models": 0,
+   "years": [
+    2018,
+    2020
+   ],
+   "component": "Air Bags:Side/Window:Curtain:Inflator",
+   "summary": "Chrysler (FCA US, LLC) is recalling certain 2018-2020 Ram 1500 Pickup, Ram 2500 Pickup, Ram 3500 Pickup, and Ram 3500 Cab Chassis vehicles. The right and left side curtain air bag inflators may rupture due to a manufacturing defe…",
+   "units": 62874,
+   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V805000"
   },
   {
    "id": "26V804000",
@@ -366,7 +428,7 @@
     2025,
     2027
    ],
-   "component": "Electrical System:Wiring:Fuses And Circuit Breakers",
+   "component": "Electrical System:Software",
    "summary": "REV Recreation Group (REV) is recalling certain 2025-2027 Holiday Rambler Incline and Fleetwood Altitude recreational vehicles. A software error may decrease the circuit protection on the interior lights.",
    "units": 250,
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V795000"
@@ -546,7 +608,7 @@
     2022,
     2027
    ],
-   "component": "Electrical System:Propulsion System:Traction Battery",
+   "component": "Electrical System:Propulsion System: Cables",
    "summary": "International Motors, LLC (International) is recalling certain 2022-2027 IC Bus EVSB school buses. The high voltage battery cables may loosen, causing a loss of drive power.",
    "units": 2286,
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V786000"
@@ -588,65 +650,6 @@
    "summary": "Zeekr intelligent Technology US, LLC (Zeekr) is recalling certain 2026 RT (Ojai) vehicles. The third brake light may be too bright. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Stan…",
    "units": 2577,
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V784000"
-  },
-  {
-   "id": "26V783000",
-   "date": "2026-11-25",
-   "makes": [
-    "Medix"
-   ],
-   "models": [
-    "Type Ii Ambulance"
-   ],
-   "more_models": 0,
-   "years": [
-    2023,
-    2026
-   ],
-   "component": "Electrical System:Wiring",
-   "summary": "Medix Specialty Vehicles, LLC (Medix) is recalling certain 2023-2026 Medix Ford Transit Type II ambulances. A terminal lug screw may contact a positive terminal connection and cause a short circuit.",
-   "units": 721,
-   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V783000"
-  },
-  {
-   "id": "26V782000",
-   "date": "2026-11-24",
-   "makes": [
-    "Ford"
-   ],
-   "models": [
-    "Bronco Sport",
-    "Escape"
-   ],
-   "more_models": 0,
-   "years": [
-    2020,
-    2024
-   ],
-   "component": "Engine And Engine Cooling:Exhaust System:Emission Control:Catalytic Converter",
-   "summary": "Ford Motor Company (Ford) is recalling certain 2020â2022 Escape and 2021-2024 Bronco Sport vehicles equipped with 1.5L engines. The catalytic converter may develop cracks and allow carbon monoxide to leak inside the vehicle cab…",
-   "units": 704152,
-   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V782000"
-  },
-  {
-   "id": "26V781000",
-   "date": "2026-11-24",
-   "makes": [
-    "Ford"
-   ],
-   "models": [
-    "Explorer",
-    "Transit"
-   ],
-   "more_models": 0,
-   "years": [
-    2020,
-    2027
-   ],
-   "component": "Engine And Engine Cooling:Engine:Hard Parts Internal/Mechanical",
-   "summary": "Ford Motor Company (Ford) is recalling certain 2020-2027 Explorer and 2023-2027 Transit vehicles. A connecting rod may fracture and breach the engine block, allowing engine oil to leak onto hot engine surfaces.",
-   "units": 56384,
-   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V781000"
   }
  ]
 }

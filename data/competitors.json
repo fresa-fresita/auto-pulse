@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T21:14:33Z",
+ "updated": "2026-12-17T17:57:45Z",
  "companies": [
   {
    "id": "turo",
@@ -144,12 +144,30 @@
    "name": "Hertz",
    "items": [
     {
+     "title": "Hertz Renter Says a ‘Pinhead’ Ding Cost $544. 6 Ways to Protect Yourself",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQzJlV0lfNDZqSDZZUjl4Tnh0b244RWkwdTlTZ0lIX2dzUDNYSXY5RFFiVXFQWW5wdlJ6bTlTSVpZRFROQy1oMzhsRWdybTF1R2pnYk1HLVdyY1dYQVB4OFVxWnZtX1JBM0MzTnF3ZWNocU8tdEdEUy1rUExNVi1RUEIwYVdwbDAyUkRxX3U3Y0dtRFNlU0J3ZjlB?oc=5",
+     "source": "Money Talks News",
+     "published": "2026-12-17T17:15:32Z",
+     "tags": [
+      "rental"
+     ]
+    },
+    {
      "title": "Hertz class action lawsuit alleges renters’ driver’s license images were stolen, sold",
      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOMEN4WG9Eb04weUVUWnpvc1BUTE54QXYtbFI0SWlkTFlhcTF0T1FKdWRGdF8zYzc2eEZNaEE2b2NxTE9URjNtNlRyYjA5b2h5ekwtVm5vdDhXb0t4dHJnWWZaWjVxSDdKaEIwdy1jS1o3OEdNZEpOS0sxNWQ5NWVRZ2Nnem9RbF9OdDJ2Q0FKVVJyTjhfZWF2d0t1Um9EdWxiM2pDRXFOX3U4VC1Lc0VnTk9hbEl6ZHJPRTJpUnhSaFBNVGNxX3VRRU9SWXlBY0x4dGczMlhRcU5GR2gy?oc=5",
      "source": "Top Class Actions",
      "published": "2026-12-16T18:03:11Z",
      "tags": [
       "legal",
+      "rental"
+     ]
+    },
+    {
+     "title": "Amex Platinum adds Sixt to Avis, Hertz car hire perks",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5wYkRuN2hHNG05MU8xQmpIc2poMnNyV3l2MVhXV3pxX0NPSkc0ckQyeFJ4RV9uakpReWdSNzZxZHh2M3NrZDkxb29sclYyNzdLRXBHaGNFdjk3YmI1amo0dlVhS2tSSjFaV3dhZTcwNA?oc=5",
+     "source": "Executive Traveller",
+     "published": "2026-12-16T15:15:01Z",
+     "tags": [
       "rental"
      ]
     },
@@ -233,24 +251,6 @@
      "tags": [
       "rental"
      ]
-    },
-    {
-     "title": "Musk Pitches Tesla Owners Renting Out Their Cars Like “Uber and Airbnb.” Hertz Should Pay Attention",
-     "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQem0zMklHN2thci01Z2xlVEpEdDVubTBCYmhsbUUxYkx0M1ZraUJVUmdQZXh3VGw3Vnh3MjRxU0prWERQWGJYUUFrelNNcjUxZ0kxRlpvZXZWbkxaZ1Q0ODNKS2dIUkIyXzZjVk82aHlnYWVfQS1MR1ZhZi0zNG1DNmpFcXBnMndlZk9OQnk5c0RtdENENFJkdzVZclRSRkwyZUNyNzFIWTVVQ3NJRGFhNHJTR2wzWFNDYlNBOEpyd2I4OEhUbzBzR0dOT2RGblZ6bXdWT2dua1JWRGdsWmxLbjhYNE1vbDdxX1ZfeVJpc1ZmY2dtNHc?oc=5",
-     "source": "TIKR.com",
-     "published": "2026-12-08T02:06:05Z",
-     "tags": [
-      "rental"
-     ]
-    },
-    {
-     "title": "Hertz rental promotion links EuroBonus points with status credit",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQckJINW9ZSUdZTmNHRHFoYTM0WXJ5clpnNFlTYVZxY3dVWUVWTWxrZzJJSTRxcE9DcG13eEp3bGs0ak81enppQ3hjNlhTNUkwSVZjdGFSZUFDV1pNTnlNblhLM0pZeWtKWVVjOTN6SnpUMk9EN0ZLN05iNkF6OGk3SVVuT1lJTzF4cW1TX2d4cHh6MmhLV0o0Q2NWSldLT3pV?oc=5",
-     "source": "www.insideflyer.com",
-     "published": "2026-12-07T17:16:36Z",
-     "tags": [
-      "rental"
-     ]
     }
    ]
   },
@@ -258,6 +258,32 @@
    "id": "enterprise",
    "name": "Enterprise",
    "items": [
+    {
+     "title": "Wintergreen receives grant from Enterprise Mobility Foundation",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbm9hdHczUVFpcHFveWlreFN0NlVUa1FXNFM0UUI1QjluT0VlejZ2clhiWVZDbXNpOU04Y1hCRlQ0YUxjcGstM1lvNmlXQWZmTHhCV04xSXZiQ0N3SlpKQXg4VXJybHZTV2tLMTBwaXZpaEpzTHZTZ2lJaFF3NkdKeTZsSG1wbkxraC1ZaUtFQzIzVUVTUUxyNlZQU0FZN2R4bTA5cnNhRWtSdFpEOUE?oc=5",
+     "source": "The County",
+     "published": "2026-12-17T13:46:54Z",
+     "tags": [
+      "rental"
+     ]
+    },
+    {
+     "title": "TRG Acquires Hasar Mexico Enterprise Mobility And Hardware Solutions Unit",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQelBTU0dIZ3B3S2FLamRTY3YxaF9sSDIyYnRvUGpJcEptMHRfWFBiNWNPWHhNLTNTODBiZzNoZ0h2T0dZSTRFd3o2aXVnSXhwWE9GMl9rN2xjY0FfNmtuWEpnUWliZkhaSzZZdFhDQ2FCa2pjOVRtLVl1dFNsczNVQURWVldVRkMtUDNCbi10QXdhT083ZHlLNA?oc=5",
+     "source": "Pulse 2.0",
+     "published": "2026-12-17T12:37:49Z",
+     "tags": [
+      "deal",
+      "rental"
+     ]
+    },
+    {
+     "title": "Enterprise Rent-A-Car Expansion Plan in Richardson, Texas",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVHlwNU9zNXR0aUxibklNa1Z5TDU0RVZSd0ZadENJQU9zemNuTnd2SG9rRFFyU2ktRHpZZlpzT2hVLUphQ2R0NmZuckJTdU5QQjk1WXNCZUZQbU9HbThnWUNiTUJpdXlfcDEzZlZicG1HU1VVaGhlaGpYSC1SS0VPZUUzYmprb2Y0ZnEtS0xHY2dkSlRnSEVvVEFxOG9nYVk?oc=5",
+     "source": "Hoodline",
+     "published": "2026-12-16T15:39:07Z",
+     "tags": []
+    },
     {
      "title": "Enterprise Rent-A-Car eyes parking lot expansion in Richardson",
      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWVdvS0RwVVVNUjA1ZzRTbnBwV3RVR3k1dDhhMUw2cU5XNWxDc0Q0cElfNVgzTHVsVlM1SEFzVC1PTG9lcnR6SzhFcktrM3REaS1Ed0dPbGo2TUdMbGVsX2cwRTAwdXNVM2JFbVBpNHFqVGRKTHlBZEFLMnRfeVFHS2hCWGFLVjRWWWNKaEZkUGE2dy1ibTU1TjNybWM4MkZUVWxBSEVpSFFZVGoxYUpRdg?oc=5",
@@ -340,36 +366,6 @@
      "source": "Yahoo",
      "published": "2026-12-07T08:00:00Z",
      "tags": [
-      "rental"
-     ]
-    },
-    {
-     "title": "Enterprise Mobility acquires Savoya to expand premium chauffeur services",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRlRpZmtULXJLRnNTOHJ4Nl83YXp4Q0xQSUpvUUR3aFlKa3pJUDI2WlhhLUJhVFVIc2JHVEpHaDdVS2g4SHVnTlBrZDNOS3I5LTZxMUo2NGZUbXZ5Y1JWUU9nN1pobGlDd09VU3c1blN1UEdHOTBRel85SXF5S29INXgyMWVPeVBuS3FrY2VFX1prdnFrTS0tdQ?oc=5",
-     "source": "Travel Daily News International",
-     "published": "2026-12-07T06:53:57Z",
-     "tags": [
-      "deal",
-      "rental"
-     ]
-    },
-    {
-     "title": "Mobility Expansion: Enterprise Mobility acquires executive transportation platform",
-     "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOMElLSHpiNklZS1k2X29VWU1KTzhScGN2dEdrY1F5V3dHMHdGaVlXMnJXbm5ZdFFsQ3BGb0lYSmtFYTM3c05UbWJXMlY0d2ZjdlZXMnNoUzl5VEtDWjZvYm9sNXJDc3RsRFREdnIxd2hxZUVrajk5SEctTy1GRDNiTFByMWRPWERDU21Sd2JuclJScjkzaTJDLTRLazN1dF9jdXRiQjVKdnptNjZUYzNIaEJUcFc3YXhFU3lRelEwc1Fkb0ZBSnFtbm1rTUpaTmthR2NhWlI3VEFTZGwtUW9v?oc=5",
-     "source": "Collision Repair Mag",
-     "published": "2026-12-02T17:06:52Z",
-     "tags": [
-      "deal",
-      "rental"
-     ]
-    },
-    {
-     "title": "Enterprise Mobility buys chauffeur platform Savoya, entering executive travel",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORFV5b0hNZld4STNNTmFYeTJPMnFLdUlmZWJMbmFoUW4zS3lpRjJzTERzOVNVTmxtOHd0M1hhWDI4U2toWmNEV3dDR1FvYV9EWkg5bkF6R1RtR0JtT01BX2lELVF1VUtseWJpMXlrd08zSjFqNEJlY2YzeEs1Q1BFZUJmbVRqT3hhb2JJcG5zSjBxNlRzNmk3YzJDY0g2VVRKdDF4TEVWTGEzT2JFYkVF?oc=5",
-     "source": "Dealroom",
-     "published": "2026-12-01T15:55:54Z",
-     "tags": [
-      "deal",
       "rental"
      ]
     }
