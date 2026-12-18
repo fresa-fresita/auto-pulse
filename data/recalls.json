@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-17T17:57:42Z",
+ "updated": "2026-12-18T17:45:43Z",
  "window_days": 90,
- "campaigns_in_window": 206,
+ "campaigns_in_window": 210,
  "by_make": [
   {
    "make": "Ford",
-   "count": 15
+   "count": 18
   },
   {
    "make": "Altec",
@@ -74,6 +74,64 @@
    "summary": "Motor Coach Industries (MCI) is recalling certain coach buses equipped with Braun wheelchair lifts with model numbers NUVL855RM24, NL500M24, NUSP34S31X48RWO, NULC63S30X51MMC, NUVL855R, and NUVL603C. Please see the complete list o…",
    "units": 3882,
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V818000"
+  },
+  {
+   "id": "26V815000",
+   "date": "2026-12-14",
+   "makes": [
+    "Ford"
+   ],
+   "models": [
+    "F-250 Sd",
+    "F-350 Sd"
+   ],
+   "more_models": 0,
+   "years": [
+    2025,
+    2025
+   ],
+   "component": "Exterior Lighting:Brake Lights",
+   "summary": "Ford Motor Company (Ford) is recalling certain 2025 F-250 SD and F-350 SD vehicles. An electrical circuit failure within the LED center high-mounted brake light may cause the brake light to fail. As such, these vehicles fail to c…",
+   "units": 1772,
+   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V815000"
+  },
+  {
+   "id": "26V814000",
+   "date": "2026-12-14",
+   "makes": [
+    "Ford"
+   ],
+   "models": [
+    "Mustang"
+   ],
+   "more_models": 0,
+   "years": [
+    2018,
+    2023
+   ],
+   "component": "Structure:Interior Panels:Dashboard",
+   "summary": "Ford Motor Company (Ford) is recalling certain 2018-2023 Mustang vehicles. The instrument panel air bag door may fail to tear properly during a front passenger air bag deployment.",
+   "units": 343122,
+   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V814000"
+  },
+  {
+   "id": "26V813000",
+   "date": "2026-12-14",
+   "makes": [
+    "Ford"
+   ],
+   "models": [
+    "Mustang"
+   ],
+   "more_models": 0,
+   "years": [
+    2018,
+    2018
+   ],
+   "component": "Electrical System: Instrument Cluster/Panel",
+   "summary": "Ford Motor Company (Ford) is recalling certain 2018 Mustang vehicles that were previously repaired incorrectly under recall number 17V814. In the event the ignition is turned off and the transmission is not in park, the instrumen…",
+   "units": 1262,
+   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V813000"
   },
   {
    "id": "26V812000",
@@ -593,63 +651,6 @@
    "summary": "Brinkley RV (Brinkley) is recalling certain 2026-2027 Model I trailers. The exterior ladder may not be properly secured to the support backer.",
    "units": 183,
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V787000"
-  },
-  {
-   "id": "26V786000",
-   "date": "2026-11-25",
-   "makes": [
-    "Ic Bus"
-   ],
-   "models": [
-    "Evsb"
-   ],
-   "more_models": 0,
-   "years": [
-    2022,
-    2027
-   ],
-   "component": "Electrical System:Propulsion System: Cables",
-   "summary": "International Motors, LLC (International) is recalling certain 2022-2027 IC Bus EVSB school buses. The high voltage battery cables may loosen, causing a loss of drive power.",
-   "units": 2286,
-   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V786000"
-  },
-  {
-   "id": "26V785000",
-   "date": "2026-11-25",
-   "makes": [
-    "Grand Design"
-   ],
-   "models": [
-    "Momentum"
-   ],
-   "more_models": 0,
-   "years": [
-    2027,
-    2027
-   ],
-   "component": "Electrical System:Wiring",
-   "summary": "Grand Design RV, LLC (Grand Design) is recalling certain 2027 Momentum fifth wheel recreational trailers. The light up logo may have insufficient electrical isolation, causing the logo to become energized.",
-   "units": 19,
-   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V785000"
-  },
-  {
-   "id": "26V784000",
-   "date": "2026-11-25",
-   "makes": [
-    "Zeekr"
-   ],
-   "models": [
-    "Rt (Ojai)"
-   ],
-   "more_models": 0,
-   "years": [
-    2026,
-    2026
-   ],
-   "component": "Exterior Lighting:Brake Lights:Bulbs",
-   "summary": "Zeekr intelligent Technology US, LLC (Zeekr) is recalling certain 2026 RT (Ojai) vehicles. The third brake light may be too bright. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Stan…",
-   "units": 2577,
-   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V784000"
   }
  ]
 }
