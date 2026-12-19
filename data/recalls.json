@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-18T17:45:43Z",
+ "updated": "2026-12-19T17:11:46Z",
  "window_days": 90,
- "campaigns_in_window": 210,
+ "campaigns_in_window": 212,
  "by_make": [
   {
    "make": "Ford",
@@ -24,15 +24,15 @@
    "count": 7
   },
   {
+   "make": "Honda",
+   "count": 6
+  },
+  {
    "make": "Volvo",
    "count": 6
   },
   {
    "make": "Grand Design",
-   "count": 5
-  },
-  {
-   "make": "Honda",
    "count": 5
   },
   {
@@ -53,6 +53,44 @@
   }
  ],
  "recent": [
+  {
+   "id": "26V824000",
+   "date": "2026-12-16",
+   "makes": [
+    "Hexagon Purus"
+   ],
+   "models": [
+    "Hino Le"
+   ],
+   "more_models": 0,
+   "years": [
+    2025,
+    2026
+   ],
+   "component": "Electrical System:Propulsion System:Inverter",
+   "summary": "Hexagon Purus Systems USA LLC (Hexagon Purus) is recalling certain 2025-2026 Hino Le vehicles. An internal inverter fastener may loosen or detach, causing a loss of drive power.",
+   "units": 13,
+   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V824000"
+  },
+  {
+   "id": "26V819000",
+   "date": "2026-12-15",
+   "makes": [
+    "Honda"
+   ],
+   "models": [
+    "Nc750X"
+   ],
+   "more_models": 0,
+   "years": [
+    2024,
+    2026
+   ],
+   "component": "Electrical System:Alternator/Generator/Regulator",
+   "summary": "Honda (American Honda Motor Co.) is recalling certain 2024-2026 NC750X motorcycles. An improperly crimped wiring connector in the alternating current generator (ACG) stator may overheat, causing an electrical short circuit.",
+   "units": 1634,
+   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V819000"
+  },
   {
    "id": "26V818000",
    "date": "2026-12-15",
@@ -227,7 +265,7 @@
     2027,
     2027
    ],
-   "component": "Service Brakes, Hydraulic:Antilock/Traction Control/Electronic Limited Slip:Control Unit/…",
+   "component": "Electronic Stability Control (Esc):Control Module",
    "summary": "BMW of North America, LLC (BMW) is recalling certain 2027 IX3 50 XDrive electric vehicles. An extra spring inside the Integrated Brake System's Electronic Control Unit may cause a short circuit, disabling power-assisted braking,…",
    "units": 4,
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V808000"
@@ -367,7 +405,7 @@
     2024,
     2026
    ],
-   "component": "Service Brakes, Hydraulic:Foundation Components:Disc:Caliper",
+   "component": "Service Brakes, Hydraulic:Critical Fasteners",
    "summary": "Ineos Automotive Americas, LLC (Ineos) is recalling certain 2024-2026 Grenadier, and 2025 Grenadier Quartermaster vehicles. The brake caliper bolts may not have been tightened properly and can loosen and detach.",
    "units": 17,
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V801000"
@@ -613,44 +651,6 @@
    "summary": "Lamborghini (Automobili Lamborghini) is recalling certain 2026 Temerario vehicles. The fuel system may have been improperly reassembled during a previous warranty repair, which can result in a fuel leak.",
    "units": 47,
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V789000"
-  },
-  {
-   "id": "26V788000",
-   "date": "2026-11-25",
-   "makes": [
-    "Grand Design"
-   ],
-   "models": [
-    "Lineage"
-   ],
-   "more_models": 0,
-   "years": [
-    2025,
-    2027
-   ],
-   "component": "Steering:Gear Box:Shaft Pitman",
-   "summary": "Grand Design RV, LLC (Grand Design) is recalling certain 2025-2027 Lineage recreational vehicles. The suspension pitman arm may become loose over time.",
-   "units": 32,
-   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V788000"
-  },
-  {
-   "id": "26V787000",
-   "date": "2026-11-25",
-   "makes": [
-    "Brinkley Rv"
-   ],
-   "models": [
-    "Model I"
-   ],
-   "more_models": 0,
-   "years": [
-    2026,
-    2027
-   ],
-   "component": "Structure:Body:Step/Ladder",
-   "summary": "Brinkley RV (Brinkley) is recalling certain 2026-2027 Model I trailers. The exterior ladder may not be properly secured to the support backer.",
-   "units": 183,
-   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V787000"
   }
  ]
 }

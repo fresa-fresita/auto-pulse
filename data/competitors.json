@@ -1,10 +1,19 @@
 {
- "updated": "2026-12-18T17:45:46Z",
+ "updated": "2026-12-19T17:11:49Z",
  "companies": [
   {
    "id": "turo",
    "name": "Turo",
    "items": [
+    {
+     "title": "Turo bonus scales with Qatar Airways status",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPdVJTRlFsYzFrRkhUZ3lMcEU3bXJ1TXl2VmVUSXlKRFFpMHBFZ2ZmRzB3Ulk3YWNfS0Z4Z0tVZXAyNkxBTlNuSXlfel9FeGZuUl8wQlB3bTRiM2M4eG5LQjR1d0dRU21xQnE5WUIzU3ZGenk5ZWlZMC1Ta2RzdkcxUy1YSVQ?oc=5",
+     "source": "www.insideflyer.com",
+     "published": "2026-12-19T05:11:00Z",
+     "tags": [
+      "rental"
+     ]
+    },
     {
      "title": "Turo Now Lets You Rent A Tesla With Full Self-Driving",
      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1XdFU4TERHeWU5TU8yRG1naVFxQVBQRll3aEs1Vi1iY3VYNGZkN29PTVJsRjlfSS1ZanZQVXBsTUxJT3kwRXJqTHRjUWdKOTZrRHNxSXQxQVlDWU1pUVplYTV5MnlQVjAxcjRqRFd0Z2Z3b2c2?oc=5",
@@ -103,15 +112,6 @@
      "tags": [
       "rental"
      ]
-    },
-    {
-     "title": "Turo’s Black Friday Deal: $50 Off Your Holiday Road Trip",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOOG5jRXlQRURkcHhYUjZkLTJnbmVlanAyWnFXaEZpNEVwcC1OcUtPQm14RHZvWlM4aVBFUm5vbFlUR01XNTJVN0o0VzBscXNEUVpDU3BWejFJV0swa09wWWRSV3BpT3RqYUltanlTQ09BQzNmRTJ4ZHkwTTFHYlpyRFVYQTlYRm5fNExN?oc=5",
-     "source": "The Drive",
-     "published": "2026-11-25T08:00:00Z",
-     "tags": [
-      "rental"
-     ]
     }
    ]
   },
@@ -143,6 +143,33 @@
    "id": "hertz",
    "name": "Hertz",
    "items": [
+    {
+     "title": "Hertz Upholds Disputed AI Damage Charges in Senate Inquiry",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5qR2hDUlptSWtEVnF1b0lwT3BGN2NRZUhSNTY2QzJtM0pRTmtlOEJEZFMwdUJ1WmN2UUxJNE9TUGVhazB0bEFfSzVULVhIVkk4NjU4TnJvNjdPUHJpOWRaWl9JVklfa0I3?oc=5",
+     "source": "Limapagi",
+     "published": "2026-12-19T13:39:50Z",
+     "tags": [
+      "rental"
+     ]
+    },
+    {
+     "title": "Blumenthal Presses Hertz Over AI Rental Damage Charges",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBVUW8wbTY1NEpaZl94ZkJQaklRODBHU01qSGtNWmZUemZ6R0MzdmN4cVp1ZjVqcURDOHpnZmE5M0hLSHNvd00wdU1DMkYxbmtvaGlPSTlhQzdmLXR2d3ljQ0VJc21YSk1Gd3c?oc=5",
+     "source": "Peradaban.id",
+     "published": "2026-12-19T13:12:49Z",
+     "tags": [
+      "rental"
+     ]
+    },
+    {
+     "title": "A $400 tire blemish? Hertz's AI scanners face scrutiny",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRzh3ZGE4TlZjS2pjeURqWlRkN3ZpalJWaFptdTlHcTQyLUhUNnZOa2I3eThkeUxranlYN0E1aE9mcEh4bW1nc05MOUhjRk5qWl9QTEpqRWtPQ3BRcEZFMHZYcGU4eTl1RTdDMi15X0kyQ0M1bjdyZHh0WE13TzhzMW02UlNKeGU5dmJBazB3VG05dGdIQnZ2MU9id292QzkyWEhlUklEcw?oc=5",
+     "source": "USA Today",
+     "published": "2026-12-19T10:05:00Z",
+     "tags": [
+      "rental"
+     ]
+    },
     {
      "title": "Man Gets Flat In Hertz Rental. Then He Tries To Get It Fixed At Discount Tire: ‘Do Better’",
      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE90SF9HZTBNeEhwYWJSSWlUdEt4YnJ3Z3ZfelJYVGZkdTB4WlpyUTFjT2V2dEx4dlIwaDBkNXhLNkIxQWNqQWYzRnprN1NtdzlWUkVJdkdnbkNHb0ZyRTJEcnBZUnZQWTVkZjhqMFVOR3Z3Y2pUVXc?oc=5",
@@ -181,19 +208,19 @@
      ]
     },
     {
-     "title": "Amex Platinum adds Sixt to Avis, Hertz car hire perks",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5wYkRuN2hHNG05MU8xQmpIc2poMnNyV3l2MVhXV3pxX0NPSkc0ckQyeFJ4RV9uakpReWdSNzZxZHh2M3NrZDkxb29sclYyNzdLRXBHaGNFdjk3YmI1amo0dlVhS2tSSjFaV3dhZTcwNA?oc=5",
-     "source": "Executive Traveller",
-     "published": "2026-12-16T15:15:01Z",
+     "title": "Bilt Revamps Travel Experience with Lufthansa 1:1 Transfers and Hertz, SIXT Booking",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYll1T0I3MDc2V3ZTMHltbm5BVmZPbzRnS2dCdi1TRkNya3I0X28zdk85ejNyOHRtbDFGb01KN3BTZFNjbXp4RS0ybHB2dHlHaVRWdkVUREVwLU5oSTk3VURZaGhreDUyYjRYeHhpZy1lRTNBNGdZWTFWbE93N2UtZ2hNX2pzc3NPMUptTXRybTNZSVJDeGJ2dDNYQVFqV29NMlEyQV8zbXNwWFp0MFdkZ3pFZw?oc=5",
+     "source": "FF News",
+     "published": "2026-12-15T16:44:54Z",
      "tags": [
       "rental"
      ]
     },
     {
-     "title": "Bilt Revamps Travel Experience with Lufthansa 1:1 Transfers and Hertz, SIXT Booking",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYll1T0I3MDc2V3ZTMHltbm5BVmZPbzRnS2dCdi1TRkNya3I0X28zdk85ejNyOHRtbDFGb01KN3BTZFNjbXp4RS0ybHB2dHlHaVRWdkVUREVwLU5oSTk3VURZaGhreDUyYjRYeHhpZy1lRTNBNGdZWTFWbE93N2UtZ2hNX2pzc3NPMUptTXRybTNZSVJDeGJ2dDNYQVFqV29NMlEyQV8zbXNwWFp0MFdkZ3pFZw?oc=5",
-     "source": "FF News",
-     "published": "2026-12-15T16:44:54Z",
+     "title": "Amex Platinum adds Sixt to Avis, Hertz car hire perks",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5wYkRuN2hHNG05MU8xQmpIc2poMnNyV3l2MVhXV3pxX0NPSkc0ckQyeFJ4RV9uakpReWdSNzZxZHh2M3NrZDkxb29sclYyNzdLRXBHaGNFdjk3YmI1amo0dlVhS2tSSjFaV3dhZTcwNA?oc=5",
+     "source": "Executive Traveller",
+     "published": "2026-12-15T01:33:40Z",
      "tags": [
       "rental"
      ]
@@ -224,33 +251,6 @@
      "tags": [
       "rental"
      ]
-    },
-    {
-     "title": "Senator Blumenthal questions Hertz's use of AI scanners to inspect rental cars",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVmpjTlBYdWtKMkNTaU1ZWEJuS2tIZ19NbDc2TXhnRHVtRzhPRTgwV0xRd1NOMmFYU2hrUU1TMVFNSThkbEJmT0RSQzdsM3c5ckJWNC0ycXpldFFOUWVEMGEzQU1Cc3BOS0tqR0NScnRUZFVJclE0ZkJOM3R0eERDVGJwQWNsTmVyci1ZZVhuOUNHdDJGb2syWUFqTHFDNXpmRllJNlpsUTRpbU5oM1M0d1p1UGhaQ0U?oc=5",
-     "source": "Reuters",
-     "published": "2026-12-10T21:03:34Z",
-     "tags": [
-      "rental"
-     ]
-    },
-    {
-     "title": "Hertz keeping customers in the dark on its use of AI to scan vehicles for damage, lawmaker says",
-     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOdjFiQndRMDZYTzVhb0EwSVFOVXFFUjE0aW10LVB4dm85NlVxaUVtcDFncHZIalg2OWtfSjBSa0lpXzJvRUl2bW1jN191WnZNbG1BY0c4TFM5SzBaUHlDQ1VFSmE1ZzBuSWlnOHBodXI1NVNZR1BIUnZlX3RKRmFZR2M3UQ?oc=5",
-     "source": "CBS News",
-     "published": "2026-12-10T08:00:00Z",
-     "tags": [
-      "rental"
-     ]
-    },
-    {
-     "title": "Hertz Finds December Holiday Travelers Are Embracing Flexibility as Disruptions and Costs Remain Top of Mind",
-     "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNTTY5ek1ILVRHUzdOWURpa1h4ak5qbzBnRm1HWmxfZWVvQ01WdXFfMmlodXdncm9vZDMzeEZnYVd4ZVhLencwbWgzYlI2SUpGekx6S2RCbUFGWmlzc3Naa2hpMkRoc01ROU9DWFptY2RwSEExaWFQOWI0OGhjWGd3WFd1bHlSY2VyUW54REZnMnB1MTcwR2hESDRjamF2MENuMWtOWVN2UjVwSjNYNXYwU1BTaU5MaXlCY0xCOGxySjV4MG5QZWgxYVNkTzhsWFlFR3ZGZGRlbDlWcEdidklUdHBMUkxHdl9mZWFkWnFHR2NwUWdCblJybg?oc=5",
-     "source": "Business Wire",
-     "published": "2026-12-09T13:30:00Z",
-     "tags": [
-      "rental"
-     ]
     }
    ]
   },
@@ -258,6 +258,13 @@
    "id": "enterprise",
    "name": "Enterprise",
    "items": [
+    {
+     "title": "Enterprise Rent-A-Car Invitational",
+     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1yLWFkZk0weGgtbEdMR0NHY3VuclQzWGNRNS1nRUVacDQyeXo5SEZEeFRyZ0ZpWkl6dlc2QXUzVkdBWVo1YjFfX25weUU?oc=5",
+     "source": "PBR | Professional Bull Riders",
+     "published": "2026-12-18T04:57:51Z",
+     "tags": []
+    },
     {
      "title": "Enterprise Mobility joins the Spreading the Love: Joy of Sharing Toy Drive",
      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQa1VFaDFFbU13S1lwdGV6bGMtQ0ZpbTZucVVmdDZsM1B5dzZQMDlPdmQ0bk5kR05uTFlxczY0LTI3NXJQckdxX2pGZnV2VVBlMTRmUC1SckxCXzFzY08tbHd0LWtzMlYwQzI0SDZMc0ZUTzF4WU1Vc0Y0YWNwRTZUSUlrMFdmYTNRalVlM0VudXVKeTd6cXN6U1RlOVBQeWVFMVp6OTZpM1FMRmllb2xSa1gtbTg2azlk?oc=5",
@@ -334,7 +341,7 @@
      "title": "Gemspring Capital-Backed TRG Acquires Hasar Mexico’s Enterprise Mobility and Hardware Solutions Unit",
      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOaFA5dUc3VXh0ZzJhS0N1R2FCMEJ1cUtIMGVnTUhpV2Y0SE9JMFZ0VXVLaUdBN2piZUdpbVVkcEVPcWI0X3VWMjdTTzJjUUZ5M2h0NmF1VkotWi1jc2xUS2pOS18zdG1oemV5OFZHOUhidVNGdTd5aEpzODhEYjN1OEpkWkZTUXdJNEUxbVFub3dXQWNoUUtsSTNBZ25wMXFEMGhyN2JvTnRSekYxb0ZDNndTR0tPekc4SnJaam1Zd2pSSFBBY0Y2ZTdhWU5taG03aHdlbg?oc=5",
      "source": "citybiz",
-     "published": "2026-12-10T14:43:35Z",
+     "published": "2026-12-10T08:00:00Z",
      "tags": [
       "deal",
       "rental"
@@ -344,7 +351,7 @@
      "title": "Gemspring Capital's TRG buys Hasar Mexico's enterprise mobility and hardware unit",
      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdGkwT1Jtb2drOVpwUnl6NjJNVHBHOHNueHU2Zi01QlcxMkNGRUpvM1RhNGt3V0R0b1pScHo3TENNZWw1LVZJdXpzTHdreUM3RG9ObGVVaWc3MkNnOW8wWHpsQzdSUF9fZVpsU3NFS25MdEZNbkYydUxPTm5HZkRyLTNsbmFLRHVPYktZRzEtcDljWE1QUHBsNm9ZTlVPQy1QYTd3NGRpT21qZ0s1RVNfdkt5U1VtUGNjSWp6UlJicWk?oc=5",
      "source": "PEI Private Equity",
-     "published": "2026-12-10T14:12:20Z",
+     "published": "2026-12-10T08:00:00Z",
      "tags": [
       "deal",
       "rental"
@@ -357,15 +364,6 @@
      "published": "2026-12-08T21:14:43Z",
      "tags": [
       "deal",
-      "rental"
-     ]
-    },
-    {
-     "title": "BVRLA names Enterprise Mobility boss Ryan Johnson as next chair",
-     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOOWVxUVBWV29tbWlGblU5TWxuaWtJNWlkdmNMRWI4UXRaTHd3dWtSemJkd1BpTnhsb09oY0M3cHFid1NVeUNuTzh2SnYwWGFQMVJXMDRsMVZlYnQ1VllHWnNGdEdXdjVINWtOd1pKOWJDVzdHY0ZsTXA1WU03eEw4VEI5ZmFlTUNsRGQ0RHBKWUtESkk?oc=5",
-     "source": "Fleet World",
-     "published": "2026-12-07T10:04:17Z",
-     "tags": [
       "rental"
      ]
     }
@@ -382,8 +380,8 @@
    "items": [
     {
      "title": "SIXT ONE Members Can Now Earn Points Through SIXT+ Vehicle Subscriptions",
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMU8zVlZxN0dybllmVjBObW9vdVc5Q3Z3TVhTSHpOUjB0UFlkY2JjU19QSmFOLTVzbHBERUxlQ3dWVXhaMUFpMW5fZWo4YjVvR0llWTlZRmZ1aXhVVE4yVnpmVlpDMkZTczN0NnBWb29sTVhIV3JLdXA0SmxnbnlwOHRhaktreUpZZE5DZWdHak9xX0E2?oc=5",
-     "source": "Yahoo Finance",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPSEZvWmk3T2JaU05sSHVpNmM2SXB1MGY3S0l0Q0ZHeTdDbzZVWjR5cDktVnZvc1UtMndPU2w2ZnBoaW5Bdmw5cWV3b0JGaTdPRHBzVXQ0Ykp4TzNFU2FFblROWENsUlYzM3VhemxhWjRaRjRpM0ZSNi1QSFJfRlk5cTMzOTh2VDd5R2tFZFNmNVJMRDZzdlJPRmRSd3g3Q1drVUpUOHNzLUdsV21oRzBGRjFkWEN1TWFWT3BMVTRtY3lrSlR6THM4?oc=5",
+     "source": "Business Wire",
      "published": "2026-12-17T20:00:00Z",
      "tags": [
       "rental"

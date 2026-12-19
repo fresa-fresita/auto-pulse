@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T17:45:40Z",
+ "updated": "2026-12-19T17:11:42Z",
  "sources": [
   {
    "name": "CBT News",
@@ -23,6 +23,107 @@
   }
  ],
  "items": [
+  {
+   "title": "Oxa NexSys physical AI becomes first to receive TÜV SÜD safety certification",
+   "link": "https://electrek.co/2026/12/19/oxa-nexsys-physical-ai-becomes-first-to-receive-tuv-sud-safety-certification/",
+   "source": "Electrek",
+   "published": "2026-12-19T17:10:19Z",
+   "tags": []
+  },
+  {
+   "title": "I turned a shipping container into an off-grid solar-powered shed. Here’s how easy it was",
+   "link": "https://electrek.co/2026/12/19/i-turned-a-shipping-container-into-an-off-grid-solar-powered-shed-heres-how-easy-it-was/",
+   "source": "Electrek",
+   "published": "2026-12-19T14:40:00Z",
+   "tags": []
+  },
+  {
+   "title": "Weekly roundup: Edmunds sees 16M new sales in 2027, Dealer sentiment drops, NIADA warns of more FTC enforcement",
+   "link": "https://www.cbtnews.com/weekly-roundup-edmunds-sees-16m-new-sales-in-2027-dealer-sentiment-drops-niada-warns-of-more-ftc-enforcement/",
+   "source": "CBT News",
+   "published": "2026-12-19T10:01:07Z",
+   "tags": []
+  },
+  {
+   "title": "EVs could cost $2,900 less than gas cars – without tax credits",
+   "link": "https://electrek.co/2026/12/18/evs-could-cost-2900-less-than-gas-cars-without-tax-credits/",
+   "source": "Electrek",
+   "published": "2026-12-18T22:56:40Z",
+   "tags": [
+    "ev"
+   ]
+  },
+  {
+   "title": "Santa gets a new Benz, big trucks get funded, and HD charging with Greenlane",
+   "link": "https://electrek.co/2026/12/18/santa-gets-a-new-benz-big-trucks-get-funded-and-hd-charging-with-greenlane/",
+   "source": "Electrek",
+   "published": "2026-12-18T22:37:35Z",
+   "tags": [
+    "ev"
+   ]
+  },
+  {
+   "title": "BMW drops another gas car as its Neue Klasse EVs roll out",
+   "link": "https://electrek.co/2026/12/18/bmw-drops-another-gas-car-neue-klasse-evs-roll-out/",
+   "source": "Electrek",
+   "published": "2026-12-18T21:41:20Z",
+   "tags": [
+    "ev"
+   ]
+  },
+  {
+   "title": "Connecticut just turned its lampposts into EV chargers",
+   "link": "https://electrek.co/2026/12/18/connecticut-just-turned-its-lampposts-into-ev-chargers/",
+   "source": "Electrek",
+   "published": "2026-12-18T21:34:49Z",
+   "tags": [
+    "ev"
+   ]
+  },
+  {
+   "title": "Podcast: Tesla’s strange week, Rivian expands R2, EV tax credit making comeback, and more",
+   "link": "https://electrek.co/2026/12/18/podcast-teslas-strange-week-rivian-expands-r2-ev-tax-credit-making-comeback-and-more/",
+   "source": "Electrek",
+   "published": "2026-12-18T20:45:07Z",
+   "tags": [
+    "ev"
+   ]
+  },
+  {
+   "title": "Hitting a record sales month without working weekends",
+   "link": "https://www.cbtnews.com/reaching-record-sales-without-working-weekends/",
+   "source": "CBT News",
+   "published": "2026-12-18T20:22:30Z",
+   "tags": []
+  },
+  {
+   "title": "Training technicians for the future with a proven, mapped-out path",
+   "link": "https://www.cbtnews.com/train-technicians/",
+   "source": "CBT News",
+   "published": "2026-12-18T20:19:02Z",
+   "tags": []
+  },
+  {
+   "title": "Rivian says R2 is coming to Canada in mid-2027, still without a price",
+   "link": "https://electrek.co/2026/12/18/rivian-r2-canada-mid-2027-price-tariff/",
+   "source": "Electrek",
+   "published": "2026-12-18T19:28:59Z",
+   "tags": []
+  },
+  {
+   "title": "Velotric Summit 2 smart e-bike at $1,999 low, EGO 2026 21-inch cordless snow blower kit new $650 low, Mammotion robot, more",
+   "link": "https://electrek.co/2026/12/18/velotric-summit-2-smart-e-bike/",
+   "source": "Electrek",
+   "published": "2026-12-18T19:00:00Z",
+   "tags": []
+  },
+  {
+   "title": "Subaru’s next electric SUV looks ready to get dirty",
+   "link": "https://electrek.co/2026/12/18/subarus-next-electric-suv-looks-ready-to-get-dirty/",
+   "source": "Electrek",
+   "published": "2026-12-18T18:42:19Z",
+   "tags": []
+  },
   {
    "title": "Hyundai’s new Santa Fe Hybrid paves the way for something even more electric",
    "link": "https://electrek.co/2026/12/18/hyundais-new-santa-fe-hybrid-more-electric/",
@@ -144,14 +245,44 @@
    "title": "Geely takes control of Volvo’s Ghent plant in €343m deal",
    "link": "https://www.automotiveworld.com/news/geely-takes-control-of-volvos-ghent-plant-in-e343m-deal/",
    "source": "Automotive World",
-   "published": "2026-12-18T06:45:17Z",
+   "published": "2026-12-18T07:00:17Z",
    "tags": []
   },
   {
    "title": "MAN2030+ collective agreement brings €1bn to German plants",
-   "link": "https://www.automotiveworld.com/news/man2030-collective-agreement-brings-e1bn-to-german-plants/",
+   "link": "https://www.automotiveworld.com/topics/commercial-vehicle/man2030-collective-agreement-brings-e1bn-to-german-plants/",
    "source": "Automotive World",
-   "published": "2026-12-18T06:40:22Z",
+   "published": "2026-12-18T06:55:22Z",
+   "tags": []
+  },
+  {
+   "title": "Dongfeng Yipai to launch Doubao-powered AI sedan in 2027",
+   "link": "https://www.automotiveworld.com/news/dongfeng-yipai-to-launch-doubao-powered-ai-sedan-in-2027/",
+   "source": "Automotive World",
+   "published": "2026-12-18T06:50:08Z",
+   "tags": [
+    "launch"
+   ]
+  },
+  {
+   "title": "WeRide begins series production of right-hand robotaxi",
+   "link": "https://www.automotiveworld.com/news/weride-begins-series-production-of-right-hand-robotaxi/",
+   "source": "Automotive World",
+   "published": "2026-12-18T06:45:15Z",
+   "tags": []
+  },
+  {
+   "title": "Porsche agrees sale of Cetitec software business to TMC",
+   "link": "https://www.automotiveworld.com/news/porsche-agrees-sale-of-cetitec-software-business-to-tmc/",
+   "source": "Automotive World",
+   "published": "2026-12-18T06:40:19Z",
+   "tags": []
+  },
+  {
+   "title": "ZF Road Noise Control uses chassis sensor to quiet cabins",
+   "link": "https://www.automotiveworld.com/news/zf-road-noise-control-uses-chassis-sensor-to-quiet-cabins/",
+   "source": "Automotive World",
+   "published": "2026-12-18T06:35:00Z",
    "tags": []
   },
   {
@@ -204,10 +335,38 @@
    "tags": []
   },
   {
+   "title": "Citroën ë-C3 Urban Range wins Automobile Awards prize",
+   "link": "https://www.automotiveworld.com/topics/e-mobility/citroen-e-c3-urban-range-wins-automobile-awards-prize/",
+   "source": "Automotive World",
+   "published": "2026-12-18T05:50:56Z",
+   "tags": []
+  },
+  {
    "title": "Valeo wins fifth Equipment of the Year for adaptive lights",
    "link": "https://www.automotiveworld.com/news/valeo-wins-fifth-equipment-of-the-year-for-adaptive-lights/",
    "source": "Automotive World",
    "published": "2026-12-18T05:45:42Z",
+   "tags": []
+  },
+  {
+   "title": "Hyundai Motor reshapes leadership across four regions",
+   "link": "https://www.automotiveworld.com/news/hyundai-motor-reshapes-leadership-across-four-regions/",
+   "source": "Automotive World",
+   "published": "2026-12-18T05:40:23Z",
+   "tags": []
+  },
+  {
+   "title": "GM adds Red E fast chargers to its Energy Pass service",
+   "link": "https://www.automotiveworld.com/news/gm-adds-red-e-fast-chargers-to-its-energy-pass-service/",
+   "source": "Automotive World",
+   "published": "2026-12-18T05:15:28Z",
+   "tags": []
+  },
+  {
+   "title": "VinFast adds service partners in 15 countries at summit",
+   "link": "https://www.automotiveworld.com/news/vinfast-adds-service-partners-in-15-countries-at-summit/",
+   "source": "Automotive World",
+   "published": "2026-12-18T05:10:27Z",
    "tags": []
   },
   {
@@ -300,7 +459,7 @@
    "tags": []
   },
   {
-   "title": "Congress passes bill that will make cars more expensive, kill US auto industry",
+   "title": "Congress passes bill that will make cars more costly, hasten US auto’s demise",
    "link": "https://electrek.co/2026/12/17/house-passes-bill-to-make-cars-more-expensive-hasten-us-autos-demise/",
    "source": "Electrek",
    "published": "2026-12-17T17:57:00Z",
@@ -987,169 +1146,6 @@
    "source": "Electrek",
    "published": "2026-12-15T15:10:36Z",
    "tags": []
-  },
-  {
-   "title": "NIADA flags FTC enforcement risks, Stellantis pauses production, Overlooked F&I opportunities",
-   "link": "https://www.cbtnews.com/cbt-automotive-newscast-december-15-2026/",
-   "source": "CBT News",
-   "published": "2026-12-15T14:00:48Z",
-   "tags": []
-  },
-  {
-   "title": "CATL adds Changan to its growing battery swap alliance",
-   "link": "https://www.automotiveworld.com/news/catl-adds-changan-to-its-growing-battery-swap-alliance/",
-   "source": "Automotive World",
-   "published": "2026-12-15T13:56:39Z",
-   "tags": [
-    "ev"
-   ]
-  },
-  {
-   "title": "EU member states approve Tesla’s FSD in Europe",
-   "link": "https://www.automotiveworld.com/news/eu-member-states-approve-teslas-fsd-in-europe/",
-   "source": "Automotive World",
-   "published": "2026-12-15T13:15:05Z",
-   "tags": []
-  },
-  {
-   "title": "Bosch just launched a super powerful e-bike charger for seriously fast top-ups",
-   "link": "https://electrek.co/2026/12/15/bosch-just-launched-a-super-powerful-e-bike-charger-for-seriously-fast-top-ups/",
-   "source": "Electrek",
-   "published": "2026-12-15T13:13:21Z",
-   "tags": [
-    "launch"
-   ]
-  },
-  {
-   "title": "Buick Electra is going global – but will this Chinese-built EV come to the US?",
-   "link": "https://electrek.co/2026/12/15/buick-electra-is-going-global-but-will-this-chinese-built-ev-come-to-the-us/",
-   "source": "Electrek",
-   "published": "2026-12-15T12:46:18Z",
-   "tags": [
-    "ev"
-   ]
-  },
-  {
-   "title": "Tesla wins EU-wide approval vote for Assisted Driving, formerly ‘FSD’",
-   "link": "https://electrek.co/2026/12/15/tesla-assisted-driving-fsd-eu-approval-vote/",
-   "source": "Electrek",
-   "published": "2026-12-15T12:42:18Z",
-   "tags": []
-  },
-  {
-   "title": "Tesla hit with Canada-wide class action over HW3 self-driving promise",
-   "link": "https://electrek.co/2026/12/15/tesla-hw3-canada-class-action-fsd-quebec/",
-   "source": "Electrek",
-   "published": "2026-12-15T12:36:36Z",
-   "tags": [
-    "legal"
-   ]
-  },
-  {
-   "title": "UK nears tariffs on Chinese EVs in Made in Europe bid",
-   "link": "https://www.automotiveworld.com/news/uk-nears-tariffs-on-chinese-evs-in-made-in-europe-bid/",
-   "source": "Automotive World",
-   "published": "2026-12-15T12:21:59Z",
-   "tags": [
-    "ev"
-   ]
-  },
-  {
-   "title": "NIADA warns dealers FTC enforcement could bring fines and restitution",
-   "link": "https://www.cbtnews.com/niada-warns-dealers-ftc-enforcement/",
-   "source": "CBT News",
-   "published": "2026-12-15T12:12:28Z",
-   "tags": []
-  },
-  {
-   "title": "Stellantis to halt production at 9 plants to clear crowded dealer lots",
-   "link": "https://www.cbtnews.com/stellantis-halts-production/",
-   "source": "CBT News",
-   "published": "2026-12-15T11:41:26Z",
-   "tags": []
-  },
-  {
-   "title": "GM shakes up its top leadership team ahead of 2027",
-   "link": "https://www.cbtnews.com/gm-shakes-up-leadership/",
-   "source": "CBT News",
-   "published": "2026-12-15T11:19:37Z",
-   "tags": []
-  },
-  {
-   "title": "Stellantis cuts North American output to tackle stock glut",
-   "link": "https://www.automotiveworld.com/analysis/stellantis-cuts-north-american-output-to-tackle-stock-glut/",
-   "source": "Automotive World",
-   "published": "2026-12-15T10:59:47Z",
-   "tags": []
-  },
-  {
-   "title": "Mazda recalls more than 142,000 U.S. vehicles over Takata airbag risk",
-   "link": "https://www.cbtnews.com/mazda-recalls-142000-takata-airbag/",
-   "source": "CBT News",
-   "published": "2026-12-15T10:51:55Z",
-   "tags": [
-    "recall"
-   ]
-  },
-  {
-   "title": "Are dealers overlooking one of the most profitable F&I products?",
-   "link": "https://www.cbtnews.com/fi-product/",
-   "source": "CBT News",
-   "published": "2026-12-15T10:04:29Z",
-   "tags": []
-  },
-  {
-   "title": "Your deal jacket may be digital. That doesn’t mean your process is",
-   "link": "https://www.cbtnews.com/your-deal-jacket-may-be-digital/",
-   "source": "CBT News",
-   "published": "2026-12-15T09:59:15Z",
-   "tags": []
-  },
-  {
-   "title": "Renault and Geely extend sales tie-up to Argentina, Korea",
-   "link": "https://www.automotiveworld.com/news/renault-and-geely-extend-sales-tie-up-to-argentina-korea/",
-   "source": "Automotive World",
-   "published": "2026-12-15T09:46:35Z",
-   "tags": []
-  },
-  {
-   "title": "China car ban bill threatens BYD’s California bus plant",
-   "link": "https://www.automotiveworld.com/news/china-car-ban-bill-threatens-byds-california-bus-plant/",
-   "source": "Automotive World",
-   "published": "2026-12-15T08:55:40Z",
-   "tags": []
-  },
-  {
-   "title": "India and US agree interim trade deal covering auto parts",
-   "link": "https://www.automotiveworld.com/news/india-and-us-agree-interim-trade-deal-covering-auto-parts/",
-   "source": "Automotive World",
-   "published": "2026-12-15T08:00:25Z",
-   "tags": []
-  },
-  {
-   "title": "Hyundai Tucson production begins at Czech Nošovice plant",
-   "link": "https://www.automotiveworld.com/news/hyundai-tucson-production-begins-at-czech-nosovice-plant/",
-   "source": "Automotive World",
-   "published": "2026-12-15T07:10:44Z",
-   "tags": []
-  },
-  {
-   "title": "Volvo and Scania e-trucks test megawatt charging in Sweden",
-   "link": "https://www.automotiveworld.com/news/volvo-and-scania-e-trucks-test-megawatt-charging-in-sweden/",
-   "source": "Automotive World",
-   "published": "2026-12-15T07:10:39Z",
-   "tags": [
-    "ev"
-   ]
-  },
-  {
-   "title": "Qualcomm completes aiMotive acquisition from Stellantis",
-   "link": "https://www.automotiveworld.com/news/qualcomm-completes-aimotive-acquisition-from-stellantis/",
-   "source": "Automotive World",
-   "published": "2026-12-15T07:05:35Z",
-   "tags": [
-    "deal"
-   ]
   }
  ]
 }
