@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-19T17:11:46Z",
+ "updated": "2026-12-20T17:25:09Z",
  "window_days": 90,
- "campaigns_in_window": 212,
+ "campaigns_in_window": 211,
  "by_make": [
   {
    "make": "Ford",
@@ -186,7 +186,7 @@
     2026,
     2026
    ],
-   "component": "Structure:Body:Bumpers",
+   "component": "Forward Collision Avoidance: Sensing System: Radar",
    "summary": "Altec Industries, Inc. (Altec) is recalling certain 2026 Digger Derrick and Aerial Device vehicles built with a Bendix radar system. Altec installed aftermarket bumpers with a protective guard on certain chassis equipped with Ben…",
    "units": 38,
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V812000"
@@ -524,7 +524,7 @@
     2025,
     2027
    ],
-   "component": "Electrical System:Software",
+   "component": "Electrical System:Wiring:Fuses And Circuit Breakers",
    "summary": "REV Recreation Group (REV) is recalling certain 2025-2027 Holiday Rambler Incline and Fleetwood Altitude recreational vehicles. A software error may decrease the circuit protection on the interior lights.",
    "units": 250,
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V795000"
@@ -547,7 +547,7 @@
     2024,
     2026
    ],
-   "component": "Equipment:Emergency:Fire Supression:Hoses/Piping/Fittings/Valves",
+   "component": "Equipment:Mechanical:Carrier/Rack",
    "summary": "Kovatch Mobile Equipment Corp. (KME) is recalling certain 2025 Spartan Fire FC-94, KME Predator, 2024-2025 Panther, and 2024-2026 Severe Service emergency vehicles. The rear cover may bypass the track latch and physical stop and…",
    "units": 16,
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V794000"

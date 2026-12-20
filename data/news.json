@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T17:11:42Z",
+ "updated": "2026-12-20T17:25:06Z",
  "sources": [
   {
    "name": "CBT News",
@@ -23,6 +23,43 @@
   }
  ],
  "items": [
+  {
+   "title": "Rumor: Peugeot plans to make its 805 hp reborn rally racer a reality",
+   "link": "https://electrek.co/2026/12/20/rumor-peugeot-plans-to-make-its-805-hp-reborn-rally-racer-a-reality/",
+   "source": "Electrek",
+   "published": "2026-12-20T14:04:23Z",
+   "tags": []
+  },
+  {
+   "title": "Million pound monster: Cat’s new 2,682 hp mining machine can move mountains",
+   "link": "https://electrek.co/2026/12/20/million-pound-monster-cats-new-2682-hp-mining-machine-can-move-mountains/",
+   "source": "Electrek",
+   "published": "2026-12-20T12:59:06Z",
+   "tags": []
+  },
+  {
+   "title": "France’s new 100-mph electric sleeper trains don’t quit when the cables end",
+   "link": "https://electrek.co/2026/12/19/frances-new-100-mph-electric-sleeper-trains-dont-quit-when-the-cables-end/",
+   "source": "Electrek",
+   "published": "2026-12-20T04:52:19Z",
+   "tags": []
+  },
+  {
+   "title": "Volvo Cars offloads factories in Chengdu and Ghent in struggle for survival",
+   "link": "https://electrek.co/2026/12/19/volvo-cars-offloads-factories-in-chengdu-and-ghent-in-struggle-for-survival/",
+   "source": "Electrek",
+   "published": "2026-12-20T03:47:11Z",
+   "tags": []
+  },
+  {
+   "title": "Cincinnati, Ohio deploys its first ever battery electric transit bus",
+   "link": "https://electrek.co/2026/12/19/cincinnati-ohio-deploys-its-first-ever-battery-electric-transit-bus/",
+   "source": "Electrek",
+   "published": "2026-12-19T18:28:08Z",
+   "tags": [
+    "ev"
+   ]
+  },
   {
    "title": "Oxa NexSys physical AI becomes first to receive TÜV SÜD safety certification",
    "link": "https://electrek.co/2026/12/19/oxa-nexsys-physical-ai-becomes-first-to-receive-tuv-sud-safety-certification/",
@@ -1108,43 +1145,6 @@
    "link": "https://electrek.co/2026/12/15/anker-solix-christmas-sale-5kwh-s5000-power-station-segway-muxi-muxi-pro-e-bike-more/",
    "source": "Electrek",
    "published": "2026-12-15T19:00:00Z",
-   "tags": []
-  },
-  {
-   "title": "BYD’s electric GT nearly outsold luxury rivals’ 2026 sales targets in one day",
-   "link": "https://electrek.co/2026/12/15/byds-electric-gt-nearly-outsold-luxury-rivals-2026-sales-targets-in-one-day/",
-   "source": "Electrek",
-   "published": "2026-12-15T17:28:30Z",
-   "tags": []
-  },
-  {
-   "title": "Scott Zuckerman acquires Bidleman Chevrolet GMC in Albion, New York",
-   "link": "https://www.cbtnews.com/scott-zuckerman-acquires-bidleman-chevrolet-gmc-in-albion-new-york/",
-   "source": "CBT News",
-   "published": "2026-12-15T15:55:05Z",
-   "tags": [
-    "deal"
-   ]
-  },
-  {
-   "title": "Does your teenager want an e-moto? Get them this cool (and safer) e-bike instead",
-   "link": "https://electrek.co/2026/12/15/does-your-teenager-want-an-e-moto-get-them-this-cool-and-safer-e-bike-instead/",
-   "source": "Electrek",
-   "published": "2026-12-15T15:30:00Z",
-   "tags": []
-  },
-  {
-   "title": "Kia is using the EV3 to test some clever ideas for future electric cars",
-   "link": "https://electrek.co/2026/12/15/kia-using-ev3-to-test-clever-ideas-for-future-evs/",
-   "source": "Electrek",
-   "published": "2026-12-15T15:13:12Z",
-   "tags": []
-  },
-  {
-   "title": "Tesla says Autopilot/FSD was engaged in crash that killed a 12-year-old",
-   "link": "https://electrek.co/2026/12/15/tesla-autopilot-fsd-crash-killed-12-year-old-de-leon-springs/",
-   "source": "Electrek",
-   "published": "2026-12-15T15:10:36Z",
    "tags": []
   }
  ]
