@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T21:10:28Z",
+ "updated": "2026-12-22T19:28:27Z",
  "companies": [
   {
    "id": "turo",
@@ -36,7 +36,7 @@
      "title": "How to make money renting vehicles on Turo, from an 'All-Star Host' with a 14-car fleet",
      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdzRYU3VhS1VPV0d0SUd5cldlU0xDWXJpNGRVblowRll0UWxtdWhXaTdvSFFGdGJZeXNPYVdkSzZVS2pPVXN0OXJ0RlNidzVKb0lfSW5OSUFHdXRKeXFEeDdLeGJkMWlJVEcya1FLbUs4OHNWaTNtcHZoX2Y1WkZwaUQwT2hkOWRfQ00tdVhxR004bURaLWNTWEFMcERidw?oc=5",
      "source": "Yahoo Finance",
-     "published": "2026-12-10T10:30:01Z",
+     "published": "2026-12-10T08:00:00Z",
      "tags": [
       "rental"
      ]
@@ -120,6 +120,16 @@
    "name": "Zipcar",
    "items": [
     {
+     "title": "Zipcar Dodges Class Action Lawsuit over Vehicle Damage Charges",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTGtoUjJNZ0V5aUFFYTBJdTM5d2xPUjJiM2xqSTRLeHlXLWh2RGcwQVZzU255VmdjZ1hTNW1NWHN6T3FxTnoxc0dSS1A1SnNMY0QyTjR6Z0VXQnYzelJjUEhiX29KLTVIdlVyWEpLdjlOTXFsWG1fVlduZmpaMDFIa242T2Jrd213RTZLUlFJV1JJVWVxMVZUXzNhZThuTkplQUJsQXA2cHZGVmRITlB2SEhhTEZzVjdoZFk0?oc=5",
+     "source": "Top Class Actions",
+     "published": "2026-12-18T15:00:00Z",
+     "tags": [
+      "legal",
+      "rental"
+     ]
+    },
+    {
      "title": "Westminster residents and businesses face scramble for shared cars as Conservatives replace 275-vehicle Zipcar fleet with just 10 vehicles",
      "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxQTkxobWQ3MUlIQUE5WXR2R3FuUldJQmNpcnFKMXdQeFQ5MGVDZTgzenh3Z3R6RXpPU0JhTGJaS0RyeVlXQ2xtREh3MWFKa1pMUWctT1dKbEhuZnlhMkE3d0hmMm85c0NqUnZMMEpzM3g3Si02UUpqM2dhdXpjTlE1MGxjUmM3RW9ndHZSOVd0a0RnMm4xWXlBU2FFUkNkUFl4eWpZYXN0QUlwekZRRmNPaVlpekh0bF84VXFRS3c5bTNfMm9JMnFNV1VvUi1Na1JCWnp5anlPbzR1U2xxTzR2MEJUd2hrSVRWcEs2RFJTMzRFMU9DQWZqS2JOVEl3RmlSallualFaMmgtWGJzNEZXbWpXR3BCMmxrYkhXd3dTTzdka2FnbTFTTHRn?oc=5",
      "source": "Westminster Labour",
@@ -143,6 +153,34 @@
    "id": "hertz",
    "name": "Hertz",
    "items": [
+    {
+     "title": "Hertz Reveals How Americans Hit the Road in 2026",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOalRrTkVaS2FrTTYwWjBLZUgxMGJDS1B1T3NHY3lpWEltSFNRdW1LUGgzeVROUTNlbl9oMUoxMXpMM3lLbi1CQ01kbHBYbE51RmVIaUNHZGhVbXdCcWNMM2dXR0JxTzM2MXhmVWFJRjdkLXgxTzBhMHNNQkFEZWhMcHNNcE9jR3hHbU52T2xsQ0JtYVpS?oc=5",
+     "source": "Travel Pulse",
+     "published": "2026-12-22T13:05:00Z",
+     "tags": [
+      "launch",
+      "rental"
+     ]
+    },
+    {
+     "title": "Hertz Identifies Peak Holiday Rental Days and Top Markets",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTDRWYnBkdXV4UEtHNjhqbTQ2aEV5Wk5GRkluVHlMY0lQQUtzd1lVeW5tclR0YWh1OUwwUHRiWFRld20tT0lOb1dHYnIzbC1oY0xkNFdWR1R4bENSZFpTQjRocFlncW9xM2RSV1cxQWNwbVEyTEJsMkZYWm5MODI1Y3A4Z2JmZmxVcXhJVmdWN3kxckRjRXhTMA?oc=5",
+     "source": "Auto Rental News",
+     "published": "2026-12-22T01:59:32Z",
+     "tags": [
+      "rental"
+     ]
+    },
+    {
+     "title": "Man Gets Flat In Hertz Rental. Then He Tries To Get It Fixed At Discount Tire: ‘Do Better’",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE90SF9HZTBNeEhwYWJSSWlUdEt4YnJ3Z3ZfelJYVGZkdTB4WlpyUTFjT2V2dEx4dlIwaDBkNXhLNkIxQWNqQWYzRnprN1NtdzlWUkVJdkdnbkNHb0ZyRTJEcnBZUnZQWTVkZjhqMFVOR3Z3Y2pUVXc?oc=5",
+     "source": "Motor1.com",
+     "published": "2026-12-21T07:05:11Z",
+     "tags": [
+      "rental"
+     ]
+    },
     {
      "title": "Hertz tests buyers for Australian arm amid debt woes",
      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQVURMY29iNVRwOFNMWi1iTzM2Zm1EWDBfZUc2c0xZcEN5N3FsZ19uUkVubW9WellwYzVUV0NSYzdjX3FweVNHZXFNcl9pS3F6ZTRiYlBjY1VGY1J2TFVsWVhob2RrTWxmWnFrNEp3TDJyZ0JrQWJ2LVhmTlpLS0JEY2psV0hCbUh5NXAyQ2lJLU5vOVJzZnljc2I0ZU9STjRpZ1BhOHJqVTlIM3lPVzRfbHEteFlxR2NVZWhHa0VXTm9EWHk5Q1RaUFQwbzA2VmpHMFdmZkVGTFh3bV9iQ2ItVlBGeDNLRkpRU1p3MUZnNDlWT1hZZ2xGbnZIQXpFVzdGeTlsMQ?oc=5",
@@ -180,16 +218,6 @@
      ]
     },
     {
-     "title": "Hertz class action lawsuit alleges renters’ driver’s license images were stolen, sold",
-     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOMEN4WG9Eb04weUVUWnpvc1BUTE54QXYtbFI0SWlkTFlhcTF0T1FKdWRGdF8zYzc2eEZNaEE2b2NxTE9URjNtNlRyYjA5b2h5ekwtVm5vdDhXb0t4dHJnWWZaWjVxSDdKaEIwdy1jS1o3OEdNZEpOS0sxNWQ5NWVRZ2Nnem9RbF9OdDJ2Q0FKVVJyTjhfZWF2d0t1Um9EdWxiM2pDRXFOX3U4VC1Lc0VnTk9hbEl6ZHJPRTJpUnhSaFBNVGNxX3VRRU9SWXlBY0x4dGczMlhRcU5GR2gy?oc=5",
-     "source": "Top Class Actions",
-     "published": "2026-12-19T00:42:04Z",
-     "tags": [
-      "legal",
-      "rental"
-     ]
-    },
-    {
      "title": "Hertz Global Holdings, Inc Common Stock (HTZ) Stock Price and Data",
      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4yTVU4alM2UDhXYzJsbVN5c3ZBUTZJVGk0MVl3d2FxSmdMMVkyT1hGRHpnZmlnUmtmLUNvbk90d0FZdFJPenNvNGlPWTBXc2w3bDBhQmVVRnFJeTNSbUxQZFJFdGw3M0U?oc=5",
      "source": "Business Insider",
@@ -203,15 +231,6 @@
      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPR3RXTldvV0R3MnA2aG1qYW8wc0RqRjA1OW9rdnJ3ZWRrYnpJcXhrZGVIM1BNYkQzcmlEWkpJdVk2T3I5cGh5NC03cG4wTHRUWEFLQmw3bm9fNzVpNGZKbEVXRWVTenZNN0RyX2FESnRhVGNRejZwa0tiZHpsOG1wcXA2Mk9GVFhMSUxwV1lKUlA5XzJfdWhjdnFZYjJoOGFXNE1pYmhNWElJa0hIRy1oOWF2X2hQYVhhaEZyalA4YTNsTDZTeUNhME5XN2tudHlXdGRkYU9CeXp3a3Vz?oc=5",
      "source": "OTC Markets",
      "published": "2026-12-18T08:00:00Z",
-     "tags": [
-      "rental"
-     ]
-    },
-    {
-     "title": "Man Gets Flat In Hertz Rental. Then He Tries To Get It Fixed At Discount Tire: ‘Do Better’",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE90SF9HZTBNeEhwYWJSSWlUdEt4YnJ3Z3ZfelJYVGZkdTB4WlpyUTFjT2V2dEx4dlIwaDBkNXhLNkIxQWNqQWYzRnprN1NtdzlWUkVJdkdnbkNHb0ZyRTJEcnBZUnZQWTVkZjhqMFVOR3Z3Y2pUVXc?oc=5",
-     "source": "Motor1.com",
-     "published": "2026-12-18T06:48:19Z",
      "tags": [
       "rental"
      ]
@@ -235,20 +254,12 @@
      ]
     },
     {
-     "title": "Bilt Revamps Travel Experience with Lufthansa 1:1 Transfers and Hertz, SIXT Booking",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYll1T0I3MDc2V3ZTMHltbm5BVmZPbzRnS2dCdi1TRkNya3I0X28zdk85ejNyOHRtbDFGb01KN3BTZFNjbXp4RS0ybHB2dHlHaVRWdkVUREVwLU5oSTk3VURZaGhreDUyYjRYeHhpZy1lRTNBNGdZWTFWbE93N2UtZ2hNX2pzc3NPMUptTXRybTNZSVJDeGJ2dDNYQVFqV29NMlEyQV8zbXNwWFp0MFdkZ3pFZw?oc=5",
-     "source": "FF News",
-     "published": "2026-12-15T16:44:54Z",
+     "title": "Hertz class action lawsuit alleges renters’ driver’s license images were stolen, sold",
+     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOMEN4WG9Eb04weUVUWnpvc1BUTE54QXYtbFI0SWlkTFlhcTF0T1FKdWRGdF8zYzc2eEZNaEE2b2NxTE9URjNtNlRyYjA5b2h5ekwtVm5vdDhXb0t4dHJnWWZaWjVxSDdKaEIwdy1jS1o3OEdNZEpOS0sxNWQ5NWVRZ2Nnem9RbF9OdDJ2Q0FKVVJyTjhfZWF2d0t1Um9EdWxiM2pDRXFOX3U4VC1Lc0VnTk9hbEl6ZHJPRTJpUnhSaFBNVGNxX3VRRU9SWXlBY0x4dGczMlhRcU5GR2gy?oc=5",
+     "source": "Top Class Actions",
+     "published": "2026-12-16T18:03:11Z",
      "tags": [
-      "rental"
-     ]
-    },
-    {
-     "title": "Amex Platinum adds Sixt to Avis, Hertz car hire perks",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5wYkRuN2hHNG05MU8xQmpIc2poMnNyV3l2MVhXV3pxX0NPSkc0ckQyeFJ4RV9uakpReWdSNzZxZHh2M3NrZDkxb29sclYyNzdLRXBHaGNFdjk3YmI1amo0dlVhS2tSSjFaV3dhZTcwNA?oc=5",
-     "source": "Executive Traveller",
-     "published": "2026-12-15T01:33:40Z",
-     "tags": [
+      "legal",
       "rental"
      ]
     }
@@ -258,6 +269,13 @@
    "id": "enterprise",
    "name": "Enterprise",
    "items": [
+    {
+     "title": "How fast does Enterprise Rent-a-car UK Limited pay its suppliers?",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdm9NRGZ4YWhMNFlqTXJZVkdIdHI0cEJUM3BseVBrN0FDOWpQMWFjZ0FOaENzZmZZM1hrZGd0Zk1xQ0NHOFE1aG1YMFA0MjVYZHNKYTdDQWg0cDdXdDRjbTNSWF9NYmEyS2lVUWgtVzhVaVVISUpMSkI0VzEyRGRyUmtqYnpZeFp3bGxuNFZCS3A?oc=5",
+     "source": "K2 Business Partners",
+     "published": "2026-12-21T20:09:51Z",
+     "tags": []
+    },
     {
      "title": "GLOBO plc and the Rise of Enterprise Mobility",
      "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1PendHZ3VDVTZFSWJXbFJmd2FWa1d4b05aQUt3VVhsZER1MHM5cnhBWS1XNWQtVjB5VWJNa20xMEh3Sms?oc=5",
@@ -355,16 +373,6 @@
       "deal",
       "rental"
      ]
-    },
-    {
-     "title": "TRG Acquires Hasar Mexico Enterprise Mobility And Hardware Business To Expand Latin American Operations",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNT3hkcG9GR0lsQzgzeXdfRDZvQ093cFJQVXZmNUw3aWxLQW9aYTlSQW9Wam1mYldiZllPTTREc3FLVF9nZ2lnWllFemI1dzVXcjhmNTAtU3lUM2xBUDFtb1FXZ1RBSi1sSVozQlVoVlZ2OHI3eDd5X3FnYWpxejVfWmdncUVCMm1aWGE5S25YenpVSUc2d3c1UE1aT09EX0hxOVpQZTZWeDBpbG1tZXpRam9RcDdLRjFicms1YS12ejA?oc=5",
-     "source": "Pulse 2.0",
-     "published": "2026-12-10T08:00:00Z",
-     "tags": [
-      "deal",
-      "rental"
-     ]
     }
    ]
   },
@@ -379,8 +387,8 @@
    "items": [
     {
      "title": "SIXT ONE Members Can Now Earn Points Through SIXT+ Vehicle Subscriptions",
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMU8zVlZxN0dybllmVjBObW9vdVc5Q3Z3TVhTSHpOUjB0UFlkY2JjU19QSmFOLTVzbHBERUxlQ3dWVXhaMUFpMW5fZWo4YjVvR0llWTlZRmZ1aXhVVE4yVnpmVlpDMkZTczN0NnBWb29sTVhIV3JLdXA0SmxnbnlwOHRhaktreUpZZE5DZWdHak9xX0E2?oc=5",
-     "source": "Yahoo Finance",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPSEZvWmk3T2JaU05sSHVpNmM2SXB1MGY3S0l0Q0ZHeTdDbzZVWjR5cDktVnZvc1UtMndPU2w2ZnBoaW5Bdmw5cWV3b0JGaTdPRHBzVXQ0Ykp4TzNFU2FFblROWENsUlYzM3VhemxhWjRaRjRpM0ZSNi1QSFJfRlk5cTMzOTh2VDd5R2tFZFNmNVJMRDZzdlJPRmRSd3g3Q1drVUpUOHNzLUdsV21oRzBGRjFkWEN1TWFWT3BMVTRtY3lrSlR6THM4?oc=5",
+     "source": "Business Wire",
      "published": "2026-12-17T20:00:00Z",
      "tags": [
       "rental"

@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-21T21:10:24Z",
+ "updated": "2026-12-22T19:28:23Z",
  "window_days": 90,
- "campaigns_in_window": 208,
+ "campaigns_in_window": 211,
  "by_make": [
   {
    "make": "Ford",
@@ -12,16 +12,16 @@
    "count": 9
   },
   {
+   "make": "BMW",
+   "count": 8
+  },
+  {
    "make": "Forest River",
-   "count": 9
+   "count": 8
   },
   {
    "make": "RAM",
    "count": 8
-  },
-  {
-   "make": "BMW",
-   "count": 7
   },
   {
    "make": "Honda",
@@ -54,6 +54,86 @@
  ],
  "recent": [
   {
+   "id": "26V837000",
+   "date": "2026-12-18",
+   "makes": [
+    "Winnebago"
+   ],
+   "models": [
+    "Ekko",
+    "Navion",
+    "View"
+   ],
+   "more_models": 0,
+   "years": [
+    2025,
+    2027
+   ],
+   "component": "Back Over Prevention: Sensing System: Camera",
+   "summary": "Winnebago Industries, Inc. (Winnebago) is recalling certain 2025-2027 Ekko, Navion, and View motorhomes. The rearview camera image may be distorted or fail to display if water or dust enter the connector. As such, these vehicles…",
+   "units": 1568,
+   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V837000"
+  },
+  {
+   "id": "26V835000",
+   "date": "2026-12-18",
+   "makes": [
+    "Highland Ridge Tt"
+   ],
+   "models": [
+    "Colt"
+   ],
+   "more_models": 0,
+   "years": [
+    2027,
+    2027
+   ],
+   "component": "Equipment:Other:Labels",
+   "summary": "Highland Ridge RV (Highland Ridge) is recalling certain 2027 Colt travel trailers. The Federal Certification and Tire and Loading Information labels may list the incorrect tire size and/or GAWR. As such, these vehicles fail to co…",
+   "units": 213,
+   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V835000"
+  },
+  {
+   "id": "26V834000",
+   "date": "2026-12-18",
+   "makes": [
+    "Heartland"
+   ],
+   "models": [
+    "Prowler"
+   ],
+   "more_models": 0,
+   "years": [
+    2027,
+    2027
+   ],
+   "component": "Equipment:Other:Labels",
+   "summary": "Jayco, Inc. (Jayco) is recalling certain 2027 Prowler travel trailers. The Federal Certification and Tire and Loading Information labels may list the incorrect tire size and/or GAWR. As such, these vehicles fail to comply with th…",
+   "units": 41,
+   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V834000"
+  },
+  {
+   "id": "26V829000",
+   "date": "2026-12-17",
+   "makes": [
+    "Keystone"
+   ],
+   "models": [
+    "Coleman",
+    "Hideout",
+    "Springdale"
+   ],
+   "more_models": 0,
+   "years": [
+    2027,
+    2027
+   ],
+   "component": "Equipment:Appliance:Oven/Stove/Cooktop",
+   "summary": "Keystone RV Company (Keystone) is recalling certain 2027 Coleman, Hideout, and Springdale travel trailers. The cooktop flame may invert when the stove and furnace are operated at the same time.",
+   "units": 1180,
+   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V829000"
+  },
+  {
    "id": "26V824000",
    "date": "2026-12-16",
    "makes": [
@@ -71,6 +151,66 @@
    "summary": "Hexagon Purus Systems USA LLC (Hexagon Purus) is recalling certain 2025-2026 Hino Le vehicles. An internal inverter fastener may loosen or detach, causing a loss of drive power.",
    "units": 13,
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V824000"
+  },
+  {
+   "id": "26V823000",
+   "date": "2026-12-16",
+   "makes": [
+    "Nissan"
+   ],
+   "models": [
+    "Rogue"
+   ],
+   "more_models": 0,
+   "years": [
+    2026,
+    2026
+   ],
+   "component": "Structure:Interior Panels:Dashboard",
+   "summary": "Nissan North America, Inc. (Nissan) is recalling certain 2026 Rogue vehicles. The driver-side instrument panel may be insufficiently secured, which can lead to an improper driver-side air bag deployment. As such, these vehicles f…",
+   "units": 13,
+   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V823000"
+  },
+  {
+   "id": "26V821000",
+   "date": "2026-12-16",
+   "makes": [
+    "MINI"
+   ],
+   "models": [
+    "Clubman",
+    "Cooper",
+    "Cooper Convertible",
+    "Cooper S"
+   ],
+   "more_models": 6,
+   "years": [
+    2020,
+    2024
+   ],
+   "component": "Electrical System:Software",
+   "summary": "BMW of North America, LLC (BMW) is recalling certain 2020-2024 MINI Hardtop 2 Door (Cooper SE), 2021-2024 MINI Hardtop 2 Door (Cooper, Cooper S, JCW), 2021-2023 MINI Countryman (Cooper SE ALL4), 2021-2024 MINI Countryman (Cooper,…",
+   "units": 106405,
+   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V821000"
+  },
+  {
+   "id": "26V820000",
+   "date": "2026-12-16",
+   "makes": [
+    "BMW"
+   ],
+   "models": [
+    "X5"
+   ],
+   "more_models": 0,
+   "years": [
+    2027,
+    2027
+   ],
+   "component": "Seats:Mid/Rear Assembly",
+   "summary": "BMW of North America, LLC (BMW) is recalling certain 2027 X5 vehicles. One or both rear seat backrest brackets may not be attached properly.",
+   "units": 97,
+   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V820000"
   },
   {
    "id": "26V819000",
@@ -265,7 +405,7 @@
     2027,
     2027
    ],
-   "component": "Electronic Stability Control (Esc):Control Module",
+   "component": "Service Brakes, Hydraulic:Antilock/Traction Control/Electronic Limited Slip:Control Unit/…",
    "summary": "BMW of North America, LLC (BMW) is recalling certain 2027 IX3 50 XDrive electric vehicles. An extra spring inside the Integrated Brake System's Electronic Control Unit may cause a short circuit, disabling power-assisted braking,…",
    "units": 4,
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V808000"
@@ -507,150 +647,6 @@
    "summary": "Newell Coach Corp. (Newell) is recalling certain 2023-2027 P50 coaches. Wood components that are located too close to the electric galley heater may ignite, potentially causing a fire.",
    "units": 103,
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V796000"
-  },
-  {
-   "id": "26V795000",
-   "date": "2026-12-03",
-   "makes": [
-    "Fleetwood",
-    "Holiday Rambler"
-   ],
-   "models": [
-    "Altitude",
-    "Incline"
-   ],
-   "more_models": 0,
-   "years": [
-    2025,
-    2027
-   ],
-   "component": "Electrical System:Software",
-   "summary": "REV Recreation Group (REV) is recalling certain 2025-2027 Holiday Rambler Incline and Fleetwood Altitude recreational vehicles. A software error may decrease the circuit protection on the interior lights.",
-   "units": 250,
-   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V795000"
-  },
-  {
-   "id": "26V794000",
-   "date": "2026-12-01",
-   "makes": [
-    "Kme",
-    "Spartan Fire"
-   ],
-   "models": [
-    "Fc-94",
-    "Panther",
-    "Predator",
-    "Severe Service"
-   ],
-   "more_models": 0,
-   "years": [
-    2024,
-    2026
-   ],
-   "component": "Equipment:Mechanical:Carrier/Rack",
-   "summary": "Kovatch Mobile Equipment Corp. (KME) is recalling certain 2025 Spartan Fire FC-94, KME Predator, 2024-2025 Panther, and 2024-2026 Severe Service emergency vehicles. The rear cover may bypass the track latch and physical stop and…",
-   "units": 16,
-   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V794000"
-  },
-  {
-   "id": "26V793000",
-   "date": "2026-12-01",
-   "makes": [
-    "Entegra"
-   ],
-   "models": [
-    "Anthem",
-    "Aspire",
-    "Reatta Xl"
-   ],
-   "more_models": 0,
-   "years": [
-    2024,
-    2026
-   ],
-   "component": "Fuel System, Diesel:Delivery:Hoses, Lines/Piping, And Fittings",
-   "summary": "Jayco, Inc. (Jayco) is recalling certain 2024-2026 Entegra Anthem, Aspire, and 2025 Reatta XL recreational vehicles equipped with certain L9 diesel engines. The remote fuel filter hoses may separate from the fitting, causing a fu…",
-   "units": 142,
-   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V793000"
-  },
-  {
-   "id": "26V792000",
-   "date": "2026-11-30",
-   "makes": [
-    "Forest River"
-   ],
-   "models": [
-    "Flagstaff",
-    "Rockwood"
-   ],
-   "more_models": 0,
-   "years": [
-    2027,
-    2027
-   ],
-   "component": "Structure:Body:Step/Ladder",
-   "summary": "Forest River, Inc. (Forest River) is recalling certain 2027 Flagstaff and Rockwood camping trailers. The support cross bar may be improperly welded to the frame.",
-   "units": 47,
-   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V792000"
-  },
-  {
-   "id": "26V791000",
-   "date": "2026-11-30",
-   "makes": [
-    "Mercedes-Benz"
-   ],
-   "models": [
-    "Cla 250+ (Ev)",
-    "Cla 350 4Matic (Ev)"
-   ],
-   "more_models": 0,
-   "years": [
-    2027,
-    2027
-   ],
-   "component": "Steering:Column",
-   "summary": "Mercedes-Benz USA, LLC (MBUSA) is recalling certain 2027 CLA 250+ (EV) and CLA 350 4MATIC (EV) vehicles. The locking pawl on the mechanically adjustable steering column may be damaged.",
-   "units": 145,
-   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V791000"
-  },
-  {
-   "id": "26V790000",
-   "date": "2026-11-27",
-   "makes": [
-    "Rivian"
-   ],
-   "models": [
-    "R1S",
-    "R1T"
-   ],
-   "more_models": 0,
-   "years": [
-    2025,
-    2026
-   ],
-   "component": "Electrical System",
-   "summary": "Rivian Automotive, LLC (Rivian) is recalling certain 2025-2026 Rivian R1S and R1T vehicles. An improperly tightened grounding fastener connected to the Eastern Zone Controller (EZC) module may cause the doors or front trunk to un…",
-   "units": 114,
-   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V790000"
-  },
-  {
-   "id": "26V789000",
-   "date": "2026-11-27",
-   "makes": [
-    "Lamborghini"
-   ],
-   "models": [
-    "Temerario"
-   ],
-   "more_models": 0,
-   "years": [
-    2026,
-    2026
-   ],
-   "component": "Fuel System, Gasoline:Delivery:Hoses, Lines/Piping, And Fittings",
-   "summary": "Lamborghini (Automobili Lamborghini) is recalling certain 2026 Temerario vehicles. The fuel system may have been improperly reassembled during a previous warranty repair, which can result in a fuel leak.",
-   "units": 47,
-   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V789000"
   }
  ]
 }
