@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-22T19:28:23Z",
+ "updated": "2026-12-23T19:08:44Z",
  "window_days": 90,
- "campaigns_in_window": 211,
+ "campaigns_in_window": 213,
  "by_make": [
   {
    "make": "Ford",
    "count": 16
   },
   {
-   "make": "Altec",
+   "make": "BMW",
    "count": 9
   },
   {
-   "make": "BMW",
+   "make": "Altec",
    "count": 8
   },
   {
@@ -24,15 +24,19 @@
    "count": 8
   },
   {
+   "make": "Toyota",
+   "count": 7
+  },
+  {
+   "make": "Volvo",
+   "count": 7
+  },
+  {
    "make": "Honda",
    "count": 6
   },
   {
-   "make": "Volvo",
-   "count": 6
-  },
-  {
-   "make": "Grand Design",
+   "make": "Hyundai",
    "count": 5
   },
   {
@@ -45,10 +49,6 @@
   },
   {
    "make": "Mack",
-   "count": 5
-  },
-  {
-   "make": "Toyota",
    "count": 5
   }
  ],
@@ -113,6 +113,44 @@
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V834000"
   },
   {
+   "id": "26V832000",
+   "date": "2026-12-17",
+   "makes": [
+    "Autocar"
+   ],
+   "models": [
+    "Xpeditor"
+   ],
+   "more_models": 0,
+   "years": [
+    2026,
+    2027
+   ],
+   "component": "Forward Collision Avoidance: Sensing System: Radar",
+   "summary": "Autocar, LLC (Autocar) is recalling certain 2026-2027 Xpeditor (ACX) vehicles. The side radar may falsely detect an obstruction that does not exist.",
+   "units": 738,
+   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V832000"
+  },
+  {
+   "id": "26V831000",
+   "date": "2026-12-17",
+   "makes": [
+    "Ic Bus"
+   ],
+   "models": [
+    "Evsb"
+   ],
+   "more_models": 0,
+   "years": [
+    2022,
+    2026
+   ],
+   "component": "Electrical System:Propulsion System:Traction Motor:Controller:Software",
+   "summary": "International Motors, LLC (International) is recalling certain 2022-2026 IC Bus EVSB school buses. The traction power inverter module (TPIM) may fail to respond to an 'Off' command, damaging the motor winding and causing a loss o…",
+   "units": 2510,
+   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V831000"
+  },
+  {
    "id": "26V829000",
    "date": "2026-12-17",
    "makes": [
@@ -132,6 +170,90 @@
    "summary": "Keystone RV Company (Keystone) is recalling certain 2027 Coleman, Hideout, and Springdale travel trailers. The cooktop flame may invert when the stove and furnace are operated at the same time.",
    "units": 1180,
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V829000"
+  },
+  {
+   "id": "26V828000",
+   "date": "2026-12-17",
+   "makes": [
+    "Volvo"
+   ],
+   "models": [
+    "Vnre (Electric)"
+   ],
+   "more_models": 0,
+   "years": [
+    2024,
+    2025
+   ],
+   "component": "Electrical System:Propulsion System:Traction Battery",
+   "summary": "Volvo Trucks North America (Volvo Trucks) is recalling certain 2024-2025 VNRE vehicles previously repaired under NHTSA recall 23V280. The high voltage battery pack may contain residual moisture.",
+   "units": 2,
+   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V828000"
+  },
+  {
+   "id": "26V827000",
+   "date": "2026-12-17",
+   "makes": [
+    "BMW"
+   ],
+   "models": [
+    "Ce 02"
+   ],
+   "more_models": 0,
+   "years": [
+    2024,
+    2025
+   ],
+   "component": "Equipment:Other:Labels",
+   "summary": "BMW of North America, LLC (BMW) is recalling certain 2024-2025 CE 02 motorcycles. The lettering on the brake fluid reservoir and the tire labels may be too small. As such, these motorcycles fail to comply with the requirements of…",
+   "units": 468,
+   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V827000"
+  },
+  {
+   "id": "26V826000",
+   "date": "2026-12-17",
+   "makes": [
+    "Buick",
+    "Cadillac"
+   ],
+   "models": [
+    "Ats",
+    "Cts",
+    "Elr",
+    "Enclave"
+   ],
+   "more_models": 5,
+   "years": [
+    2013,
+    2018
+   ],
+   "component": "Air Bags:Frontal:Driver Side:Inflator Module",
+   "summary": "General Motors, LLC (GM) is recalling certain 2013-2016 Cadillac SRX, 2014-2018 Cadillac ATS, Cadillac CTS, 2014 Cadillac ELR, 2013-2017 Cadillac XTS, 2015-2017 Cadillac Escalade ESV, 2015-2018 Cadillac Escalade, 2017-2018 Buick…",
+   "units": 309,
+   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V826000"
+  },
+  {
+   "id": "26V825000",
+   "date": "2026-12-16",
+   "makes": [
+    "Genesis",
+    "Hyundai"
+   ],
+   "models": [
+    "Gv60",
+    "Gv60 Magma",
+    "Ioniq 6 N",
+    "Palisade"
+   ],
+   "more_models": 1,
+   "years": [
+    2026,
+    2027
+   ],
+   "component": "Suspension:Rear",
+   "summary": "Hyundai Motor America (Hyundai) is recalling certain 2026 Hyundai Palisade Hybrid, Hyundai Palisade, 2026-2027 Genesis GV60, 2027 Genesis GV60 Magma, and Hyundai Ioniq 6 N vehicles. Due to a manufacturing error, the rear lower co…",
+   "units": 14801,
+   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V825000"
   },
   {
    "id": "26V824000",
@@ -188,7 +310,7 @@
     2020,
     2024
    ],
-   "component": "Electrical System:Software",
+   "component": "Electrical System: Instrument Cluster/Panel",
    "summary": "BMW of North America, LLC (BMW) is recalling certain 2020-2024 MINI Hardtop 2 Door (Cooper SE), 2021-2024 MINI Hardtop 2 Door (Cooper, Cooper S, JCW), 2021-2023 MINI Countryman (Cooper SE ALL4), 2021-2024 MINI Countryman (Cooper,…",
    "units": 106405,
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V821000"
@@ -252,6 +374,46 @@
    "summary": "Motor Coach Industries (MCI) is recalling certain coach buses equipped with Braun wheelchair lifts with model numbers NUVL855RM24, NL500M24, NUSP34S31X48RWO, NULC63S30X51MMC, NUVL855R, and NUVL603C. Please see the complete list o…",
    "units": 3882,
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V818000"
+  },
+  {
+   "id": "26V817000",
+   "date": "2026-12-15",
+   "makes": [
+    "Toyota"
+   ],
+   "models": [
+    "Sequoia Hybrid",
+    "Tundra Hybrid"
+   ],
+   "more_models": 0,
+   "years": [
+    2025,
+    2026
+   ],
+   "component": "Hybrid Propulsion System",
+   "summary": "Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2025-2026 Tundra Hybrid and Sequoia Hybrid vehicles. One of the engine camshafts may have been manufactured incorrectly, allowing cracks to develop that can c…",
+   "units": 24412,
+   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V817000"
+  },
+  {
+   "id": "26V816000",
+   "date": "2026-12-15",
+   "makes": [
+    "Toyota"
+   ],
+   "models": [
+    "Sequoia Hybrid",
+    "Tundra Hybrid"
+   ],
+   "more_models": 0,
+   "years": [
+    2022,
+    2025
+   ],
+   "component": "Hybrid Propulsion System",
+   "summary": "Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2022-2025 Tundra Hybrid and 2023-2025 Sequoia Hybrid vehicles equipped with a V35A engine. Debris from the manufacturing process may contaminate the engine an…",
+   "units": 122407,
+   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V816000"
   },
   {
    "id": "26V815000",
@@ -405,7 +567,7 @@
     2027,
     2027
    ],
-   "component": "Service Brakes, Hydraulic:Antilock/Traction Control/Electronic Limited Slip:Control Unit/…",
+   "component": "Electronic Stability Control (Esc):Control Module",
    "summary": "BMW of North America, LLC (BMW) is recalling certain 2027 IX3 50 XDrive electric vehicles. An extra spring inside the Integrated Brake System's Electronic Control Unit may cause a short circuit, disabling power-assisted braking,…",
    "units": 4,
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V808000"
@@ -491,162 +653,6 @@
    "summary": "International Motors, LLC (International) is recalling certain 2026-2027 LT, RH, MV, and 2027 IC Bus CECB vehicles. The front steer axle huck collars may not have been properly connected to the mating pins.",
    "units": 4556,
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V804000"
-  },
-  {
-   "id": "26V803000",
-   "date": "2026-12-08",
-   "makes": [
-    "Lucid"
-   ],
-   "models": [
-    "Air"
-   ],
-   "more_models": 0,
-   "years": [
-    2022,
-    2026
-   ],
-   "component": "Air Bags:Frontal:Passenger Side:Inflator Module",
-   "summary": "Lucid USA, Inc. (Lucid) is recalling certain 2022-2026 Air vehicles. The front passenger air bag may have been manufactured incorrectly, which could prevent it from deploying properly.",
-   "units": 27826,
-   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V803000"
-  },
-  {
-   "id": "26V802000",
-   "date": "2026-12-08",
-   "makes": [
-    "Fiat"
-   ],
-   "models": [
-    "Topolino"
-   ],
-   "more_models": 0,
-   "years": [
-    2026,
-    2026
-   ],
-   "component": "Latches/Locks/Linkages:Doors:Latch",
-   "summary": "Chrysler (FCA US, LLC) is recalling certain 2026 Fiat Topolino vehicles. Misaligned latches can cause the doors to unexpectedly open while driving.",
-   "units": 137,
-   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V802000"
-  },
-  {
-   "id": "26V801000",
-   "date": "2026-12-04",
-   "makes": [
-    "Ineos"
-   ],
-   "models": [
-    "Grenadier",
-    "Grenadier Quartermaster"
-   ],
-   "more_models": 0,
-   "years": [
-    2024,
-    2026
-   ],
-   "component": "Service Brakes, Hydraulic:Critical Fasteners",
-   "summary": "Ineos Automotive Americas, LLC (Ineos) is recalling certain 2024-2026 Grenadier, and 2025 Grenadier Quartermaster vehicles. The brake caliper bolts may not have been tightened properly and can loosen and detach.",
-   "units": 17,
-   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V801000"
-  },
-  {
-   "id": "26V800000",
-   "date": "2026-12-04",
-   "makes": [
-    "E-One"
-   ],
-   "models": [
-    "Commercial",
-    "Cyclone Ii",
-    "Cyclone N",
-    "Quest Ii"
-   ],
-   "more_models": 3,
-   "years": [
-    2016,
-    2026
-   ],
-   "component": "Equipment:Mechanical:Carrier/Rack",
-   "summary": "E-One Incorporated (E-One) is recalling certain 2016-2017, 2019-2021 Typhoon, 2017 Cyclone II, 2017 Quest II, 2024 Vector, 2017 and 2025 Comm, 2022-2026 Typhoon N, and Cyclone N emergency vehicles. The rear cover may bypass the t…",
-   "units": 88,
-   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V800000"
-  },
-  {
-   "id": "26V799000",
-   "date": "2026-12-04",
-   "makes": [
-    "Highland Ridge Tt"
-   ],
-   "models": [
-    "Colt"
-   ],
-   "more_models": 0,
-   "years": [
-    2027,
-    2027
-   ],
-   "component": "Equipment:Other:Labels",
-   "summary": "Highland Ridge RV (Highland Ridge) is recalling certain 2027 Colt travel trailers. The certification label and tire and loading information label may list the incorrect tire size and/or GAWR. As such, these vehicles fail to compl…",
-   "units": 12,
-   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V799000"
-  },
-  {
-   "id": "26V798000",
-   "date": "2026-12-04",
-   "makes": [
-    "Heartland"
-   ],
-   "models": [
-    "Prowler"
-   ],
-   "more_models": 0,
-   "years": [
-    2027,
-    2027
-   ],
-   "component": "Equipment:Other:Labels",
-   "summary": "Jayco, Inc. (Jayco) is recalling certain 2027 Heartland Prowler travel trailers. The certification label and tire and loading information label may list the incorrect tire size and/or GAWR. As such, these vehicles fail to comply…",
-   "units": 15,
-   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V798000"
-  },
-  {
-   "id": "26V797000",
-   "date": "2026-12-03",
-   "makes": [
-    "Thomas Built Buses"
-   ],
-   "models": [
-    "Saf-T-Liner C2 Jouley"
-   ],
-   "more_models": 0,
-   "years": [
-    2026,
-    2027
-   ],
-   "component": "Electrical System:Propulsion System:Inverter",
-   "summary": "Daimler Trucks North America, LLC (DTNA) is recalling certain 2026-2027 Thomas Built SAF-T-LINER C2 JOULEY electric school buses. An internal inverter fastener may loosen or detach, possibly resulting in a loss of drive power.",
-   "units": 217,
-   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V797000"
-  },
-  {
-   "id": "26V796000",
-   "date": "2026-12-03",
-   "makes": [
-    "Newell"
-   ],
-   "models": [
-    "P50"
-   ],
-   "more_models": 0,
-   "years": [
-    2023,
-    2027
-   ],
-   "component": "Equipment",
-   "summary": "Newell Coach Corp. (Newell) is recalling certain 2023-2027 P50 coaches. Wood components that are located too close to the electric galley heater may ignite, potentially causing a fire.",
-   "units": 103,
-   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V796000"
   }
  ]
 }
