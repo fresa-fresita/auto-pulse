@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-23T19:08:44Z",
+ "updated": "2026-12-24T18:56:28Z",
  "window_days": 90,
- "campaigns_in_window": 213,
+ "campaigns_in_window": 214,
  "by_make": [
   {
    "make": "Ford",
    "count": 16
   },
   {
-   "make": "BMW",
+   "make": "Altec",
    "count": 9
   },
   {
-   "make": "Altec",
-   "count": 8
+   "make": "BMW",
+   "count": 9
   },
   {
    "make": "Forest River",
@@ -73,6 +73,26 @@
    "summary": "Winnebago Industries, Inc. (Winnebago) is recalling certain 2025-2027 Ekko, Navion, and View motorhomes. The rearview camera image may be distorted or fail to display if water or dust enter the connector. As such, these vehicles…",
    "units": 1568,
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V837000"
+  },
+  {
+   "id": "26V836000",
+   "date": "2026-12-18",
+   "makes": [
+    "Altec"
+   ],
+   "models": [
+    "Aa Series Aerial Device",
+    "An Series Aerial Device"
+   ],
+   "more_models": 0,
+   "years": [
+    2018,
+    2026
+   ],
+   "component": "Equipment",
+   "summary": "Altec Industries, Inc. (Altec) is recalling certain 2018-2026 AN Series Aerial Device and 2020-2022 AA Series Aerial Device vehicles. The nylon hose protection sleeve may incorrectly extend across the aerial device insulating sec…",
+   "units": 176,
+   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V836000"
   },
   {
    "id": "26V835000",
@@ -149,6 +169,26 @@
    "summary": "International Motors, LLC (International) is recalling certain 2022-2026 IC Bus EVSB school buses. The traction power inverter module (TPIM) may fail to respond to an 'Off' command, damaging the motor winding and causing a loss o…",
    "units": 2510,
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V831000"
+  },
+  {
+   "id": "26V830000",
+   "date": "2026-12-17",
+   "makes": [
+    "Land Rover"
+   ],
+   "models": [
+    "Range Rover",
+    "Range Rover Sport"
+   ],
+   "more_models": 0,
+   "years": [
+    2027,
+    2027
+   ],
+   "component": "Suspension:Rear",
+   "summary": "Jaguar Land Rover North America, LLC (Land Rover) is recalling certain 2027 Land Rover Range Rover and Land Rover Range Rover Sport vehicles. The rear suspension toe links may have been improperly heat-treated during manufacturin…",
+   "units": 15107,
+   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V830000"
   },
   {
    "id": "26V829000",
@@ -488,7 +528,7 @@
     2026,
     2026
    ],
-   "component": "Forward Collision Avoidance: Sensing System: Radar",
+   "component": "Structure:Body:Bumpers",
    "summary": "Altec Industries, Inc. (Altec) is recalling certain 2026 Digger Derrick and Aerial Device vehicles built with a Bendix radar system. Altec installed aftermarket bumpers with a protective guard on certain chassis equipped with Ben…",
    "units": 38,
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V812000"
@@ -567,7 +607,7 @@
     2027,
     2027
    ],
-   "component": "Electronic Stability Control (Esc):Control Module",
+   "component": "Service Brakes, Hydraulic:Antilock/Traction Control/Electronic Limited Slip:Control Unit/…",
    "summary": "BMW of North America, LLC (BMW) is recalling certain 2027 IX3 50 XDrive electric vehicles. An extra spring inside the Integrated Brake System's Electronic Control Unit may cause a short circuit, disabling power-assisted braking,…",
    "units": 4,
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V808000"
@@ -609,50 +649,6 @@
    "summary": "International Motors, LLC (International) is recalling certain 2026-2028 IC Bus CESB school buses. The front steer axle huck collars may not have been properly connected to the mating pins.",
    "units": 1473,
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V806000"
-  },
-  {
-   "id": "26V805000",
-   "date": "2026-12-10",
-   "makes": [
-    "RAM"
-   ],
-   "models": [
-    "1500",
-    "2500",
-    "3500"
-   ],
-   "more_models": 0,
-   "years": [
-    2018,
-    2020
-   ],
-   "component": "Air Bags:Side/Window:Curtain:Inflator",
-   "summary": "Chrysler (FCA US, LLC) is recalling certain 2018-2020 Ram 1500 Pickup, Ram 2500 Pickup, Ram 3500 Pickup, and Ram 3500 Cab Chassis vehicles. The right and left side curtain air bag inflators may rupture due to a manufacturing defe…",
-   "units": 62874,
-   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V805000"
-  },
-  {
-   "id": "26V804000",
-   "date": "2026-12-10",
-   "makes": [
-    "Ic Bus",
-    "International"
-   ],
-   "models": [
-    "Cecb",
-    "Lt",
-    "Mv",
-    "Rh"
-   ],
-   "more_models": 0,
-   "years": [
-    2026,
-    2027
-   ],
-   "component": "Suspension:Front:Steer Axle",
-   "summary": "International Motors, LLC (International) is recalling certain 2026-2027 LT, RH, MV, and 2027 IC Bus CECB vehicles. The front steer axle huck collars may not have been properly connected to the mating pins.",
-   "units": 4556,
-   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V804000"
   }
  ]
 }
