@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T18:56:28Z",
+ "updated": "2026-12-25T18:50:14Z",
  "window_days": 90,
  "campaigns_in_window": 214,
  "by_make": [
@@ -165,7 +165,7 @@
     2022,
     2026
    ],
-   "component": "Electrical System:Propulsion System:Traction Motor:Controller:Software",
+   "component": "Electrical System:Propulsion System:Inverter",
    "summary": "International Motors, LLC (International) is recalling certain 2022-2026 IC Bus EVSB school buses. The traction power inverter module (TPIM) may fail to respond to an 'Off' command, damaging the motor winding and causing a loss o…",
    "units": 2510,
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V831000"
@@ -350,7 +350,7 @@
     2020,
     2024
    ],
-   "component": "Electrical System: Instrument Cluster/Panel",
+   "component": "Electrical System:Software",
    "summary": "BMW of North America, LLC (BMW) is recalling certain 2020-2024 MINI Hardtop 2 Door (Cooper SE), 2021-2024 MINI Hardtop 2 Door (Cooper, Cooper S, JCW), 2021-2023 MINI Countryman (Cooper SE ALL4), 2021-2024 MINI Countryman (Cooper,…",
    "units": 106405,
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V821000"

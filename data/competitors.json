@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T18:56:32Z",
+ "updated": "2026-12-25T18:50:18Z",
  "companies": [
   {
    "id": "turo",
@@ -9,7 +9,7 @@
      "title": "Turo Now Lets You Rent A Tesla With Full Self-Driving",
      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1XdFU4TERHeWU5TU8yRG1naVFxQVBQRll3aEs1Vi1iY3VYNGZkN29PTVJsRjlfSS1ZanZQVXBsTUxJT3kwRXJqTHRjUWdKOTZrRHNxSXQxQVlDWU1pUVplYTV5MnlQVjAxcjRqRFd0Z2Z3b2c2?oc=5",
      "source": "Motor1.com",
-     "published": "2026-12-19T22:42:41Z",
+     "published": "2026-12-25T06:42:46Z",
      "tags": [
       "rental"
      ]
@@ -120,6 +120,15 @@
    "name": "Zipcar",
    "items": [
     {
+     "title": "Chicago woman rents a Zipcar. Then they charge her for a ticket: ‘I used the designated parking’",
+     "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNdnloZkZtQTE0UXN1ODhmQVg2QWZKVGFmOWIwcnI0Y184WmhNb0FSdFFWRDZoRTRmdmgxNHlzc2ZybkZLZ09ESldYczRFd1JRU2JhbXhoQmxpOG9leFlZUTZmdGRoOXQ5ZkFpbktVQ2xxX21tbzhpVEdWR19MNjAwRUtiSGlHSWF0aFlXd29jeDljc3NTZ1ZmdVROaW9zQjlrbW5iaXY0aHV1VnFiX2E2Z0pMTk54QmpfY1Q4dUhPbDF6T2VtOTVaNFRrczkzN0Z2d0xHVktkUGV6OHMyNS1hMDdHNWY3eU90emRr?oc=5",
+     "source": "NewsBreak: Local News & Alerts",
+     "published": "2026-12-24T15:53:09Z",
+     "tags": [
+      "rental"
+     ]
+    },
+    {
      "title": "Zipcar Dodges Class Action Lawsuit over Vehicle Damage Charges",
      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTGtoUjJNZ0V5aUFFYTBJdTM5d2xPUjJiM2xqSTRLeHlXLWh2RGcwQVZzU255VmdjZ1hTNW1NWHN6T3FxTnoxc0dSS1A1SnNMY0QyTjR6Z0VXQnYzelJjUEhiX29KLTVIdlVyWEpLdjlOTXFsWG1fVlduZmpaMDFIa242T2Jrd213RTZLUlFJV1JJVWVxMVZUXzNhZThuTkplQUJsQXA2cHZGVmRITlB2SEhhTEZzVjdoZFk0?oc=5",
      "source": "Top Class Actions",
@@ -218,16 +227,6 @@
      ]
     },
     {
-     "title": "Hertz class action lawsuit alleges renters’ driver’s license images were stolen, sold",
-     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOMEN4WG9Eb04weUVUWnpvc1BUTE54QXYtbFI0SWlkTFlhcTF0T1FKdWRGdF8zYzc2eEZNaEE2b2NxTE9URjNtNlRyYjA5b2h5ekwtVm5vdDhXb0t4dHJnWWZaWjVxSDdKaEIwdy1jS1o3OEdNZEpOS0sxNWQ5NWVRZ2Nnem9RbF9OdDJ2Q0FKVVJyTjhfZWF2d0t1Um9EdWxiM2pDRXFOX3U4VC1Lc0VnTk9hbEl6ZHJPRTJpUnhSaFBNVGNxX3VRRU9SWXlBY0x4dGczMlhRcU5GR2gy?oc=5",
-     "source": "Top Class Actions",
-     "published": "2026-12-21T18:00:00Z",
-     "tags": [
-      "legal",
-      "rental"
-     ]
-    },
-    {
      "title": "Man Gets Flat In Hertz Rental. Then He Tries To Get It Fixed At Discount Tire: ‘Do Better’",
      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE90SF9HZTBNeEhwYWJSSWlUdEt4YnJ3Z3ZfelJYVGZkdTB4WlpyUTFjT2V2dEx4dlIwaDBkNXhLNkIxQWNqQWYzRnprN1NtdzlWUkVJdkdnbkNHb0ZyRTJEcnBZUnZQWTVkZjhqMFVOR3Z3Y2pUVXc?oc=5",
      "source": "Motor1.com",
@@ -262,6 +261,16 @@
      "tags": [
       "rental"
      ]
+    },
+    {
+     "title": "Hertz class action lawsuit alleges renters’ driver’s license images were stolen, sold",
+     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOMEN4WG9Eb04weUVUWnpvc1BUTE54QXYtbFI0SWlkTFlhcTF0T1FKdWRGdF8zYzc2eEZNaEE2b2NxTE9URjNtNlRyYjA5b2h5ekwtVm5vdDhXb0t4dHJnWWZaWjVxSDdKaEIwdy1jS1o3OEdNZEpOS0sxNWQ5NWVRZ2Nnem9RbF9OdDJ2Q0FKVVJyTjhfZWF2d0t1Um9EdWxiM2pDRXFOX3U4VC1Lc0VnTk9hbEl6ZHJPRTJpUnhSaFBNVGNxX3VRRU9SWXlBY0x4dGczMlhRcU5GR2gy?oc=5",
+     "source": "Top Class Actions",
+     "published": "2026-12-16T08:00:00Z",
+     "tags": [
+      "legal",
+      "rental"
+     ]
     }
    ]
   },
@@ -269,6 +278,22 @@
    "id": "enterprise",
    "name": "Enterprise",
    "items": [
+    {
+     "title": "Orpheum Theatre Receives $2,500 Grant From Enterprise Mobility Foundation",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMG5RbjJOUUhJU2hSQWpXOEVldmNKZm9oaE0zUzMzVjg1RlU5WHdYeFBkVUQ3ZUthNnhCVlpydVdaTTNIVjJLVFBfRFh0SDhqNlN4TVVXQzJIQV9QYWVoMFk5Wm1VczFvYnhDSW80dE1wUDV1V2lVbTJJV0hkZ2J5V29tUmRVZ01jTjlSZEFGa2I1Tk9Cc2FYMFd0WEVoMGtKamc?oc=5",
+     "source": "Radio Monmouth, IL",
+     "published": "2026-12-25T11:15:51Z",
+     "tags": [
+      "rental"
+     ]
+    },
+    {
+     "title": "'Built explosives device' detonates, damages car at Plain Township Enterprise Rent-a-Car; no injuries reported",
+     "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxPZzI5RC04cGV2LWNMZ0h1REtTcDFQYk0zeWN2anBEcjhBZ0gzMlpKejV1SXQ2bXhCNER6VDdvVWJUazJibVZGRmt3eWlkSGtPQjI0a2UxZkpYaDYxMl9INkRLYlRGY29kcVUwd1NuaHA3d1pMZEtyaE9OV0NyX1ZUSjVJMmhXNG5SY1BDOFc3Ujg0VnZuSkkwVWVvZF9oc2Z6Sjhwd2pPaWMweXB0VU16OWVRUGIzd0hqbXdnZ2lxUWhiVTY1OHBIRllTdTRrcEowdzZjbjFXZGp5OTB0eEUtWjdzYkNuTy11eDVoUmpNU0ZVc3FXRkU0dWZ1N3A4Uk1PalR6V2hpakpXd1VjaEdUSHVMUEgtUFVkYnB3bjBkUERYOFk?oc=5",
+     "source": "WKYC",
+     "published": "2026-12-24T22:26:00Z",
+     "tags": []
+    },
     {
      "title": "Enterprise Mobility donates $35,000 to the Food Bank of Contra Costa and Solano",
      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNGlnMURCSUtZcnVsRjF1WXFQTF9wQ1dWeER2WVo3cWh4WG80eS1TRG9oWlhOOUZPdWdmdGxnMHZ2WkFoNExxZ2JpSnB0bE5CQk1nT2laaEhnMWc0TDgwS2hzWlBYSTU2QURzcXVHZE85eHZpUzlQTE5Ud3VkMEtweXU2SVMxVjh2czhFZnZjYm9CUGJ2UXFOV2xWdzNaY1pMb2xDNTVCMmJVdVczUko1Rkt4MTVzZ1k2STF4XzFR?oc=5",
@@ -348,26 +373,6 @@
      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOa3M1bm93bW5yLVY1cU5BZ1hxV3hLS3d5VnJ2VlNXRUFuU2liN1JxT3RrcGs2cEc0NURIcHdFN0ZPVHV3VUtVUW9QRldxdFlVQlZtLVR5b3A1SXhOdEppb1JrVER5ZzRHTjdCakhsYk1vYlQ2RjczcVhiSlRQRktMczRvQmVZQlpMQjJTYlgzN2J3S1NRR3dERFBMYVBmeF9CSXgwaW1Sc2lEMTJo?oc=5",
      "source": "The Business Journals",
      "published": "2026-12-11T08:00:00Z",
-     "tags": [
-      "deal",
-      "rental"
-     ]
-    },
-    {
-     "title": "TRG Acquires Hasar Mexico's Enterprise Mobility and Hardware Solutions Unit",
-     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQcHRqZEE1T09IbnZDazJYX2IxRUJUVmEtMHlFc1VyNG1NaUhRWmQ4dDBwVnBlOWdHaWxvc0ZRMkJlMnJMQVhuT0djNm9ZSGpTc1RaZjJsYnpNTHdSOTBMQkFWcm1nRk5EaS03bTY3V1N6UHdnNFg0VWs4b1BYTXRrVGZmdHFfZklKLTJZUFFrT1dLdThka3ZOUkI2VGhaUlFfaEZjdmhwNnEta0FBRHFhWUNWcVZZRE5ncTc4SmxOZw?oc=5",
-     "source": "TMCnet",
-     "published": "2026-12-10T15:25:25Z",
-     "tags": [
-      "deal",
-      "rental"
-     ]
-    },
-    {
-     "title": "Gemspring Capital-Backed TRG Acquires Hasar Mexico’s Enterprise Mobility and Hardware Solutions Unit",
-     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOaFA5dUc3VXh0ZzJhS0N1R2FCMEJ1cUtIMGVnTUhpV2Y0SE9JMFZ0VXVLaUdBN2piZUdpbVVkcEVPcWI0X3VWMjdTTzJjUUZ5M2h0NmF1VkotWi1jc2xUS2pOS18zdG1oemV5OFZHOUhidVNGdTd5aEpzODhEYjN1OEpkWkZTUXdJNEUxbVFub3dXQWNoUUtsSTNBZ25wMXFEMGhyN2JvTnRSekYxb0ZDNndTR0tPekc4SnJaam1Zd2pSSFBBY0Y2ZTdhWU5taG03aHdlbg?oc=5",
-     "source": "citybiz",
-     "published": "2026-12-10T08:00:00Z",
      "tags": [
       "deal",
       "rental"

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T18:56:25Z",
+ "updated": "2026-12-25T18:50:09Z",
  "sources": [
   {
    "name": "CBT News",
@@ -23,6 +23,36 @@
   }
  ],
  "items": [
+  {
+   "title": "Buddy Auto Group acquires Walter Jackson Chevrolet in Ringgold, Georgia",
+   "link": "https://www.cbtnews.com/buddy-auto-group-acquires-walter-jackson-chevrolet-in-ringgold-georgia/",
+   "source": "CBT News",
+   "published": "2026-12-25T16:19:40Z",
+   "tags": [
+    "deal"
+   ]
+  },
+  {
+   "title": "Wheel-E Podcast: Biggest electric bike-related stories of 2026",
+   "link": "https://electrek.co/2026/12/25/wheel-e-podcast-biggest-electric-bike-related-stories-of-2026/",
+   "source": "Electrek",
+   "published": "2026-12-25T13:58:51Z",
+   "tags": []
+  },
+  {
+   "title": "Give your parents BLUETTI backup power this Christmas – and yourself peace of mind",
+   "link": "https://electrek.co/2026/12/24/give-your-parents-bluetti-backup-power-this-christmas-and-yourself-peace-of-mind/",
+   "source": "Electrek",
+   "published": "2026-12-24T23:00:00Z",
+   "tags": []
+  },
+  {
+   "title": "One of the US’s largest solar farms just added 2 million panels",
+   "link": "https://electrek.co/2026/12/24/one-of-the-us-largest-solar-farms-just-added-2-million-panels-mammoth/",
+   "source": "Electrek",
+   "published": "2026-12-24T22:31:06Z",
+   "tags": []
+  },
   {
    "title": "Hyundai’s new IONIQ P EV spotted with a big screen and a high-tech cabin [Video]",
    "link": "https://electrek.co/2026/12/24/hyundai-ioniq-p-ev-spotted-big-screen-high-tech-cabin/",
@@ -1147,36 +1177,6 @@
    "link": "https://electrek.co/2026/12/19/cincinnati-ohio-deploys-its-first-ever-battery-electric-transit-bus/",
    "source": "Electrek",
    "published": "2026-12-19T18:28:08Z",
-   "tags": [
-    "ev"
-   ]
-  },
-  {
-   "title": "Oxa NexSys physical AI becomes first to receive TÜV SÜD safety certification",
-   "link": "https://electrek.co/2026/12/19/oxa-nexsys-physical-ai-becomes-first-to-receive-tuv-sud-safety-certification/",
-   "source": "Electrek",
-   "published": "2026-12-19T17:10:19Z",
-   "tags": []
-  },
-  {
-   "title": "I turned a shipping container into an off-grid solar-powered shed. Here’s how easy it was",
-   "link": "https://electrek.co/2026/12/19/i-turned-a-shipping-container-into-an-off-grid-solar-powered-shed-heres-how-easy-it-was/",
-   "source": "Electrek",
-   "published": "2026-12-19T14:40:00Z",
-   "tags": []
-  },
-  {
-   "title": "Weekly roundup: Edmunds sees 16M new sales in 2027, Dealer sentiment drops, NIADA warns of more FTC enforcement",
-   "link": "https://www.cbtnews.com/weekly-roundup-edmunds-sees-16m-new-sales-in-2027-dealer-sentiment-drops-niada-warns-of-more-ftc-enforcement/",
-   "source": "CBT News",
-   "published": "2026-12-19T10:01:07Z",
-   "tags": []
-  },
-  {
-   "title": "EVs could cost $2,900 less than gas cars – without tax credits",
-   "link": "https://electrek.co/2026/12/18/evs-could-cost-2900-less-than-gas-cars-without-tax-credits/",
-   "source": "Electrek",
-   "published": "2026-12-18T22:56:40Z",
    "tags": [
     "ev"
    ]
