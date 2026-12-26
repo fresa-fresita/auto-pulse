@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T18:50:09Z",
+ "updated": "2026-12-26T17:44:49Z",
  "sources": [
   {
    "name": "CBT News",
@@ -23,6 +23,20 @@
   }
  ],
  "items": [
+  {
+   "title": "The world’s largest offshore wind farm just generated its first power",
+   "link": "https://electrek.co/2026/12/26/the-worlds-largest-offshore-wind-farm-just-generated-its-first-power/",
+   "source": "Electrek",
+   "published": "2026-12-26T15:00:00Z",
+   "tags": []
+  },
+  {
+   "title": "Weekly roundup: Capital One buying Cars.com, New-vehicle payments reach record high, Ford dealers face higher floorplan costs",
+   "link": "https://www.cbtnews.com/weekly-roundup-capital-one-buying-cars-com-for-993m-new-vehicle-payments-reach-record-high-ford-dealers-face-higher-floorplan-costs/",
+   "source": "CBT News",
+   "published": "2026-12-26T10:01:25Z",
+   "tags": []
+  },
   {
    "title": "Buddy Auto Group acquires Walter Jackson Chevrolet in Ringgold, Georgia",
    "link": "https://www.cbtnews.com/buddy-auto-group-acquires-walter-jackson-chevrolet-in-ringgold-georgia/",
@@ -1164,22 +1178,6 @@
    "source": "Electrek",
    "published": "2026-12-20T04:52:19Z",
    "tags": []
-  },
-  {
-   "title": "Volvo Cars offloads factories in Chengdu and Ghent in struggle for survival",
-   "link": "https://electrek.co/2026/12/19/volvo-cars-offloads-factories-in-chengdu-and-ghent-in-struggle-for-survival/",
-   "source": "Electrek",
-   "published": "2026-12-20T03:47:11Z",
-   "tags": []
-  },
-  {
-   "title": "Cincinnati, Ohio deploys its first ever battery electric transit bus",
-   "link": "https://electrek.co/2026/12/19/cincinnati-ohio-deploys-its-first-ever-battery-electric-transit-bus/",
-   "source": "Electrek",
-   "published": "2026-12-19T18:28:08Z",
-   "tags": [
-    "ev"
-   ]
   }
  ]
 }
