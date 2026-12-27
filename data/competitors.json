@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T18:50:18Z",
+ "updated": "2026-12-27T18:08:10Z",
  "companies": [
   {
    "id": "turo",
@@ -9,7 +9,7 @@
      "title": "Turo Now Lets You Rent A Tesla With Full Self-Driving",
      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1XdFU4TERHeWU5TU8yRG1naVFxQVBQRll3aEs1Vi1iY3VYNGZkN29PTVJsRjlfSS1ZanZQVXBsTUxJT3kwRXJqTHRjUWdKOTZrRHNxSXQxQVlDWU1pUVplYTV5MnlQVjAxcjRqRFd0Z2Z3b2c2?oc=5",
      "source": "Motor1.com",
-     "published": "2026-12-25T06:42:46Z",
+     "published": "2026-12-27T07:27:53Z",
      "tags": [
       "rental"
      ]
@@ -81,7 +81,7 @@
      "title": "The Economics of Building a Multi-Car Rental Business Through Turo",
      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNN25Ta0RQa0RuTUo5UDhSNzBqRHp2ZEo0d3FPdEt4ZElPZlVtU2Q2d2MwWHpZX19uWFMzSW02U3RvVTJuc1FRTW9Kak1EUTFaQ1UzSktzR1AyS3NOUFV3cEg4M3FLc2tpUWRXb0JDNFVkN2t2RmNVdVBqV29lM0FsYWRqdVRLU1E0b0FKUG5jaXB6UEkzNFE?oc=5",
      "source": "Tekedia",
-     "published": "2026-12-07T19:25:12Z",
+     "published": "2026-12-07T08:00:00Z",
      "tags": [
       "rental"
      ]
@@ -123,7 +123,7 @@
      "title": "Chicago woman rents a Zipcar. Then they charge her for a ticket: ‘I used the designated parking’",
      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNdnloZkZtQTE0UXN1ODhmQVg2QWZKVGFmOWIwcnI0Y184WmhNb0FSdFFWRDZoRTRmdmgxNHlzc2ZybkZLZ09ESldYczRFd1JRU2JhbXhoQmxpOG9leFlZUTZmdGRoOXQ5ZkFpbktVQ2xxX21tbzhpVEdWR19MNjAwRUtiSGlHSWF0aFlXd29jeDljc3NTZ1ZmdVROaW9zQjlrbW5iaXY0aHV1VnFiX2E2Z0pMTk54QmpfY1Q4dUhPbDF6T2VtOTVaNFRrczkzN0Z2d0xHVktkUGV6OHMyNS1hMDdHNWY3eU90emRr?oc=5",
      "source": "NewsBreak: Local News & Alerts",
-     "published": "2026-12-24T15:53:09Z",
+     "published": "2026-12-24T16:51:18Z",
      "tags": [
       "rental"
      ]
@@ -162,6 +162,24 @@
    "id": "hertz",
    "name": "Hertz",
    "items": [
+    {
+     "title": "Man Gets Flat In Hertz Rental. Then He Tries To Get It Fixed At Discount Tire: ‘Do Better’",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE90SF9HZTBNeEhwYWJSSWlUdEt4YnJ3Z3ZfelJYVGZkdTB4WlpyUTFjT2V2dEx4dlIwaDBkNXhLNkIxQWNqQWYzRnprN1NtdzlWUkVJdkdnbkNHb0ZyRTJEcnBZUnZQWTVkZjhqMFVOR3Z3Y2pUVXc?oc=5",
+     "source": "Motor1.com",
+     "published": "2026-12-26T04:14:14Z",
+     "tags": [
+      "rental"
+     ]
+    },
+    {
+     "title": "Hertz Global Holdings, Inc Common Stock (HTZ) Stock Price and Data",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4yTVU4alM2UDhXYzJsbVN5c3ZBUTZJVGk0MVl3d2FxSmdMMVkyT1hGRHpnZmlnUmtmLUNvbk90d0FZdFJPenNvNGlPWTBXc2w3bDBhQmVVRnFJeTNSbUxQZFJFdGw3M0U?oc=5",
+     "source": "Business Insider",
+     "published": "2026-12-24T20:59:01Z",
+     "tags": [
+      "rental"
+     ]
+    },
     {
      "title": "Christmas Travelers Warned About Hertz AI Scanners After Driver Gets Hit With Disputed $400 Charge",
      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQeHM5NDEtYWcxZEY1aUlZZXJ2ZGhrUXVvS0o3UFdzaUdwUHdnczFCeWJNdFlQNTdRdlNQU3VVUlV4MlQ5MGR0VWdfTVF1YXBjSWNqTVFaNzVnVGVzYVNiWncyaW1xOW9oUUN5cVBSM0hIeFAtN2h1YzI4VW5LYm02UzBzYkVLYVBnSDZEOTNqWDV0dHg0YVFFdlpRUEMtYTBLRkxQQW5nc3VPS29KUUktX2pVeHpVTTh0dFMxeUNsRXZfSVc2?oc=5",
@@ -227,15 +245,6 @@
      ]
     },
     {
-     "title": "Man Gets Flat In Hertz Rental. Then He Tries To Get It Fixed At Discount Tire: ‘Do Better’",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE90SF9HZTBNeEhwYWJSSWlUdEt4YnJ3Z3ZfelJYVGZkdTB4WlpyUTFjT2V2dEx4dlIwaDBkNXhLNkIxQWNqQWYzRnprN1NtdzlWUkVJdkdnbkNHb0ZyRTJEcnBZUnZQWTVkZjhqMFVOR3Z3Y2pUVXc?oc=5",
-     "source": "Motor1.com",
-     "published": "2026-12-21T07:05:11Z",
-     "tags": [
-      "rental"
-     ]
-    },
-    {
      "title": "Hertz tests buyers for Australian arm amid debt woes",
      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQVURMY29iNVRwOFNMWi1iTzM2Zm1EWDBfZUc2c0xZcEN5N3FsZ19uUkVubW9WellwYzVUV0NSYzdjX3FweVNHZXFNcl9pS3F6ZTRiYlBjY1VGY1J2TFVsWVhob2RrTWxmWnFrNEp3TDJyZ0JrQWJ2LVhmTlpLS0JEY2psV0hCbUh5NXAyQ2lJLU5vOVJzZnljc2I0ZU9STjRpZ1BhOHJqVTlIM3lPVzRfbHEteFlxR2NVZWhHa0VXTm9EWHk5Q1RaUFQwbzA2VmpHMFdmZkVGTFh3bV9iQ2ItVlBGeDNLRkpRU1p3MUZnNDlWT1hZZ2xGbnZIQXpFVzdGeTlsMQ?oc=5",
      "source": "The Australian",
@@ -261,16 +270,6 @@
      "tags": [
       "rental"
      ]
-    },
-    {
-     "title": "Hertz class action lawsuit alleges renters’ driver’s license images were stolen, sold",
-     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOMEN4WG9Eb04weUVUWnpvc1BUTE54QXYtbFI0SWlkTFlhcTF0T1FKdWRGdF8zYzc2eEZNaEE2b2NxTE9URjNtNlRyYjA5b2h5ekwtVm5vdDhXb0t4dHJnWWZaWjVxSDdKaEIwdy1jS1o3OEdNZEpOS0sxNWQ5NWVRZ2Nnem9RbF9OdDJ2Q0FKVVJyTjhfZWF2d0t1Um9EdWxiM2pDRXFOX3U4VC1Lc0VnTk9hbEl6ZHJPRTJpUnhSaFBNVGNxX3VRRU9SWXlBY0x4dGczMlhRcU5GR2gy?oc=5",
-     "source": "Top Class Actions",
-     "published": "2026-12-16T08:00:00Z",
-     "tags": [
-      "legal",
-      "rental"
-     ]
     }
    ]
   },
@@ -278,6 +277,15 @@
    "id": "enterprise",
    "name": "Enterprise",
    "items": [
+    {
+     "title": "Search continues for suspect who bombed Jeep at Enterprise rental",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1QcEh6eTdNSl9EX2tZQ0VMY19qR21FMUdtaFZIRUFiRUg0MVhjbzIwME8wV0x5SU1BV2lGanl6dk5zdHhsZURoSVZDQklJSzFlZTB4empRUzZ5bmRjR1VHWk5sS2lhU0syUTRaVzFBUURUc3Q1UzRIbHJmQU5nUQ?oc=5",
+     "source": "Lexington Herald Leader",
+     "published": "2026-12-26T20:20:06Z",
+     "tags": [
+      "rental"
+     ]
+    },
     {
      "title": "Orpheum Theatre Receives $2,500 Grant From Enterprise Mobility Foundation",
      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMG5RbjJOUUhJU2hSQWpXOEVldmNKZm9oaE0zUzMzVjg1RlU5WHdYeFBkVUQ3ZUthNnhCVlpydVdaTTNIVjJLVFBfRFh0SDhqNlN4TVVXQzJIQV9QYWVoMFk5Wm1VczFvYnhDSW80dE1wUDV1V2lVbTJJV0hkZ2J5V29tUmRVZ01jTjlSZEFGa2I1Tk9Cc2FYMFd0WEVoMGtKamc?oc=5",
@@ -289,9 +297,9 @@
     },
     {
      "title": "'Built explosives device' detonates, damages car at Plain Township Enterprise Rent-a-Car; no injuries reported",
-     "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxPZzI5RC04cGV2LWNMZ0h1REtTcDFQYk0zeWN2anBEcjhBZ0gzMlpKejV1SXQ2bXhCNER6VDdvVWJUazJibVZGRmt3eWlkSGtPQjI0a2UxZkpYaDYxMl9INkRLYlRGY29kcVUwd1NuaHA3d1pMZEtyaE9OV0NyX1ZUSjVJMmhXNG5SY1BDOFc3Ujg0VnZuSkkwVWVvZF9oc2Z6Sjhwd2pPaWMweXB0VU16OWVRUGIzd0hqbXdnZ2lxUWhiVTY1OHBIRllTdTRrcEowdzZjbjFXZGp5OTB0eEUtWjdzYkNuTy11eDVoUmpNU0ZVc3FXRkU0dWZ1N3A4Uk1PalR6V2hpakpXd1VjaEdUSHVMUEgtUFVkYnB3bjBkUERYOFk?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxPcC1iZm9Jb3hnWDUxWUpJLVRpXzZCeW1CTVFBa1loWmF6T1U0TFd2Q0JrVkhOUXR1SXBlN2NhV2FmVkRCdEZaMktYOTlHOGpUdTh3WTBjLXl4UU9Bc0NIYWpmbDJURWJfX2VSWkdxWXlMdDg0S18xRlNEd2IyNElZbjhqQTVZaTYxaHhpZ2p5TkZtQl9TR0NaV3VBc0ZvTDYxdDJLbmprNWJKY05Xc2JYZXZWUVpYeXduNUlEUGMwUm9hbER6R3pGN1hOZUY5NU5BSlVJU1NzQTBvaVhMMUtGZkh6UE1URWFwZ2g1ZGRkNHpCMVI0d2xaNHdTUzdiRE52eWxESVBMelVReS0zMGhPRGFlbmRGNEpBYU4wS0ZnYjZIS1ExNkNPaG1QVlJmQnRhSVk0?oc=5",
      "source": "WKYC",
-     "published": "2026-12-24T22:26:00Z",
+     "published": "2026-12-24T16:37:00Z",
      "tags": []
     },
     {
@@ -327,15 +335,6 @@
      "tags": []
     },
     {
-     "title": "Enterprise Mobility joins the Spreading the Love: Joy of Sharing Toy Drive",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQa1VFaDFFbU13S1lwdGV6bGMtQ0ZpbTZucVVmdDZsM1B5dzZQMDlPdmQ0bk5kR05uTFlxczY0LTI3NXJQckdxX2pGZnV2VVBlMTRmUC1SckxCXzFzY08tbHd0LWtzMlYwQzI0SDZMc0ZUTzF4WU1Vc0Y0YWNwRTZUSUlrMFdmYTNRalVlM0VudXVKeTd6cXN6U1RlOVBQeWVFMVp6OTZpM1FMRmllb2xSa1gtbTg2azlk?oc=5",
-     "source": "CBS News",
-     "published": "2026-12-17T18:21:00Z",
-     "tags": [
-      "rental"
-     ]
-    },
-    {
      "title": "Wintergreen receives grant from Enterprise Mobility Foundation",
      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbm9hdHczUVFpcHFveWlreFN0NlVUa1FXNFM0UUI1QjluT0VlejZ2clhiWVZDbXNpOU04Y1hCRlQ0YUxjcGstM1lvNmlXQWZmTHhCV04xSXZiQ0N3SlpKQXg4VXJybHZTV2tLMTBwaXZpaEpzTHZTZ2lJaFF3NkdKeTZsSG1wbkxraC1ZaUtFQzIzVUVTUUxyNlZQU0FZN2R4bTA5cnNhRWtSdFpEOUE?oc=5",
      "source": "The County",
@@ -355,6 +354,15 @@
      ]
     },
     {
+     "title": "Enterprise Mobility joins the Spreading the Love: Joy of Sharing Toy Drive",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQa1VFaDFFbU13S1lwdGV6bGMtQ0ZpbTZucVVmdDZsM1B5dzZQMDlPdmQ0bk5kR05uTFlxczY0LTI3NXJQckdxX2pGZnV2VVBlMTRmUC1SckxCXzFzY08tbHd0LWtzMlYwQzI0SDZMc0ZUTzF4WU1Vc0Y0YWNwRTZUSUlrMFdmYTNRalVlM0VudXVKeTd6cXN6U1RlOVBQeWVFMVp6OTZpM1FMRmllb2xSa1gtbTg2azlk?oc=5",
+     "source": "CBS News",
+     "published": "2026-12-17T08:00:00Z",
+     "tags": [
+      "rental"
+     ]
+    },
+    {
      "title": "Enterprise Rent-A-Car Expansion Plan in Richardson, Texas",
      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVHlwNU9zNXR0aUxibklNa1Z5TDU0RVZSd0ZadENJQU9zemNuTnd2SG9rRFFyU2ktRHpZZlpzT2hVLUphQ2R0NmZuckJTdU5QQjk1WXNCZUZQbU9HbThnWUNiTUJpdXlfcDEzZlZicG1HU1VVaGhlaGpYSC1SS0VPZUUzYmprb2Y0ZnEtS0xHY2dkSlRnSEVvVEFxOG9nYVk?oc=5",
      "source": "Hoodline",
@@ -367,16 +375,6 @@
      "source": "Community Impact",
      "published": "2026-12-15T22:58:57Z",
      "tags": []
-    },
-    {
-     "title": "TRG acquires enterprise mobility services unit — plus 2 more M&A deals to know",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOa3M1bm93bW5yLVY1cU5BZ1hxV3hLS3d5VnJ2VlNXRUFuU2liN1JxT3RrcGs2cEc0NURIcHdFN0ZPVHV3VUtVUW9QRldxdFlVQlZtLVR5b3A1SXhOdEppb1JrVER5ZzRHTjdCakhsYk1vYlQ2RjczcVhiSlRQRktMczRvQmVZQlpMQjJTYlgzN2J3S1NRR3dERFBMYVBmeF9CSXgwaW1Sc2lEMTJo?oc=5",
-     "source": "The Business Journals",
-     "published": "2026-12-11T08:00:00Z",
-     "tags": [
-      "deal",
-      "rental"
-     ]
     }
    ]
   },
@@ -393,7 +391,7 @@
      "title": "SIXT ONE Members Can Now Earn Points Through SIXT+ Vehicle Subscriptions",
      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMU8zVlZxN0dybllmVjBObW9vdVc5Q3Z3TVhTSHpOUjB0UFlkY2JjU19QSmFOLTVzbHBERUxlQ3dWVXhaMUFpMW5fZWo4YjVvR0llWTlZRmZ1aXhVVE4yVnpmVlpDMkZTczN0NnBWb29sTVhIV3JLdXA0SmxnbnlwOHRhaktreUpZZE5DZWdHak9xX0E2?oc=5",
      "source": "Yahoo Finance",
-     "published": "2026-12-17T20:00:00Z",
+     "published": "2026-12-17T08:00:00Z",
      "tags": [
       "rental"
      ]

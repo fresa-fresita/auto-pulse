@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T17:44:49Z",
+ "updated": "2026-12-27T18:08:03Z",
  "sources": [
   {
    "name": "CBT News",
@@ -23,6 +23,31 @@
   }
  ],
  "items": [
+  {
+   "title": "BYD is bringing 1,500 kW flash charging to China’s coldest highways",
+   "link": "https://electrek.co/2026/12/27/byd-is-bringing-1500-kw-flash-charging-to-chinas-coldest-highways/",
+   "source": "Electrek",
+   "published": "2026-12-27T16:36:40Z",
+   "tags": [
+    "ev"
+   ]
+  },
+  {
+   "title": "There’s more than one way to electrify trucking: Volvo Electric semis get to work",
+   "link": "https://electrek.co/2026/12/27/theres-more-than-one-way-to-electrify-trucking-volvo-electric-semis-get-to-work/",
+   "source": "Electrek",
+   "published": "2026-12-27T15:11:22Z",
+   "tags": []
+  },
+  {
+   "title": "Electric when it can be, diesel when it must be: Siemens’ big hybrid locomotive",
+   "link": "https://electrek.co/2026/12/27/electric-when-it-can-be-diesel-when-it-must-be-siemens-big-hybrid-locomotive/",
+   "source": "Electrek",
+   "published": "2026-12-27T14:19:55Z",
+   "tags": [
+    "ev"
+   ]
+  },
   {
    "title": "The world’s largest offshore wind farm just generated its first power",
    "link": "https://electrek.co/2026/12/26/the-worlds-largest-offshore-wind-farm-just-generated-its-first-power/",
@@ -1156,27 +1181,6 @@
    "link": "https://electrek.co/2026/12/20/survey-sunday-what-are-you-hoping-to-unwrap-this-holiday-season/",
    "source": "Electrek",
    "published": "2026-12-20T22:30:00Z",
-   "tags": []
-  },
-  {
-   "title": "Rumor: Peugeot plans to make its 805 hp reborn rally racer a reality",
-   "link": "https://electrek.co/2026/12/20/rumor-peugeot-plans-to-make-its-805-hp-reborn-rally-racer-a-reality/",
-   "source": "Electrek",
-   "published": "2026-12-20T14:04:23Z",
-   "tags": []
-  },
-  {
-   "title": "Million pound monster: Cat’s new 2,682 hp mining machine can move mountains",
-   "link": "https://electrek.co/2026/12/20/million-pound-monster-cats-new-2682-hp-mining-machine-can-move-mountains/",
-   "source": "Electrek",
-   "published": "2026-12-20T12:59:06Z",
-   "tags": []
-  },
-  {
-   "title": "France’s new 100-mph electric sleeper trains don’t quit when the cables end",
-   "link": "https://electrek.co/2026/12/19/frances-new-100-mph-electric-sleeper-trains-dont-quit-when-the-cables-end/",
-   "source": "Electrek",
-   "published": "2026-12-20T04:52:19Z",
    "tags": []
   }
  ]
