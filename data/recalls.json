@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-27T18:08:06Z",
+ "updated": "2026-12-28T22:42:57Z",
  "window_days": 90,
- "campaigns_in_window": 212,
+ "campaigns_in_window": 207,
  "by_make": [
   {
    "make": "Ford",
@@ -17,10 +17,6 @@
   },
   {
    "make": "Forest River",
-   "count": 8
-  },
-  {
-   "make": "RAM",
    "count": 8
   },
   {
@@ -45,6 +41,10 @@
   },
   {
    "make": "Kme",
+   "count": 5
+  },
+  {
+   "make": "RAM",
    "count": 5
   },
   {
