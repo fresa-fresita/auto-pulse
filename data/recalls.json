@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-28T22:42:57Z",
+ "updated": "2026-12-29T20:09:47Z",
  "window_days": 90,
- "campaigns_in_window": 207,
+ "campaigns_in_window": 203,
  "by_make": [
   {
    "make": "Ford",
@@ -131,6 +131,26 @@
    "summary": "Jayco, Inc. (Jayco) is recalling certain 2027 Prowler travel trailers. The Federal Certification and Tire and Loading Information labels may list the incorrect tire size and/or GAWR. As such, these vehicles fail to comply with th…",
    "units": 41,
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V834000"
+  },
+  {
+   "id": "26V833000",
+   "date": "2026-12-17",
+   "makes": [
+    "Nissan"
+   ],
+   "models": [
+    "Kicks",
+    "Sentra"
+   ],
+   "more_models": 0,
+   "years": [
+    2026,
+    2026
+   ],
+   "component": "Back Over Prevention:Software",
+   "summary": "Nissan North America, Inc. (Nissan) is recalling certain 2026 Kicks and Sentra vehicles. A software error may cause the rearview camera to intermittently display a blank or distorted image. As such, these vehicles fail to comply…",
+   "units": 196617,
+   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V833000"
   },
   {
    "id": "26V832000",
@@ -630,25 +650,6 @@
    "summary": "Chrysler (FCA US, LLC) is recalling certain 2025 Ram 1500 vehicles. The electronic brake booster spindle arm may break, which can cause a loss of electronic stability control. As such, these vehicles fail to comply with the requi…",
    "units": 24919,
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V807000"
-  },
-  {
-   "id": "26V806000",
-   "date": "2026-12-10",
-   "makes": [
-    "Ic Bus"
-   ],
-   "models": [
-    "Cesb"
-   ],
-   "more_models": 0,
-   "years": [
-    2026,
-    2028
-   ],
-   "component": "Suspension:Front:Steer Axle",
-   "summary": "International Motors, LLC (International) is recalling certain 2026-2028 IC Bus CESB school buses. The front steer axle huck collars may not have been properly connected to the mating pins.",
-   "units": 1473,
-   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V806000"
   }
  ]
 }
