@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-29T20:09:47Z",
+ "updated": "2026-12-30T23:33:51Z",
  "window_days": 90,
- "campaigns_in_window": 203,
+ "campaigns_in_window": 204,
  "by_make": [
   {
    "make": "Ford",
-   "count": 16
+   "count": 18
   },
   {
    "make": "Altec",
@@ -24,7 +24,7 @@
    "count": 7
   },
   {
-   "make": "Honda",
+   "make": "Hyundai",
    "count": 6
   },
   {
@@ -32,7 +32,7 @@
    "count": 6
   },
   {
-   "make": "Hyundai",
+   "make": "Honda",
    "count": 5
   },
   {
@@ -53,6 +53,121 @@
   }
  ],
  "recent": [
+  {
+   "id": "26V844000",
+   "date": "2026-12-23",
+   "makes": [
+    "Kia"
+   ],
+   "models": [
+    "Soul",
+    "Telluride"
+   ],
+   "more_models": 0,
+   "years": [
+    2024,
+    2025
+   ],
+   "component": "Electrical System: Instrument Cluster/Panel",
+   "summary": "Kia America, Inc. (Kia) is recalling certain 2024 Telluride and 2024-2025 Soul vehicles. The instrument panel may fail to display the speedometer, tire pressure, and other safety system warning lights. As such, these vehicles fai…",
+   "units": 92940,
+   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V844000"
+  },
+  {
+   "id": "26V843000",
+   "date": "2026-12-23",
+   "makes": [
+    "Ford"
+   ],
+   "models": [
+    "Explorer"
+   ],
+   "more_models": 0,
+   "years": [
+    2023,
+    2023
+   ],
+   "component": "Visibility:Windshield Wiper/Washer:Motor",
+   "summary": "Ford Motor Company (Ford) is recalling certain 2023 Explorer vehicles. The windshield wiper motor may fail and prevent the windshield wipers from operating properly.",
+   "units": 20038,
+   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V843000"
+  },
+  {
+   "id": "26V841000",
+   "date": "2026-12-23",
+   "makes": [
+    "Hyundai"
+   ],
+   "models": [
+    "Venue"
+   ],
+   "more_models": 0,
+   "years": [
+    2023,
+    2024
+   ],
+   "component": "Electrical System:Software",
+   "summary": "Hyundai Motor America (Hyundai) is recalling certain 2023-2024 Venue vehicles. The instrument panel cluster may fail to display the speedometer, turn signal, and other safety system warning lights. As such, these vehicles fail to…",
+   "units": 33409,
+   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V841000"
+  },
+  {
+   "id": "26V840000",
+   "date": "2026-12-23",
+   "makes": [
+    "Mitsubishi"
+   ],
+   "models": [
+    "Outlander"
+   ],
+   "more_models": 0,
+   "years": [
+    2022,
+    2024
+   ],
+   "component": "Latches/Locks/Linkages:Hood:Latch",
+   "summary": "Mitsubishi Motors North America, Inc. (MMNA) is recalling certain 2022-2024 Outlander vehicles. The secondary hood latch may not properly secure the hood when the primary hood latch is not engaged.",
+   "units": 179240,
+   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V840000"
+  },
+  {
+   "id": "26V839000",
+   "date": "2026-12-22",
+   "makes": [
+    "Kia"
+   ],
+   "models": [
+    "Ev3"
+   ],
+   "more_models": 0,
+   "years": [
+    2027,
+    2027
+   ],
+   "component": "Electronic Stability Control (Esc)",
+   "summary": "Kia America, Inc (Kia) is recalling certain 2027 EV3 vehicles. The integrated electric booster may seize, causing a loss of anti-lock brake system (ABS), hydraulic power brake assist, regenerative braking, and electronic stabilit…",
+   "units": 25,
+   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V839000"
+  },
+  {
+   "id": "26V838000",
+   "date": "2026-12-22",
+   "makes": [
+    "Ford"
+   ],
+   "models": [
+    "Transit"
+   ],
+   "more_models": 0,
+   "years": [
+    2026,
+    2027
+   ],
+   "component": "Seats",
+   "summary": "Ford Motor Company (Ford) is recalling certain 2026-2027 Transit vehicles. Debris in the recliner mechanism may prevent the seat back from locking into place. As such, these vehicles fail to comply with the requirements of Federa…",
+   "units": 49597,
+   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V838000"
+  },
   {
    "id": "26V837000",
    "date": "2026-12-18",
@@ -185,7 +300,7 @@
     2022,
     2026
    ],
-   "component": "Electrical System:Propulsion System:Inverter",
+   "component": "Electrical System:Propulsion System:Traction Motor:Controller:Software",
    "summary": "International Motors, LLC (International) is recalling certain 2022-2026 IC Bus EVSB school buses. The traction power inverter module (TPIM) may fail to respond to an 'Off' command, damaging the motor winding and causing a loss o…",
    "units": 2510,
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V831000"
@@ -370,7 +485,7 @@
     2020,
     2024
    ],
-   "component": "Electrical System:Software",
+   "component": "Electrical System: Instrument Cluster/Panel",
    "summary": "BMW of North America, LLC (BMW) is recalling certain 2020-2024 MINI Hardtop 2 Door (Cooper SE), 2021-2024 MINI Hardtop 2 Door (Cooper, Cooper S, JCW), 2021-2023 MINI Countryman (Cooper SE ALL4), 2021-2024 MINI Countryman (Cooper,…",
    "units": 106405,
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V821000"
@@ -532,124 +647,6 @@
    "summary": "Ford Motor Company (Ford) is recalling certain 2018 Mustang vehicles that were previously repaired incorrectly under recall number 17V814. In the event the ignition is turned off and the transmission is not in park, the instrumen…",
    "units": 1262,
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V813000"
-  },
-  {
-   "id": "26V812000",
-   "date": "2026-12-11",
-   "makes": [
-    "Altec"
-   ],
-   "models": [
-    "Aerial Device",
-    "Digger Derrick"
-   ],
-   "more_models": 0,
-   "years": [
-    2026,
-    2026
-   ],
-   "component": "Structure:Body:Bumpers",
-   "summary": "Altec Industries, Inc. (Altec) is recalling certain 2026 Digger Derrick and Aerial Device vehicles built with a Bendix radar system. Altec installed aftermarket bumpers with a protective guard on certain chassis equipped with Ben…",
-   "units": 38,
-   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V812000"
-  },
-  {
-   "id": "26V811000",
-   "date": "2026-12-11",
-   "makes": [
-    "Winnebago"
-   ],
-   "models": [
-    "Commercial Vehicle"
-   ],
-   "more_models": 0,
-   "years": [
-    2026,
-    2027
-   ],
-   "component": "Seats:Critical Fasteners",
-   "summary": "Winnebago Industries, Inc. (Winnebago) is recalling certain 2026-2027 Commercial Vehicles. The driver and passenger seats may have been improperly tightened.",
-   "units": 15,
-   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V811000"
-  },
-  {
-   "id": "26V810000",
-   "date": "2026-12-11",
-   "makes": [
-    "Altec"
-   ],
-   "models": [
-    "At Series"
-   ],
-   "more_models": 0,
-   "years": [
-    2016,
-    2026
-   ],
-   "component": "Suspension:Rear",
-   "summary": "Altec Industries, Inc. (Altec) is recalling certain 2016-2026 AT200A vehicles. A rear suspension stabilizer bolt may not have been tightened properly.",
-   "units": 1370,
-   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V810000"
-  },
-  {
-   "id": "26V809000",
-   "date": "2026-12-10",
-   "makes": [
-    "Mazda"
-   ],
-   "models": [
-    "Mazda6",
-    "Mazdaspeed6",
-    "Mpv",
-    "Rx-8"
-   ],
-   "more_models": 0,
-   "years": [
-    2003,
-    2011
-   ],
-   "component": "Air Bags:Frontal:Passenger Side:Inflator Module",
-   "summary": "Mazda North American Operations (Mazda) is recalling certain 2003-2008 Mazda 6, 2006-2007 Mazdaspeed6, 2004-2006 MPV, and 2004-2011 RX-8 vehicles equipped with certain Takata front passenger air bag inflators installed as replace…",
-   "units": 142024,
-   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V809000"
-  },
-  {
-   "id": "26V808000",
-   "date": "2026-12-10",
-   "makes": [
-    "BMW"
-   ],
-   "models": [
-    "Ix3 50 Xdrive"
-   ],
-   "more_models": 0,
-   "years": [
-    2027,
-    2027
-   ],
-   "component": "Service Brakes, Hydraulic:Antilock/Traction Control/Electronic Limited Slip:Control Unit/…",
-   "summary": "BMW of North America, LLC (BMW) is recalling certain 2027 IX3 50 XDrive electric vehicles. An extra spring inside the Integrated Brake System's Electronic Control Unit may cause a short circuit, disabling power-assisted braking,…",
-   "units": 4,
-   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V808000"
-  },
-  {
-   "id": "26V807000",
-   "date": "2026-12-10",
-   "makes": [
-    "RAM"
-   ],
-   "models": [
-    "1500"
-   ],
-   "more_models": 0,
-   "years": [
-    2025,
-    2025
-   ],
-   "component": "Electronic Stability Control (Esc)",
-   "summary": "Chrysler (FCA US, LLC) is recalling certain 2025 Ram 1500 vehicles. The electronic brake booster spindle arm may break, which can cause a loss of electronic stability control. As such, these vehicles fail to comply with the requi…",
-   "units": 24919,
-   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V807000"
   }
  ]
 }
