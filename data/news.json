@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T23:33:48Z",
+ "updated": "2026-12-31T19:58:55Z",
  "sources": [
   {
    "name": "CBT News",
@@ -23,6 +23,82 @@
   }
  ],
  "items": [
+  {
+   "title": "CBT News reflects on a year of industry-defining moments",
+   "link": "https://www.cbtnews.com/cbt-news-reflects-on-2026/",
+   "source": "CBT News",
+   "published": "2026-12-31T17:30:17Z",
+   "tags": []
+  },
+  {
+   "title": "Mobility Global 2027 Automotive Outlook",
+   "link": "https://www.cbtnews.com/mobility-global-2027-outlook/",
+   "source": "CBT News",
+   "published": "2026-12-31T16:41:26Z",
+   "tags": []
+  },
+  {
+   "title": "These were the coolest, wildest, and strangest non-car electric vehicles I tested this year",
+   "link": "https://electrek.co/2026/12/31/these-were-the-coolest-wildest-and-strangest-non-car-electric-vehicles-i-tested-this-year/",
+   "source": "Electrek",
+   "published": "2026-12-31T13:55:47Z",
+   "tags": [
+    "ev"
+   ]
+  },
+  {
+   "title": "MONEY TALKS: this electric truck fleet is saving $35 for every 100 miles driven",
+   "link": "https://electrek.co/2026/12/31/money-talks-this-electric-truck-fleet-is-saving-35-for-every-100-miles-driven/",
+   "source": "Electrek",
+   "published": "2026-12-31T13:52:56Z",
+   "tags": []
+  },
+  {
+   "title": "Trump signs Chinese vehicle ban, GM patents anti-carjacking tech, Japanese automakers outsell Detroit Three",
+   "link": "https://www.cbtnews.com/cbt-automotive-newscast-december-31-2026/",
+   "source": "CBT News",
+   "published": "2026-12-31T13:00:34Z",
+   "tags": []
+  },
+  {
+   "title": "Stellantis wants to blame EVs, the truth is nobody wants ANYTHING they make",
+   "link": "https://electrek.co/2026/12/31/stellantis-wants-to-blame-evs-the-truth-is-nobody-wants-anything-they-make/",
+   "source": "Electrek",
+   "published": "2026-12-31T12:47:08Z",
+   "tags": [
+    "ev"
+   ]
+  },
+  {
+   "title": "Trump signs legislation banning Chinese vehicles through at least 2042",
+   "link": "https://www.cbtnews.com/trump-banning-chinese-vehicles-2042/",
+   "source": "CBT News",
+   "published": "2026-12-31T11:48:02Z",
+   "tags": []
+  },
+  {
+   "title": "GM patent outlines anti-carjacking technology",
+   "link": "https://www.cbtnews.com/gm-patent-outlines-anti-carjacking-tech/",
+   "source": "CBT News",
+   "published": "2026-12-31T11:12:08Z",
+   "tags": []
+  },
+  {
+   "title": "Toyota, Hyundai and Honda set to outsell Detroit’s Big Three",
+   "link": "https://www.cbtnews.com/toyota-hyundai-and-honda-set-to-outsell-detroit/",
+   "source": "CBT News",
+   "published": "2026-12-31T11:07:17Z",
+   "tags": []
+  },
+  {
+   "title": "Kia, BMW, Toyota and Mercedes-Benz wrap up 2026 with more recalls",
+   "link": "https://www.cbtnews.com/recalls-kia-bmw-toyota-mercedes/",
+   "source": "CBT News",
+   "published": "2026-12-31T10:45:42Z",
+   "tags": [
+    "recall"
+   ]
+  },
   {
    "title": "China just rolled out a massive 25 MW offshore wind turbine",
    "link": "https://electrek.co/2026/12/30/china-just-rolled-out-a-massive-25-mw-offshore-wind-turbine/",
@@ -1131,80 +1207,6 @@
    "source": "CBT News",
    "published": "2026-12-23T11:44:26Z",
    "tags": []
-  },
-  {
-   "title": "Toyota targets 10 million vehicles in global production for 2027",
-   "link": "https://www.cbtnews.com/toyota-targets-10-m/",
-   "source": "CBT News",
-   "published": "2026-12-23T11:33:11Z",
-   "tags": []
-  },
-  {
-   "title": "Tesla faces wrongful death lawsuit over fatal Illinois crash involving Autopilot",
-   "link": "https://www.cbtnews.com/tesla-wrongful-death-lawsuit-autopilot/",
-   "source": "CBT News",
-   "published": "2026-12-23T11:08:16Z",
-   "tags": [
-    "legal"
-   ]
-  },
-  {
-   "title": "CarMax shortens vehicle holds, ends free transfers in some markets",
-   "link": "https://www.cbtnews.com/carmax-shortens-vehicle-holds/",
-   "source": "CBT News",
-   "published": "2026-12-23T11:07:25Z",
-   "tags": []
-  },
-  {
-   "title": "How virtual F&I can help dealerships eliminate customer wait times",
-   "link": "https://www.cbtnews.com/the-case-for-a-virtual-fi-desk/",
-   "source": "CBT News",
-   "published": "2026-12-23T10:04:11Z",
-   "tags": []
-  },
-  {
-   "title": "Reverse imports to Japan highlight changing OEM strategies",
-   "link": "https://www.automotiveworld.com/analysis/reverse-imports-to-japan-highlight-changing-oem-strategies/",
-   "source": "Automotive World",
-   "published": "2026-12-23T08:29:39Z",
-   "tags": []
-  },
-  {
-   "title": "Toyota’s Motomachi plant to become ‘Factory of the Future’",
-   "link": "https://www.automotiveworld.com/news/toyotas-motomachi-plant-to-become-factory-of-the-future/",
-   "source": "Automotive World",
-   "published": "2026-12-23T08:15:58Z",
-   "tags": []
-  },
-  {
-   "title": "Pony.ai, Verne and Uber plan Berlin robotaxi service",
-   "link": "https://www.automotiveworld.com/news/pony-ai-verne-and-uber-plan-berlin-robotaxi-service/",
-   "source": "Automotive World",
-   "published": "2026-12-23T08:00:02Z",
-   "tags": []
-  },
-  {
-   "title": "Audi and Cariad cleared for level 4 testing in Germany",
-   "link": "https://www.automotiveworld.com/news/audi-and-cariad-cleared-for-level-4-testing-in-germany/",
-   "source": "Automotive World",
-   "published": "2026-12-23T06:45:44Z",
-   "tags": []
-  },
-  {
-   "title": "StradVision takes Level 2+ driving technology to CES 2027",
-   "link": "https://www.automotiveworld.com/news/stradvision-takes-level-2-driving-technology-to-ces-2027/",
-   "source": "Automotive World",
-   "published": "2026-12-23T06:40:55Z",
-   "tags": []
-  },
-  {
-   "title": "Kinetic automates electric bus charging at Auckland depot",
-   "link": "https://www.automotiveworld.com/news/kinetic-automates-electric-bus-charging-at-auckland-depot/",
-   "source": "Automotive World",
-   "published": "2026-12-23T06:35:15Z",
-   "tags": [
-    "ev"
-   ]
   }
  ]
 }
