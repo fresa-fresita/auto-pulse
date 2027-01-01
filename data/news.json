@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T19:58:55Z",
+ "updated": "2027-01-01T20:03:16Z",
  "sources": [
   {
    "name": "CBT News",
@@ -23,6 +23,38 @@
   }
  ],
  "items": [
+  {
+   "title": "2027 Toyota Tundra Capstone: Luxury, hybrid power and series truck capability",
+   "link": "https://www.cbtnews.com/2027-toyota-tundra-capstone/",
+   "source": "CBT News",
+   "published": "2027-01-01T10:04:14Z",
+   "tags": [
+    "ev"
+   ]
+  },
+  {
+   "title": "TSD, Rental Operators Respond to Cyberattack",
+   "link": "https://www.autorentalnews.com/news/tsd-rental-operators-respond-to-cyberattack",
+   "source": "Auto Rental News",
+   "published": "2027-01-01T01:37:31Z",
+   "tags": [
+    "rental"
+   ]
+  },
+  {
+   "title": "2026 Cadillac Lyriq-V review: The best Cadillac I’ve reviewed",
+   "link": "https://electrek.co/2026/12/31/cadillac-lyriq-v-2026-review/",
+   "source": "Electrek",
+   "published": "2027-01-01T00:08:33Z",
+   "tags": []
+  },
+  {
+   "title": "Trump raises tariff on Canadian cars and SUVs to 35%, and parts are included",
+   "link": "https://www.cbtnews.com/canada-35-percent-auto-tariff/",
+   "source": "CBT News",
+   "published": "2027-01-01T00:03:33Z",
+   "tags": []
+  },
   {
    "title": "CBT News reflects on a year of industry-defining moments",
    "link": "https://www.cbtnews.com/cbt-news-reflects-on-2026/",
@@ -1177,36 +1209,6 @@
    "tags": [
     "ev"
    ]
-  },
-  {
-   "title": "America’s best-selling vehicles: 2025 final sales, 2026 results and the models to watch for 2027",
-   "link": "https://www.cbtnews.com/best-selling-cars-in-america/",
-   "source": "CBT News",
-   "published": "2026-12-23T13:24:24Z",
-   "tags": []
-  },
-  {
-   "title": "Waymo faces US$2.5m California fine over teen passengers",
-   "link": "https://www.automotiveworld.com/news/waymo-faces-us2-5m-california-fine-over-teen-passengers/",
-   "source": "Automotive World",
-   "published": "2026-12-23T13:20:56Z",
-   "tags": [
-    "legal"
-   ]
-  },
-  {
-   "title": "Lithia and Driveway (LAD) continues network optimization",
-   "link": "https://www.cbtnews.com/lithia-and-driveway-lad/",
-   "source": "CBT News",
-   "published": "2026-12-23T13:00:23Z",
-   "tags": []
-  },
-  {
-   "title": "GM Arlington parts supplier workers vote to join UAW",
-   "link": "https://www.cbtnews.com/iac-workers-join-uaw/",
-   "source": "CBT News",
-   "published": "2026-12-23T11:44:26Z",
-   "tags": []
   }
  ]
 }
